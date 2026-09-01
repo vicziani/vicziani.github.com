@@ -270,6 +270,7 @@ blockquote {
 .video-container {
   width: 100%;
   max-width: 100%;
+  margin-bottom: 1rem;
 }
 
 .video-container iframe {
