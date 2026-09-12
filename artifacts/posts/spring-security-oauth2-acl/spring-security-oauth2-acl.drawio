@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="GVIguDndOFjh-bmI4n6Z">
+    <mxGraphModel dx="2054" dy="1151" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="agMY4tlSc1tTCx_bon0P-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Keycloak" vertex="1">
+          <mxGeometry height="200" width="280" x="80" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="agMY4tlSc1tTCx_bon0P-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Globális szerepkörök:&amp;nbsp;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 0, 0); background-color: rgb(255, 255, 255); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;articles_user, &lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 0, 0); background-color: rgb(255, 255, 255); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;articles_admin&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="100" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="agMY4tlSc1tTCx_bon0P-8" edge="1" parent="1" source="agMY4tlSc1tTCx_bon0P-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="agMY4tlSc1tTCx_bon0P-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="agMY4tlSc1tTCx_bon0P-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Alkalmazás" vertex="1">
+          <mxGeometry height="190" width="280" x="80" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="agMY4tlSc1tTCx_bon0P-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Lokális szerepkörök:&lt;div&gt;&amp;nbsp;&lt;span style=&quot;color: rgb(128, 0, 0); background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;local_create_article&lt;/span&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(128, 0, 0), rgb(255, 190, 190)); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;, &lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;div style=&quot;color: rgb(59, 59, 59); background-color: rgb(255, 255, 255); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(128, 0, 0);&quot;&gt;local_read_article&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="100" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="agMY4tlSc1tTCx_bon0P-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Domain Object Security" vertex="1">
+          <mxGeometry height="60" width="240" x="100" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="agMY4tlSc1tTCx_bon0P-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Authentication" vertex="1">
+          <mxGeometry height="60" width="240" x="100" y="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
