@@ -67,7 +67,7 @@ hciconfig
 
 Ennek az eredménye valami hasonló:
 
-```plain
+```text
 hci0:   Type: Primary  Bus: UART
         BD Address: B8:27:EB:FE:FE:3B  ACL MTU: 1021:8  SCO MTU: 64:1
         UP RUNNING
@@ -84,7 +84,7 @@ sudo hcitool lescan
 
 Ennek eredménye valami hasonló:
 
-```plain
+```text
 61-0D-49-18-9F-C8 (unknown)
 49-49-73-D6-F3-47 (unknown)
 24-48-8C-94-96-4C (unknown)
@@ -239,7 +239,7 @@ Prometheus hív ki HTTP(S) protokollon, és válaszban kapott értékeket menti 
 A Prometheus az ún. [OpenMetrics](https://github.com/OpenObservability/OpenMetrics/blob/main/specification/OpenMetrics.md) formátumot képes feldolgozni.
 Ez valami hasonló:
 
-```plain
+```text
 #HELP xiaomi_sensor_exporter_number_of_sensors Number of sensors
 #TYPE xiaomi_sensor_exporter_number_of_sensors gauge
 xiaomi_sensor_exporter_number_of_sensors 1

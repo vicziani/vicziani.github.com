@@ -109,7 +109,7 @@ Itt ugyan az elterjed DTO elnevezést szokták használni,
 de én `Resource` postfix-ű osztályokat fogok használni, a 
 [DTO-król szóló korábbi posztom alapján](/2023/08/01/modell-osztalyok.html).)
 
-```plain
+```text
 PUT http://localhost:8080/api/issues/1
 Content-Type: application/json
 
@@ -251,7 +251,7 @@ egy resource, méghozzá a hibajegy subresource-a.
 
 Azaz REST oldalon a következőképp nézne ki:
 
-```plain
+```text
 POST http://localhost:8080/api/issues/1/actions
 Content-Type: application/json
 
@@ -357,7 +357,7 @@ hogy nem akarjuk módosítani, vagy `null` értékre akarjuk módosítani.
 Rendben, de akkor hogyan is nézzen ki a kérés törzse `PATCH` esetén? Erre van az RFC 6902 (JavaScript Object Notation (JSON) Patch)
 szabvány, ami egy jó választás lehet. Ha például a címet szeretnénk módosítani, akkor a következő kérést kell beküldenünk.
 
-```plain
+```text
 PATCH http://localhost:8080/api/issues/1
 Content-Type: application/json-patch+json
 

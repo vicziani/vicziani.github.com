@@ -39,7 +39,7 @@ mvnw -Pnative package
 Ekkor le fog futni a `spring-boot-maven-plugin` plugin `process-aot` goalja. Ez el fogja indítani
 az alkalmazást. A logban megjelenik, hogy a Spring Data JPA talált egy repository interface-t.
 
-```
+```text
 Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interface.
 ```
 
@@ -93,7 +93,7 @@ Utána elhelyezhető a breakpoint.
 Futtatásnál meg kell mondani, hogy használja az AOT-t. Ehhez a JVM paraméterek közé fel kell venni
 a következőt (IDEA esetén a Run/Debug Configuration alatt).
 
-```
+```text
 -Dspring.aot.enabled=true
 ```
 
@@ -101,7 +101,7 @@ Ekkor indíthatjuk az alkalmazást debug módban.
 
 Az indítás során a log elején valami ilyesmi látható:
 
-```
+```text
 Starting AOT-processed EmployeesApplication using Java 26.0.1 with PID 42628
 ```
 
@@ -113,7 +113,7 @@ Ekkor meg is áll a végrehajtás a breakpointtal jelölt utasításban.
 
 Amit még érdemes megnézni, az a stacktrace, melyből kiemelem az érdekes sorokat:
 
-```
+```text
 at employees.EmployeesRepositoryImpl__AotRepository.findAllResources(EmployeesRepositoryImpl__AotRepository.java:32)
 at java.lang.invoke.DirectMethodHandle$Holder.invokeVirtual(DirectMethodHandle$Holder:-1)
 ...

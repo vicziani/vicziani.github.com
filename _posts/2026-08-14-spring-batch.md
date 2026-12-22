@@ -57,7 +57,7 @@ A Spring Batch rendkívül sok forrás és célt támogat, pl.:
 
 A megrendeléseket tartalmazó fájl felépítése a következő:
 
-```
+```text
 customer_id,product_id,date,quantity
 1,1,2026-06-08,2
 2,2,2026-06-08,1

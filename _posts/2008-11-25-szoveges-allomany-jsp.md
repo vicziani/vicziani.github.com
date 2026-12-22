@@ -70,7 +70,7 @@ whitespace-ek explicit kezelésére, lsd. a
 [Formatter](http://java.sun.com/j2se/1.5.0/docs/api/java/util/Formatter.html)
 osztályt. A függvény kódja:
 
-``` {.brush: .java}
+```java
 package jtechlog;
 
 import java.io.PrintWriter;
@@ -92,7 +92,7 @@ public class Functions {
 
 Eztán már csak a következő részt kellett elhelyezni a TLD állományban:
 
-``` {.brush: .xml}
+```xml
 <function>
 <description>Line break.</description>
 <name>br</name>

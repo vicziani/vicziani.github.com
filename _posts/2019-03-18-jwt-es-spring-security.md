@@ -67,7 +67,7 @@ valamint elhagyjuk a padding karaktert (, az egyenlőségjelet, azaz `=`).
 
 Egy példa JWT token:
 
-```
+```text
 eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyIiwiYXV0aG9yaXRpZXMiOlsiVVNFUiJdLCJpYXQiOjE1NTMzNTkyMDIsImV4cCI6MTU1MzM2MTAwMn0.cSyALuca7ob9l5b_X1wbP5Aj0JlZWM3To9OyigpBKRAXQFvB1_aBJ1PnI3LcvDRYwE1FehqHwKaecHHWUXe9ow
 ```
 
@@ -298,7 +298,7 @@ A lépések:
 
 Ekkor ha elmegy a következő kérés:
 
-```plain
+```text
 POST http://localhost:8080/token
 Content-Type: application/json
 
@@ -310,14 +310,14 @@ Content-Type: application/json
 
 Akkor visszakapunk egy http választ, ahol beállításra kerül a cookie:
 
-```plain
+```text
 HTTP/1.1 204 
 Set-Cookie: access_token=aaa.bbb.ccc; Path=/; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=Lax
 ```
 
 És a következő kéréssel már lekérhetünk egy védett oldalt:
 
-```plain
+```text
 GET http://localhost:8080/api/hello
 Cookie: access_token=aaa.bbb.ccc
 ```

@@ -172,7 +172,7 @@ Az alkalmazás teszteléséhez a következő lépéseket tesszük:
 
 Először indítsuk egy a Keycloak szervert Docker konténerben a következő módon:
 
-```
+```shell
 docker run -e KEYCLOAK_USER=root -e KEYCLOAK_PASSWORD=root -p 8081:8080 --name keycloak jboss/keycloak
 ```
 
@@ -189,14 +189,14 @@ screenshotokkal illusztrálva.
 
 Itt válasszuk ki az _Add Realm_ gombot, és töltsük ki a nevet:
 
-```
+```text
 Name: JTechLogRealm
 ```
 
 Majd vegyük fel a még el nem készült alkalmazásunkat kliensként a _Clients_ menüpontban
 a `Create` gomb megnyomásával:
 
-```
+```text
 Client ID: jtechlog-app
 Root URL: http://localhost:8080
 ```
@@ -207,14 +207,14 @@ elérhető a `http://localhost:8080` címen.
 Majd a _Roles_ menüpontban az _Add Role_ gomb megnyomásával vegyünk fel egy új
 szerepkört:
 
-```
+```text
 Role Name: jtechlog_user
 ```
 
 Végül a _Users_ menüpont alatt vegyünk fel egy felhasználót az _Add user_
 gomb megnyomásával:
 
-```
+```text
 Username: johndoe
 ```
 
@@ -222,7 +222,7 @@ Aa _Email Verified_ legyen _On_ értéken, hogy be lehessen a felhasználóval j
 
 Mentsük el, majd a _Credentials_ fülön adjunk meg egy új jelszót:
 
-```
+```text
 Password: johndoe
 Password Confirmation: johndoe
 ```
@@ -244,7 +244,7 @@ a törzsben átadva a `grant_type` `password` legyen, valamint a `client_id`
 értékét, és a felhasználónevet és jelszót, rendre `username` és `password`
 nevekkel.
 
-```
+```shell
 curl -s --data "grant_type=password&client_id=jtechlog-app&username=johndoe&password=johndoe" http://localhost:8081/auth/realms/JTechLogRealm/protocol/openid-connect/token | jq
 ```
 
@@ -254,7 +254,7 @@ egyszerűen csak formázunk vele.
 Vagy használhatunk egy `.http` fájlt, amit az IDEA Ultimate, vagy a Visual Studio Code a REST Client
 extension használatával képes futtatni.
 
-```plain
+```text
 POST http://localhost:8081/auth/realms/JTechLogRealm/protocol/openid-connect/token
 Content-Type: application/x-www-form-urlencoded
 
@@ -330,7 +330,7 @@ Ezt a kérést természetesen Postmanben is lefuttathatjuk, ha az _Authorization
 kattintunk, ott kiválasztjuk az OAuth 2.0 TYPE-ot, majd megnyomjuk a _Get New Access token_
 gombot. Itt töltsük ki a következő mezőket:
 
-```
+```text
 Grant Type: Password Credentials
 Access Token URL: http://localhost:8081/auth/realms/JTechLogRealm/protocol/openid-connect/token
 Username: johndoe
@@ -393,7 +393,7 @@ Az alkalmazást indíthatjuk az `mvn spring-boot:run` paranccsal is parancssorb�
 
 Ha meg akarjuk hívni a `/api/hello` végpontot, akkor a következő üzenetet kapjuk:
 
-```
+```shell
 $curl -s -v http://localhost:8080/api/hello
 > GET /api/hello HTTP/1.1
 > Host: localhost:8080
@@ -407,7 +407,7 @@ nem csak a válasz törzsét, hanem a kérést és a válasz fejlécét is kiír
 
 Vagy ugyanez `.http` fájlban:
 
-```plain
+```text
 GET http://localhost:8080/api/hello
 ```
 
@@ -417,7 +417,7 @@ fejlécében.
 
 Ezt a következőképpen tudjuk átadni:
 
-```
+```shell
 $curl -s -H "Authorization: bearer eyJ..." http://localhost:8080/api/hello | jq
 {
   "message": "Hello JWT!"
@@ -426,7 +426,7 @@ $curl -s -H "Authorization: bearer eyJ..." http://localhost:8080/api/hello | jq
 
 Vagy `.http` fájlban:
 
-```plain
+```text
 ###
 GET http://localhost:8080/api/hello
 Authorization: bearer eyJ...

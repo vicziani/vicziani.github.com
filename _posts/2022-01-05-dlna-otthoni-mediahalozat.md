@@ -88,7 +88,7 @@ HTTPU (HTTP over UDP) üzenet, mely a HTTP-hez hasonló, szöveges, kérés-vál
 
 Maga az üzenet tartalma a következő:
 
-```plain
+```text
 M-SEARCH * HTTP/1.1
 HOST:239.255.255.250:1900
 ST:upnp:rootdevice
@@ -104,7 +104,7 @@ MAN:"ssdp:discover"
 
 Erre válaszolnak a DLNA szerverek, valami hasonló üzenettel:
 
-```plain
+```text
 HTTP/1.1 200 OK
 CACHE-CONTROL: max-age=1800
 DATE: Thu, 06 Jan 2022 20:49:26 GMT
@@ -407,7 +407,7 @@ megint csak a Wiresharkot hívtam segítségül, hogy pontosan milyen kérést i
 persze az eredeti kérés nem formázott.
 Ezután már egyszerű volt a paramétereket visszafejteni.
 
-```plain
+```text
 POST /upnp/control/cds HTTP/1.1
 HOST: 192.168.0.145:49494
 CONTENT-LENGTH: 440

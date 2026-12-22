@@ -12,6 +12,6 @@ tags:
 Hogyan generáljunk magunknak nyolc karakter hosszú jelszót Linux
 parancssorban?
 
-```
+```shell
 openssl rand -base64 20 | tr -d '/' | cut -c1-8
 ```

@@ -187,7 +187,7 @@ Amennyiben a Maven build vagy site generálás hibát dob
 (`java.lang.OutOfMemoryError: Java heap space`), hogy nincs elég memória,
 akkor be kell állítanunk a `MAVEN_OPTS` környezeti változót.
 
-```
+```shell
 MAVEN_OPTS="-Xmx1024m -Xms512m"
 ```
 

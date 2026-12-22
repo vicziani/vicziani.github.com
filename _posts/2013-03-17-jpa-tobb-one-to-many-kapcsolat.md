@@ -76,7 +76,7 @@ Finomabban szabályozható, ha a
 lekérdezésben adom meg, hogy mit akarok betölteni. Erre a join fetch
 való. Írjuk is át a lekérdezést, hogy a következő lekérdezést használja:
 
-```plain
+```text
 select distinct e from Employee e
   join fetch e.phones
   join fetch e.addresses where e.id = :id
@@ -84,7 +84,7 @@ select distinct e from Employee e
 
 Ekkor a következő kivételt kapjuk:
 
-```plain
+```text
 Caused by: java.lang.IllegalArgumentException: org.hibernate.loader.MultipleBagFetchException: cannot simultaneously fetch multiple bags: [employees.Employee.addresses, employees.Employee.phones]
 ```
 

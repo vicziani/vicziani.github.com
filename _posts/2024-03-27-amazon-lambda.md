@@ -441,7 +441,7 @@ példányon keresztül meghívja a függvényt.
 
 Közben `info` szinten naplóz:
 
-```
+```text
 2024-05-06T11:41:37.989Z  INFO 8 --- [           main] o.s.c.f.adapter.aws.FunctionInvoker      : Locating function: 'null'
 2024-05-06T11:41:38.006Z  INFO 8 --- [           main] o.s.c.f.adapter.aws.FunctionInvoker      : Located function: 'hello'
 2024-05-06T11:41:38.041Z  INFO 8 --- [           main] o.s.c.f.adapter.aws.AWSLambdaUtils       : Received: 
@@ -589,7 +589,7 @@ Ezután csak deploy-olni kell. Ehhez meg kell nyomni a _Deploy API_ gombot, majd
 értéket. Ezután megjelenik egy _Invoke URL_, mely értéke valami hasonló: `https://abc.execute-api.eu-central-1.amazonaws.com/production`.
 Ide már küldhető is a kérés:
 
-```
+```http
 POST https://jsbz878wuc.execute-api.eu-central-1.amazonaws.com/production/
 Content-Type: application/json
 

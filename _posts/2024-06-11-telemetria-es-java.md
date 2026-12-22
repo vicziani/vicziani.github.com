@@ -55,7 +55,7 @@ jövő spaneket lehet összerendezni egy trace alá. Ehhez persze a service-ek k
 
 A legismertebb talán a napló, mely az adott szolgáltatásban lévő eseményeket tartalmazza, ún. napló bejegyzésként (_log record_).
 
-```plain
+```text
 2024-06-11 21:45:22 DEBUG hello.HelloApplication                   Running with Spring Boot v3.1.4, Spring v6.0.12
 2024-06-11 21:45:22 INFO  hello.HelloApplication                   No active profile set, falling back to 1 default profile: "default"
 2024-06-11 21:45:24 INFO  o.s.b.w.embedded.tomcat.TomcatWebServer  Tomcat initialized with port(s): 8080 (http)

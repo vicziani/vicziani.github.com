@@ -47,7 +47,7 @@ projekt felépítését.
 Azért, hogy struktúráltabb legyen, és jobban hasonlítson egy valódi projektre, a `fizzbuzz.py`
 modul (fájl) a `jtechlog` csomagba került.
 
-```
+```text
 jtechlog-python/
 └── jtechlog/
     └── fizzbuzz.py
@@ -73,7 +73,7 @@ valamint a projektben használt függőségek. A `venv` a Python része a 3.3 ve
 Egy virtual environment létrehozás a következőképp működik, a legjobb módja, ha Python modulként
 futtatjuk a következőképp a projektünk gyökérkönyvtárában:
 
-```
+```shell
 python3 -m venv venv
 ```
 
@@ -82,7 +82,7 @@ virtual environment.
 
 Ekkor létrejön valami hasonló könyvtárszerkezet:
 
-```
+```text
 bin
 include
 lib
@@ -96,13 +96,13 @@ A `venv` könyvtárat vegyük fel a `.gitignore` fájlba.
 Amennyiben parancs sorban akarjuk használni a Python parancsokat, az adott virtual environmentet aktiválni kell.
 Ehhez adjuk ki a következő parancsot a projektünk gyökérkönyvtárában, ahol kiadtunk az előző parancsot is:
 
-```
+```shell
 source venv/bin/activate
 ```
 
 Figyeljük meg, hogy a `source` paranccsal futtatjuk. Ekkor a prompt is mutatja, hogy virtual environmentben vagyunk, nálam pl.:
 
-```
+```text
 (venv) vicziani@viprobook:~/Documents/projects/jtechlog-python
 ```
 
@@ -110,7 +110,7 @@ Ezután ha kiadjuk pl. a `python` parancsot, a `venv` virtal environmentben tele
 
 A környezet deaktiválhatjuk is, visszatérve a globális Python telepítésre:
 
-```
+```shell
 deactivate
 ```
 
@@ -128,7 +128,7 @@ szabályokat adjunk meg a verziószámokra vonatkozóan is. Érdemes mindig expl
 A `pip` a következő paranccsal futtatható, hogy felolvassa a `requirements.txt` állományt, és telepítse a benne felsorolt
 függőségeket:
 
-```
+```shell
 pip install -Ur requirements.txt
 ```
 
@@ -141,7 +141,7 @@ build rendszert, aminek használatával reprodukálhatóak a buildek, és nem ke
 Erre kitűnő megoldás lehet a `make`, mely a C programozási nyelvvel együtt terjedt el, de nekünk is tökéletes lesz. Ennek
 konfigurálására a `Makefile` fájlt használjuk, nézzük meg ennek kiindulási verzióját:
 
-```
+```makefile
 install: venv/bin/activate
 venv/bin/activate: requirements.txt
         test -d venv || python3 -m venv venv
@@ -168,7 +168,7 @@ használható, valamint a kódlefedettség is egyszerűbben illeszhető. Szóba 
 
 Tegyük be a `requirements.txt` állományba:
 
-```
+```text
 pytest==4.0.1
 ```
 
@@ -187,7 +187,7 @@ Látható, hogy a `jtechlog` csomag `fizzbuzz` moduljából importáljuk a `fizz
 A teszteket azonban a legegyszerűbb installált modulokon futtatni, ezért installálni kell a modulunkat a következő paranccsal, ami szintén
 bekerült a `Makefile`-ba:
 
-```
+```shell
 venv/bin/pip install -e .
 ```
 
@@ -210,7 +210,7 @@ setup(name='jtechlog',
 
 A `make` parancsot futtatva már installálva lesz a modulunk:
 
-```
+```text
 Obtaining file:///home/vicziani/Documents/projects/jtechlog-python
 Installing collected packages: jtechlog
   Found existing installation: jtechlog 1.0
@@ -222,7 +222,7 @@ Successfully installed jtechlog
 
 A teszteket futtatni a `pytest` parancs kiadásával lehet. Be is került egy új szabály a `Makefile` fájlba:
 
-```
+```makefile
 test: install
         venv/bin/pytest
 ```
@@ -230,7 +230,7 @@ test: install
 Ez azt is jelenti, hogy a tesztek futtatásának előfeltétele az `install`. Futtatáskor (`make test` paranccsal)
 valami hasonlót kapunk:
 
-```
+```text
 ============================= test session starts =============================
 platform win32 -- Python 3.6.4, pytest-4.0.1, py-1.7.0, pluggy-0.8.0
 rootdir: D:\vicziani\Work\jtechlog-python, inifile:
@@ -245,14 +245,14 @@ A tesztlefedettséget a `coverage` modullal ([coveragepy on GitHub](https://gith
 mérem, melyet a `pytest` modulhoz a pytest coverage pluginnal illesztettem ([pytest-cov on GitHub](https://github.com/pytest-dev/pytest-cov/)).
 Ezért mindkettő bekerült a `requirements.txt` fájlba:
 
-```
+```text
 pytest-cov==2.6.0
 coverage==4.5.2
 ```
 
 A tesztek futtatásakor kiadott parancsot a következőképp kell módosítani, hogy lefedettséget is mérjen:
 
-```
+```shell
 venv/bin/pytest --cov=jtechlog --cov-report xml
 ```
 
@@ -261,7 +261,7 @@ létrejön a `.coverage` és a `coverage.xml` állomány, melyet érdemes elhely
 
 A Python forráskód elemzésre a [Pylint](https://www.pylint.org/) eszközt választottam. Szintén fel kell venni a `requirements.txt` fájlba:
 
-```
+```text
 pylint==2.2.2
 ```
 
@@ -269,21 +269,21 @@ Majd újra `make` kiadása következhet.
 
 A `pylint` a következő paranccsal futtatható:
 
-```
+```shell
 venv/bin/pylint jtechlog
 ```
 
 Azonban ha be akarjuk kötni a SonarQube-ba, speciális üzenetformátumot kell alkalmaznunk, valamint nincs szükség a teljes riportra.
 Így a parancs:
 
-```
+```shell
 venv/bin/pylint --rcfile=.pylintrc jtechlog -r n > pylint-report.txt
 ```
 
 A SonarQube a kimenetként előállt `pylint-report.txt` állományt fogja feldolgozni. A `pylint` konfigurációja a
 `.pylintrc` állományban található, melynek tartalma:
 
-```
+```ini
 [MESSAGES CONTROL]
 msg-template="{path}:{line}: [{msg_id}({symbol}), {obj}] {msg}"
 
@@ -297,7 +297,7 @@ Mivel előállt a kódminőség ellenőrzést tartalmazó `pylint-report.txt` á
 `coverage.xml`, már csak a SonarQube-ba kell betölteni. Ehhez a [SonarScanner CLI](https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/scanners/sonarscanner)
 kell használnunk, melyet csak ki kell csomagolnunk, majd meghívnunk. A konfigurációs állománya magáért beszél:
 
-```
+```properties
 sonar.projectKey=jtechlog-python
 sonar.sources=jtechlog
 sonar.host.url=http://localhost
@@ -309,7 +309,7 @@ sonar.python.coverage.reportPath=coverage.xml
 
 Futtatásához a következővel bővítettem a `Makefile` fájlt:
 
-```
+```makefile
 sonar: install
         /opt/sonar-scanner-3.2.0.1227/bin/sonar-scanner
 ```

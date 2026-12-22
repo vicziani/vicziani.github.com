@@ -13,7 +13,7 @@ Amikor a JExcelAPI-t használva be akartam tölteni egy fájlt, írni bele,
 majd elmenteni, kivételt kaptam Linux-on (Windows-on tökéletesen
 működött):
 
-```
+```text
 Caused by: java.lang.ArrayIndexOutOfBoundsException
 at java.lang.System.arraycopy(Native Method)
 at jxl.biff.StringHelper.getBytes(StringHelper.java:127)

@@ -83,7 +83,7 @@ A Unicode egy szabvány, mely leírja a különböző írásrendszerek egységes
 Nézzük tehát, hogy hogyan lehet a DejaVu LGC betűkészletet beágyazni PDFBox esetén. Ha olyan karaktert használunk, amit a standard 14 betűkészlet nem
 tud ábrázolni, kivételt kapunk.
 
-```
+```text
 java.lang.IllegalArgumentException: U+0171 ('udblacute') is not available in this font Helvetica (generic: NimbusSanL-Regu) encoding: WinAnsiEncoding
   at org.apache.pdfbox.pdmodel.font.PDType1Font.encode(PDType1Font.java:406)
 ```
@@ -148,7 +148,7 @@ Amennyiben DocBook formátumból akarunk PDF formátumot generálni, a Docbkx Ma
 XSL-FO formátumba konvertál, majd FOP-pal PDF formátumba. Amennyiben nem talál megfelelő betűkészletet, a következő
 hibaüzenetet írja ki:
 
-```
+```text
 75 [main] WARN org.apache.fop.apps.FOUserAgent  - Glyph "ű" (0x171, udblacute) not available in font "DejaVuLGCSerif".
 ```
 

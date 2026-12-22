@@ -69,7 +69,7 @@ bonyolultabb az elemzése.
 
 Egyszerűbb dolgokat még meg tudunk oldani, pl. kérjük le a futó szálak neveit (ezek idézőjellel kezdődnek):
 
-```
+```shell
 $grep "^\"" threaddump.txt
 
 "Reference Handler" #2 daemon prio=10 os_prio=2 cpu=0.00ms elapsed=4616.87s tid=0x0000014dd23dc000 nid=0x241c waiting on condition  [0x00000047e99ff000]
@@ -85,7 +85,7 @@ szálak (`GC Thread#0`, `G1 Young RemSet Sampling`, stb.), a Tomcathez és Sprin
 A szálak legnagyobb részét mégis a `http-nio-8080-exec` kezdetű szálak teszik ki, melyek a http kérések kiszolgálását végzik.
 Számoljuk meg, mennyi van ebből!
 
-```
+```shell
 $grep "http-nio-8080-exec" threaddump.txt | wc -l
 
 22
@@ -105,7 +105,7 @@ Sajnos a `Threads class SMR info` részt nem tudja értelmezni, azt hagyjuk mi i
 
 A következő paranccsal számoljuk meg a szálak számát. Ehhez a `count` terminált kell használni.
 
-```
+```shell
 $mjprof count < threaddump.txt
 
 53
@@ -116,7 +116,7 @@ Ehhez a `contains` filtert kell használni. Ennek első paraméterként (figyelj
 perjelek közé kell írni, és egymástól vesszővel elválasztani) a szál tulajdonságát kell írni, második paraméterként a szöveget, melyre
 szűrünk.
 
-```
+```shell
 $mjprof contains/name,http-nio-8080-exec/.count < threaddump.txt
 
 22
@@ -128,7 +128,7 @@ Annyira megtetszett az eszköz, hogy azért, hogy ne kelljen a futtatásához le
 path-ba tenni, JDK-t beállítani, létrehoztam és publikáltam egy [Docker image-et is](https://github.com/vicziani/mjprof-docker),
 így akinek Docker van telepítve a gépére, azonnal tudja használni:
 
-```
+```shell
 $docker run --rm -i vicziani/mjprof contains/name,http-nio-8080-exec/.count < threaddump.txt
 ```
 
@@ -137,7 +137,7 @@ szűrünk. Ezen kívül lehetne a szál állapotára, azonosítójára, sőt, a 
 Mivel a saját osztályaink a `training.employees` csomagban vannak, szűrjünk rá azokra a
 szálakra, melyeknek a stack trace-ében szerepel ez a szó.
 
-```
+```shell
 $mjprof contains/stack,training.employees/.count < threaddump.txt
 
 20
@@ -149,14 +149,14 @@ Ebből látszik, hogy 20 szál van, amiben ez szerepel. Ez teljesen logikus, his
 A legérdekesebb funkció nekem mégis az, hogy képes csoportosítani, és egy darab
 fa szerkezetben megjeleníteni az összes hívást.
 
-```
+```shell
 $mjprof contains/stack,training.employees/.tree < threaddump.txt
 ```
 
 Ez azonban még mindig elég sok információ, szerepeltessük benne csak a
 saját csomagunkban található osztályokat.
 
-```
+```shell
 $mjprof frame/training.employees/.tree < threaddump.txt
 
  23.08%    [9/39]\ at training.employees.EmployeesController.createEmployee(EmployeesController.java:44)
@@ -174,7 +174,7 @@ Ez már gyönyörűszépen mutatja, hogy 9 szál a `createEmployee()` metódusba
 
 Most már csak az érdekel, hogy mit csinál a maradék 2 szál.
 
-```
+```shell
 $mjprof contains/name,http-nio-8080-exec/.-contains/stack,training.employees/.tree < threaddump.txt
 
 100.00%     [2/2]\ at java.lang.Thread.run(java.base@13.0.1/Thread.java:830)
@@ -195,7 +195,7 @@ Ezek láthatóan új bejövő http kapcsolatokra várnak.
 
 Nézzük meg, hogy ezek milyen állapotban vannak:
 
-```
+```shell
 $mjprof contains/name,http-nio-8080-exec/.-contains/stack,training.employees/.-prop/stack/ < threaddump.txt
 
 "http-nio-8080-exec-34" prio=5 tid=0x0000014ddaf08000 nid=0x3bd0 waiting on condition  [0x00000047ebffe000]
@@ -209,7 +209,7 @@ Láthatóan `TIMED_WAITING` állapotban.
 
 Kérjük le azokat a szálakat, amikben szerepel a saját csomagunk.
 
-```
+```shell
 $mjprof contains/name,http-nio-8080-exec/.contains/stack,training.employees/.-prop/stack/ < threaddump.txt
 ```
 
@@ -217,7 +217,7 @@ Ekkor látszik, hogy itt `RUNNABLE` és `TIMED_WAITING` szálak is vannak.
 
 Kérjük le, hogy hány szál beszélget az adatbázissal.
 
-```
+```shell
 $mjprof contains/name,http-nio-8080-exec/.contains/stack,org.mariadb/.count < threaddump.txt
 
 10
@@ -228,7 +228,7 @@ ez a [HikariCP](https://github.com/brettwooldridge/HikariCP) `maximumPoolSize` p
 
 Rendben, de mit csinálnak a `TIMED_WAITING` állapotban lévő (alvó) szálak?
 
-```
+```shell
 $mjprof contains/stack,training/.sleeping < threaddump.txt
 ```
 

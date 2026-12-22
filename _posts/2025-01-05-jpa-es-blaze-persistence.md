@@ -48,7 +48,7 @@ public List<Employee> findAllSalaryGreaterThan(long minSalary) {
 
 Az így előállított kód a következő JPQL kifejezésnek felel meg:
 
-```plain
+```text
 select e from Employee e where e.salary > :salary
 ```
 
@@ -150,13 +150,13 @@ Ennek a megoldásnak több hátránya is van:
 
 A JPA használatával is lehet közvetlenül DTO-t lekérdezni, az ún. projection query használatával.
 
-```plain
+```text
 select new training.employees.dtos.EmployeeDto(e.id, e.name) from Employee e
 ```
 
 Abban az esetben, ha másik DTO-t akarunk használni, újabb lekérdezést kell írnunk.
 
-```plain
+```text
 select new training.employees.dtos.EmployeeWithSalaryDto(e.id, e.name, e.salary) from Employee e
 ```
 
@@ -336,7 +336,7 @@ System.out.println(Arrays.toString(employees.getKeysetPage().getHighest().getTup
 
 Ekkor a következőt írja ki:
 
-```plain
+```text
 [John Doe 000, 533]
 [John Doe 009, 542]
 ```
@@ -353,7 +353,7 @@ Azaz a 10. elemtől kérünk le még 10 elemet.
 
 Itt az SQL lekérdezést és a paramétereket érdemes megvizsgálni:
 
-```plain
+```text
 select e1_0.id,e1_0.department,e1_0.name,e1_0.salary,e1_0.year_of_birth,(select count(*) from employees e2_0) from employees e1_0 where ((e1_0.name>? or e1_0.name is null) or (e1_0.name=? and e1_0.id>?)) order by e1_0.name,e1_0.id offset ? rows fetch first ? rows only
 
 binding parameter (1:VARCHAR) <- [John Doe 009]
@@ -386,7 +386,7 @@ lekérdezéseket fogadjon el).
 
 A következő lekérdezés pl. azt adja vissza, hogy egy alkalmazott a szervezeti egységén belül az szervezeti egységenkénti összes fizetés hány százalékát kapja.
 
-```plain
+```text
 select new training.employeesblaze.dtos.EmployeeSalaryPercent(
 e.name,
 e.department,
@@ -398,7 +398,7 @@ from Employee e
 
 Vegyük a következő fizetéseket:
 
-```plain
+```text
     Név      Fizetés   Szervezeti egység  
  ---------- --------- ------------------- 
   John Doe   200_000   IT                 
@@ -416,7 +416,7 @@ select e1_0.name,e1_0.department,sum(e1_0.salary) over(partition by e1_0.departm
 
 A lekérdezés eredménye:
 
-```plain
+```text
     name     department    sum           ?column?         
  ---------- ------------ -------- ----------------------- 
   John Doe   IT           200000                     100  
@@ -451,7 +451,7 @@ Ugyanúgy a JPA ugyan nem támogatja, de a Hibernate igen.
 
 Egy példa JPA lekérdezés:
 
-```plain
+```text
 with data as (
             select e.department as department, sum(e.salary) as sumSalary from Employee e group by e.department      
         )

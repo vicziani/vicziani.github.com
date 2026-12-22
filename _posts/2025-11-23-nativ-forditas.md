@@ -85,7 +85,7 @@ $ native-image hello.HelloMain
 
 A következő hibaüzenetet kaptam:
 
-```
+```text
 ========================================================================================================================
 GraalVM Native Image: Generating 'hello.hellomain' (executable)...
 ========================================================================================================================
@@ -305,7 +305,7 @@ $ ./mvnw -Pnative native:compile
 
 Látható, hogy build közben ez is használja a repository-t:
 
-```
+```text
 [INFO] --- native:0.11.3:add-reachability-metadata (add-reachability-metadata) @ hello-spring-boot ---
 [INFO] [graalvm reachability metadata repository for ch.qos.logback:logback-classic:1.5.22]: Configuration directory not found. Trying latest version.
 [INFO] [graalvm reachability metadata repository for ch.qos.logback:logback-classic:1.5.22]: Configuration directory is ch.qos.logback/logback-classic/1.4.9
@@ -316,7 +316,7 @@ Látható, hogy build közben ez is használja a repository-t:
 
 A build nálam több, mint 4 percig tartott. A Spring Boot 4 esetén csak Java 25 használható, ellenkező esetben a következő hibaüzenetet kaptam.
 
-```
+```text
 Application run failed
 org.springframework.boot.SpringApplication$NativeImageRequirementsException: Native Image requirements not met. Native Image must support at least Java 25 but Java 17 was detected
 ```
@@ -340,7 +340,7 @@ Docker image-et is gyártson le.
 
 És akkor egy kis összehasonlítás:
 
-```
+```shell
 $ docker images
                                                                                                                                             i Info →   U  In Use
 IMAGE                                             ID             DISK USAGE   CONTENT SIZE   EXTRA
@@ -348,7 +348,7 @@ vicziani/lwsapp:dev-latest                        e72261546d21        740MB     
 vicziani/lwsapp:dev-native-latest                 619bc722c4f1        236MB         59.6MB
 ```
 
-```
+```shell
 $ docker run -d -p 8080:8080 --name my-lwsapp vicziani/lwsapp:dev-latest
 
 Started LearnWebservicesApp in 5.005 seconds (process running for 5.629)
@@ -358,7 +358,7 @@ $  docker run -d -p 8081:8080 --name my-lwsapp-native vicziani/lwsapp:dev-native
 Started LearnWebservicesApp in 0.45 seconds (process running for 0.606)
 ```
 
-```
+```shell
 $ docker stats --no-stream
 
 CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O      PIDS

@@ -70,14 +70,14 @@ public class LoggerDao {
 
 Látható, hogy a kódban még nem helyeztünk el a tranzakciókra vonatkozó utasításokat, így a következő kivételt kapjuk:
 
-```
+```text
 Caused by: javax.persistence.TransactionRequiredException: No EntityManager with actual transaction available for current thread - cannot reliably process 'persist' call
 ```
 
 Ezért a `saveEmployee()` metódust ellátjuk a `@Transactional` annotációval. Ekkor az `Employee` és `LogEntry` entitás is lementésre kerül.
 A `org.springframework.transaction` csomag és az `org.springframework.orm.jpa.JpaTransactionManager` osztály naplózását `TRACE` szintre állítottam, hogy nyomon tudjuk követni, hogy mi történt. Ha megnézzük a naplót, akkor ilyen üzeneteket láthatunk:
 
-```
+```text
 2018-10-29 20:05:24.335 DEBUG 4636 --- [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [jtechlog.springtransaction.EmployeeDao.saveEmployee]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
 2018-10-29 20:05:24.337 TRACE 4636 --- [           main] o.s.t.i.TransactionInterceptor           : Getting transaction for [jtechlog.springtransaction.EmployeeDao.saveEmployee]
 
@@ -91,7 +91,7 @@ Most nézzük meg, hogy mi történik, ha egy `IllegalArgumentException` kivéte
 
 Az első furcsaság, ami azonnal kiderül a stacktrace-ből:
 
-```
+```text
 org.springframework.dao.InvalidDataAccessApiUsageException: Cannot create employee with name starting with lowercase character; nested exception is java.lang.IllegalArgumentException: Cannot create employee with name starting with lowercase character
 ```
 
@@ -102,7 +102,7 @@ a `throws IllegalArgumentException` résszel, máris az `IllegalArgumentExceptio
 
 A logból a következő olvasható ki:
 
-```
+```text
 2018-10-29 21:36:45.483 DEBUG 5746 --- [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [jtechlog.springtransaction.EmployeeDao.saveEmployee]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
 
 2018-10-29 21:36:45.553 TRACE 5746 --- [           main] o.s.t.i.RuleBasedTransactionAttribute    : Applying rules to determine whether transaction should rollback on java.lang.IllegalArgumentException: Cannot create employee with name starting with lowercase character
@@ -120,7 +120,7 @@ Tegyük a `LoggerDao` osztály `saveLog()` metódusára a `@Transactional(Transa
 
 Ide vonatkozó naplóbejegyzések:
 
-```
+```text
 2018-10-29 21:56:49.584 DEBUG 5992 --- [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [jtechlog.springtransaction.EmployeeDao.saveEmployee]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
 
 2018-10-29 21:56:49.643 DEBUG 5992 --- [           main] o.s.orm.jpa.JpaTransactionManager        : Suspending current transaction, creating new transaction with name [jtechlog.springtransaction.LoggerDao.saveLog]
@@ -166,13 +166,13 @@ Ebben az esetben sikeresen lefut a teszteset, és mindkét táblába bekerül az
 
 Azonban most tegyünk a `saveLog()` metódusra egy `@Transactional` annotációt. Elvileg ugyanannak kéne történnie, hiszen a `@Transactional` annotáció alapértéke a `REQUIRED` propagációs szint. Azonban a `saveEmployee()` metódus hívásakor a következő kivételt kapjuk:
 
-```
+```text
 org.springframework.orm.jpa.JpaSystemException: Transaction was marked for rollback only; cannot commit; nested exception is org.hibernate.TransactionException: Transaction was marked for rollback only; cannot commit
 ```
 
 Azaz nem tud commit műveletet elvégezni. Nézzük a naplóbejegyzéseket:
 
-```
+```text
 2018-10-29 22:10:07.819 DEBUG 6916 --- [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [jtechlog.springtransaction.EmployeeDao.saveEmployee]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
 
 2018-10-29 22:10:07.913 TRACE 6916 --- [           main] o.s.t.i.RuleBasedTransactionAttribute    : No relevant rollback rule found: applying default rules

@@ -32,6 +32,6 @@ Itt láthatjuk, hogy több ilyen is van megadva, alapesetben a
 `Ports01Bindings`, mely `ports-01` néven fut, már 100-as eltolást alkalmaz.
 Ennek aktiválásához indítsuk a JBosst a következő paranccsal:
 
-```
+```shell
 run -Djboss.service.binding.set=ports-01
 ```

@@ -18,7 +18,7 @@ Talán a legismertebb a `Cache-Control` használata. Az alapötlet az, hogy utas
 
 A következő fejléc bejegyzés tehát azt mondja meg a böngészőnek, hogy amennyiben a következő órában (60 * 60 másodperc) újra hivatkozás történik az adott erőforrásra, azt ne kérje el újra a szervertől.
 
-```
+```text
 Cache-Control: max-age=3600
 ```
 
@@ -28,7 +28,7 @@ A `Cache-Control` bejegyzésnek további értékek is adhatóak. A `no-store` p�
 
 Azonban a statikus erőforrások esetén ez az eszköztár számunkra nem megfelelő. Hiszen egyrészt szeretnénk nagyra állítani a cache időtartamát, hogy a lehető legkevesebb kérés érkezzen a szerverhez, azonban ha új verziót teszünk ki, azt szeretnénk, hogy a böngészők erről azonnal értesüljenek. Ehhez azon kívül, hogy a `max-age` értékét magasra állítjuk, még azt is meg kell tennünk, hogy az erőforrás címébe beletesszük a verziószámot is, például a következőképpen, ahol a verziószám az `1.0`.
 
-```
+```text
 http://localhost:8080/css/1.0/jtechlog.css
 ```
 

@@ -172,7 +172,7 @@ Egy adott elem és annak leszármazottainak lekérdezése tehát a következő
 JPA lekérdezéssel adható meg, ahol az első paraméter a kiválasztott elem
 bal értéke, a második paraméter a kiválasztott elem jobb értéke:
 
-```plain
+```text
 SELECT node FROM Node node WHERE node.left BETWEEN :first AND :last ORDER BY node.left
 ```
 
@@ -205,7 +205,7 @@ melynek a jobb értéke nagyobb, vagy egyenlő, mint a beszúrandó elem bal
 értéke, hozzá kell adni 2-t. Ez két egyszerű JPA bulk update művelettel
 is elvégezhető, ahol a paraméter a beillesztendő elem bal értéke:
 
-```plain
+```text
 UPDATE Node node SET node.left = node.left + 2 WHERE node.left >= :position
 UPDATE Node node SET node.right = node.right + 2 WHERE node.right >= :position
 ```
@@ -233,7 +233,7 @@ mint a kiválaszott elem jobb értéke. Ezt tehát a következő JPA
 lekérdezéssel kapjuk meg, ahol az első paraméter a kiválasztott elem
 jobb, a második a bal értéke:
 
-```plain
+```text
 SELECT node FROM Node node WHERE node.left < :left AND node.right > :right ORDER BY node.left
 ```
 

@@ -17,7 +17,7 @@ gyorsan vissza lehet állítani:
     SDK30/eclipse/configuration/config.ini` állományt (nálam: `C:\Program Files\IBM\WebSphere MQ\eclipseSDK33\eclipse\configuration\config.ini`)
 -   Írd be a következő két sort:
 
-```
+```properties
 org.osgi.framework.language=en
 osgi.nl=en_US
 ```

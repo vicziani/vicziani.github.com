@@ -86,7 +86,7 @@ alkalmazáson kívül, a web konténerben. Ezt a
 következőképpen. A példában nézzük, hogy kell egy MySQL adatbázishoz
 kapcsolódni.
 
-```
+```xml
 <Resource name="JTechLogDS" auth="Container" type="javax.sql.DataSource"
         maxActive="100" maxIdle="30" maxWait="10000"
         username="jtechlog" password="jtechlog12" driverClassName="com.mysql.jdbc.Driver"
@@ -104,7 +104,7 @@ Tomcat specifikus context.xml konfigurációs állományban kell ezeket
 definiálni, vagy a web.xml-ben kell ezeket megadni. Nézzük először az
 első megoldást:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Context path="/jtechlog" >
 <ResourceLink global="JTechLogDS" name="jdbc/JTechLogLocalDS" type="javax.sql.DataSource"/>
@@ -119,7 +119,7 @@ Ezzel ekvivalens megoldás, ha a logikai neveket a WEB-INF/web.xml
 Az így, a JNDI-be regisztrált objektumokhoz Java-ból a következő módon
 tudunk hozzáférni:
 
-```
+```java
 Context ctx = new InitialContext();
 
 DataSource ds = (DataSource) ctx.lookup("java:comp/env/jdbc/JTechLogLocalDS");

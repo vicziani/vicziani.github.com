@@ -120,7 +120,7 @@ hogy az alkalmazottak milyen szakértelmekkel rendelkeznek.
 
 A csomagszerkezet a következő legyen:
 
-```
+```text
 mentioring-app/
 ├─ acquiredskills
 │  ├─ internal/

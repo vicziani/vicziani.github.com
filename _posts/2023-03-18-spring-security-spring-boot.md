@@ -226,7 +226,7 @@ class BCryptTest {
 
 Ennek eredménye:
 
-```plain
+```text
 $2a$10$WK5DYDlnywXj9Yni1kj4WOdEpBOriamVlY8UI8Isa38ermsz1TH4S
 ```
 

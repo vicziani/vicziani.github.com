@@ -13,7 +13,7 @@ Párosítsátok össze, hogy melyik szoftver melyik verziószámnál tart.
 (Legstabilabb verzió.) Megpróbáltam ismert, vagy ezen az oldalon már
 emlegetett programokat összeválogatni.
 
-```
+```text
   J2EE                     1.0.4
   J2SE                     2.0.2
   J2ME Wireless Toolkit    1.02

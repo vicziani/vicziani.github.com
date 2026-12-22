@@ -69,7 +69,7 @@ is figyelmeztet minket. Indítás után ez elérhető a `http://localhost:9000` 
 
 Amennyiben Maven projektünk van, az elemzés konfiguráció nélkül azonnal futtatható a következő parancs kiadásával:
 
-```
+```shell
 mvn clean verify sonar:sonar
 ```
 
@@ -82,7 +82,7 @@ Ekkor azonban még nincs teszt lefedettség, ehhez egy külön eszközt kell has
 
 Amennyiben JaCoCo-t választjuk, elegendő a következő parancsot kiadni:
 
-```
+```shell
 mvn clean org.jacoco:jacoco-maven-plugin:prepare-agent verify sonar:sonar -Dmaven.test.failure.ignore=true
 ```
 
