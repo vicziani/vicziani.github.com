@@ -87,7 +87,7 @@ Ennek payload része:
 Az aláírás `HS512` algoritmussal történt, a secret `jtechlog`, ezzel lehet az aláírást és ezzel a JWT tokent ellenőrizni.
 Ez a `https://jwt.io/#debugger` címen is megtehető.
 
-![JWT Debugger](/artifacts/posts/images/jwt-debugger_750.png)
+![JWT Debugger](/artifacts/posts/2019-03-18-jwt-es-spring-security/jwt-debugger_750.png)
 
 Természetesen a token birtoklása belépést biztosít az azt kiállító rendszerbe, ezért nagyon kell rá vigyázni.
 Mindig használjunk https protokollt, és válasszunk meg reális lejárati időt.
@@ -325,4 +325,4 @@ Cookie: access_token=aaa.bbb.ccc
 És végül álljon itt egy gif animáció (a képre kattintva elérhető), mely bemutatja, hogy működik a bejelentkezés
 Postmannel.
 
-<a href="/artifacts/posts/images/jwt-postman.gif" class="glightbox"><img src="/artifacts/posts/images/jwt-postman_750.png" alt="RESTful hívások Postmannel" /></a>
+<a href="/artifacts/posts/2019-03-18-jwt-es-spring-security/jwt-postman.gif" class="glightbox"><img src="/artifacts/posts/2019-03-18-jwt-es-spring-security/jwt-postman_750.png" alt="RESTful hívások Postmannel" /></a>

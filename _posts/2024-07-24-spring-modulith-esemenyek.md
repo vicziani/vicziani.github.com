@@ -38,7 +38,7 @@ Adott egy több modulból álló alkalmazás. Az `Employees` modul az alkalmazot
 a `Skills` a képzettségeket, és az `AcquiredSkills` pedig az alkalmazottakhoz kapcsolódó
 képzettségeket kezeli. 
 
-![Modulok](/artifacts/posts/images/mentoring-app.drawio.png)
+![Modulok](/artifacts/posts/2024-07-24-spring-modulith-esemenyek/mentoring-app.drawio.png)
 
 Az `Employees` modul az alkalmazott törlésekor
 dob egy eseményt az `EmployeeService` `deleteEmployee()` metódusában,

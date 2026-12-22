@@ -18,7 +18,7 @@ meg commentben.
 
 ### James Gosling
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/james_gosling.jpg" alt="James Gosling" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/james_gosling.jpg" alt="James Gosling" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Amennyiben történeti sorrendben akarunk haladni, az ő nevét kell először
 megemlíteni. A Sun alkalmazottjaként alkotta meg a Java nyelvet, és
 implementálta az első fordítót és virtuális gépet. Mikor a Sunt
@@ -33,7 +33,7 @@ JavaFX-nek.
 
 ### Jaroslav Tulach
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/jaroslav_tulach.jpg" alt="Jaroslav Tulach" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/jaroslav_tulach.jpg" alt="Jaroslav Tulach" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 Ha már Oracle és NetBeans, akkor legyen ő a következő a sorban. A NetBeans
 egyik alapítója, jelenleg architect az Oracle-nél. Ő az írója a
 [Practical API Design](http://wiki.apidesign.org) könyvnek, mely a
@@ -47,7 +47,7 @@ platformon, vastag kliensként és böngészőben is futtatni.
 
 ### Geertjan Wielenga
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/geertjan_wielenga_x200.png" alt="Geertjan Wielenga" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/geertjan_wielenga_x200.png" alt="Geertjan Wielenga" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Az Oracle és NetBeans íven haladva következzen ő. Product Manager az
 Oracle-nél, és a NetBeanssel foglalkozik. Rettentő sokat bloggol és
 twitterezik a témában. Nagyon közvetlen személyiség, válaszol a
@@ -62,7 +62,7 @@ helpben.
 
 ### Simon Ritter
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/simon_ritter_x200.jpg" alt="Simon Ritter" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/simon_ritter_x200.jpg" alt="Simon Ritter" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 A Java evangelisták vezetője az Oracle-nél. Minden konferencián ott van,
 Magyarországon is volt a Java konferencián, mikor még nagy Sunos
 rendezvény volt. Irigyelni való figura, az a dolga, hogy játszik, mindig
@@ -74,7 +74,7 @@ Mindstorms](http://www.lego.com/en-us/mindstorms), Raspberry Pi,
 
 ### Kohsuke Kawaguchi
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/kohsuke_kawaguchi.jpg" alt="Kohsuke Kawaguchi" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/kohsuke_kawaguchi.jpg" alt="Kohsuke Kawaguchi" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Ha
 már játék és Oracle, az ő nevét sem hagyhatjuk ki. Szintén a Sunnál
 emelkedett ki mint ifjú titán, még a JAX-WS RI forrásában
@@ -89,7 +89,7 @@ cégnél, mely a Jenkisre alapozva próbál üzleti modellt építeni.
 
 ### Joshua Bloch
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/joshua_bloch.jpg" alt="Joshua Bloch" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/joshua_bloch.jpg" alt="Joshua Bloch" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 Az API vonalon maradva ismerkedjünk meg vele. A Java nyelv és API bizonyos
 részeinek kidolgozásával foglalkozott a Sunnál, leghíresebb munkája a
 Java Collections Framework, melyet minden Java fejlesztő ismer, és a mai
@@ -105,7 +105,7 @@ vezető architect volt a Google-nél.
 
 ### Doug Lea
 
-<a href="#"><img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/doug_lea_x200.jpg" alt="Doug Lea" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/></a>
+<a href="#"><img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/doug_lea_x200.jpg" alt="Doug Lea" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/></a>
 A fentebb említett Java Concurrency in Practice könyv társszerzője, a téma
 egyik legnagyobb szakértője, egyetemi tanár. A [Java Community
 Process](https://jcp.org) tagjaként vezetője volt a [JSR 166:
@@ -116,7 +116,7 @@ szabványnak, mely a Java 5 egyik legnagyobb újdonsága.
 
 ### Adam Bien
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/adam_bien_x200.png" alt="Adam Bien" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/adam_bien_x200.png" alt="Adam Bien" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 Szabadúszó
 Java fejlesztő és architect a kezdetektől. A [Real World Java EE
 Patterns—Rethinking Best Practices](http://realworldpatterns.com/) és
@@ -137,7 +137,7 @@ videót](https://www.youtube.com/watch?v=0g_VwojiENY).
 
 ### Arun Gupta
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/arun_gupta.jpg" alt="Arun Gupta" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/arun_gupta.jpg" alt="Arun Gupta" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Az
 Oracle-nél volt Java EE evangelista, a Glassfish hívő, és nagy
 felbolydulást keltett, mikor 2013 októberében átment a RedHathez, mikor
@@ -152,7 +152,7 @@ Több könyvet írt Java EE témában.
 
 ### Rod Johnson
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/rod_johnson.jpg" alt="Rod Johnson" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/rod_johnson.jpg" alt="Rod Johnson" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 Most
 menjünk el kicsit a keretrendszerek irányába. Ő a Spring Framework
 megalkotója. Ő írta a [Expert One-on-One J2EE Design and
@@ -173,7 +173,7 @@ vagy a Neo4J, az elasticsearch, a Hazelcast vagy a
 
 ### Juergen Hoeller
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/juergen_hoeller_x200.jpg" alt="Juergen Hoeller" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/juergen_hoeller_x200.jpg" alt="Juergen Hoeller" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Szintén
 Spring alapító, de ő még mindig ott van. Időközben a Springet
 felvásárolta a VMware, mely EMC Corporation tulajdon. Az EMC és a
@@ -188,7 +188,7 @@ Hadoop, stb.
 
 ### Jason Van Zyl
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/jason_van_zyl.jpg" alt="Jason Van Zyl" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/jason_van_zyl.jpg" alt="Jason Van Zyl" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 A
 Maven megalkotója, kezdetben a [Sonatype-nál](http://www.sonatype.com/)
 dolgozott, mely a Nexus repository manager gyártója. Mivel itt kicsit
@@ -204,7 +204,7 @@ mely teljesen lecseréli a meglévő Maven core plugineket.
 
 ### Ceki Gülcü
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/ceki_gulcu.jpg" alt="Ceki Gülcü" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/ceki_gulcu.jpg" alt="Ceki Gülcü" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Független
 fejlesztő, az The Apache Software Foundation tagja, a Log4j, SLF4J és a
 Logback megalkotója, valamint írója a [The complete log4j
@@ -214,7 +214,7 @@ manual](https://www.amazon.com/Complete-Log4j-Manual-Ceki-Gulcu/dp/2970036908) k
 
 ### John Ferguson Smart
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/john_ferguson_smart.jpg" alt="John Ferguson Smart" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/john_ferguson_smart.jpg" alt="John Ferguson Smart" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 Független
 fejlesztő, majd megalapította a saját cégét Wakaleo
 Consulting néven. Mindig sikerült meglovagolnia
@@ -232,7 +232,7 @@ rettentő gyakorlatias jellegű. Ezekben a témákban rengeteget publikál,
 
 ### Bruce Eckel
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/bruce_eckel_x200.jpg" alt="Bruce Eckel" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/bruce_eckel_x200.jpg" alt="Bruce Eckel" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Igazi
 polyglot programozó, otthonosan mozog Scala, Python, Java, C++, stb.
 nyelvek területén. Azért jegyzem meg itt, mert ő írta a Thinking in Java
@@ -247,7 +247,7 @@ meg kell vásárolni.
 
 ### Kent Beck
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/kent_beck.jpg" alt="Kent Beck" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/kent_beck.jpg" alt="Kent Beck" class="pull-right" style="padding-left:20px; padding-bottom:20px;"/>
 A
 Extreme Programming és Test Driven Development metodológiák megalkotója,
 Erich Gammával (igen-igen, a Tervezési minták könyv egyik szerzője, a
@@ -264,7 +264,7 @@ Facebooknál dolgozik.
 
 ### Matt Raible
 
-<img src="/artifacts/posts/2014-11-12-java-ki-kicsoda/matt_raible_x200.jpg" alt="Matt Raible" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
+<img src="/artifacts/posts/2014-11-13-java-ki-kicsoda/matt_raible_x200.jpg" alt="Matt Raible" class="pull-left" style="padding-right:20px; padding-bottom:20px;"/>
 Webes
 fejlesztéssel foglalkozó szakember, dolgozott a LinkedInnél, mint UI
 architect, most saját cégét viszi [Raible

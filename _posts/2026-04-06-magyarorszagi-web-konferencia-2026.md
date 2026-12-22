@@ -8,10 +8,10 @@ tags:
 - Java
 - Spring
 - Szakmai élet
-image: /artifacts/posts/magyarorszagi-web-konferencia-2026/og.png
+image: /artifacts/posts/2026-04-06-magyarorszagi-web-konferencia-2026/og.png
 ---
 
-![Magyarországi Web Konferencia 2026](/artifacts/posts/magyarorszagi-web-konferencia-2026/logo.svg)
+![Magyarországi Web Konferencia 2026](/artifacts/posts/2026-04-06-magyarorszagi-web-konferencia-2026/logo.svg)
 
 Újra megrendezik a [Magyarországi Web Konferenciát](https://webkonf.hu/) 2026. április 18-án, az Óbudai Egyetemen.
 

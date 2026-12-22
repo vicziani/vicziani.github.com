@@ -75,7 +75,7 @@ ami megint az alkalmazás felelősségi köre, és ugyan ACL-t fogunk használni
 de nem a Spring Security ACL megoldását, hanem annál egy sokkal egyszerűbb,
 személyre szabott megoldást.
 
-![Keycloak és az alkalmazás](/artifacts/posts/spring-security-oauth2-acl/spring-security-oauth2-acl.drawio.png)
+![Keycloak és az alkalmazás](/artifacts/posts/2026-09-12-spring-security-oauth2-acl/spring-security-oauth2-acl.drawio.png)
 
 ## Globális és lokális szerepkörök beolvasása
 

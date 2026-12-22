@@ -114,7 +114,7 @@ Az `Employees` modul tartja nyilván az alkalmazottakat, a címükkel,
 a `Skills` modul a szakértelmeket, az `AquiredSkills` pedig azt, 
 hogy az alkalmazottak milyen szakértelmekkel rendelkeznek.
 
-![Alkalmazás felépítése](/artifacts/posts/images/mentoring-app.drawio.png)
+![Alkalmazás felépítése](/artifacts/posts/2022-12-19-spring-modulith/mentoring-app.drawio.png)
 
 {% include github-callout.html url="https://github.com/vicziani/jtechlog-spring-modulith" %}
 
@@ -169,7 +169,7 @@ new Documenter(modules)
 
 Ez egy PlantUML diagramot állít elő (diagram as a code, meghatározott formátumú szövegből generál le diagramot).
 
-![C4 diagram](/artifacts/posts/images/spring-modulith-c4.png)
+![C4 diagram](/artifacts/posts/2022-12-19-spring-modulith/spring-modulith-c4.png)
 
 A Spring Modulith ezen kívül lehetőséget biztosít arra is, hogy 
 tesztesetekben csak az egyik modul kerüljön betöltésre, vagy a modulok egy
@@ -275,6 +275,6 @@ elküldi, hogy melyik hívás melyik modulban történt. Így az ábrán is lát
 módon nyomon követhető, hogy a `AcquiredSkills` modul áthív az `Employees`
 modulba, az kiad egy SQL lekérdezést, majd önmaga is kiad négy SQL lekérdezést.
 
-<a href="/artifacts/posts/images/spring-modulith-tracing.png" class="glightbox">![Spring Boot indulás](/artifacts/posts/images/spring-modulith-tracing_750.png)</a>
+<a href="/artifacts/posts/2022-12-19-spring-modulith/spring-modulith-tracing.png" class="glightbox">![Spring Boot indulás](/artifacts/posts/2022-12-19-spring-modulith/spring-modulith-tracing_750.png)</a>
 
 

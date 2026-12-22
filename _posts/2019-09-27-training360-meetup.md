@@ -47,4 +47,4 @@ A részvétel ingyenes, de regisztrációhoz kötött.
 A meetup [elérhető a Meetup.com](https://www.meetup.com/Training360/events/265087514/)
 oldalon vagy van [Facebook esemény is](https://www.facebook.com/events/425097588119458/).
 
-![Meetup](/artifacts/posts/images/training360-meetup-2019.png)
+![Meetup](/artifacts/posts/2019-09-27-training360-meetup/training360-meetup-2019.png)

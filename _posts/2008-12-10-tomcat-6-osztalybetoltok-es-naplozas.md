@@ -27,7 +27,7 @@ logging.propperties állományt megadni, tehát web-alkalmazásonként külön
 bejegyzéseket.Az 5.5-ös osztálybetöltő-hierarchiája a következőképp néz
 ki:
 
-![Tomcat 5.5 osztálybetöltők](/artifacts/posts/2008-12-10-tomcat-6-osztalybetoltok-es-naplozas/classloader_5_5_b.png)
+![Tomcat 5.5 osztálybetöltők](/artifacts/posts/2008-12-10-tomcat-6-osztalybetoltok-es-naplozas/classloader_5_5.png)
 
 Ahol minden alant lévő osztálybetöltő által betöltött osztály hozzáfér a
 felette lévő osztálybetöltő által betöltött osztályokhoz. A Catalina
@@ -63,7 +63,7 @@ jutunk, ami már dinamikusan tölti be a megfelelő naplózó implementációt.
 Ezzel egyetemben a az osztálybetöltő-hierarchia is változott,
 egyszerűsödött:
 
-![Tomcat 6 osztálybetöltők](/artifacts/posts/2008-12-10-tomcat-6-osztalybetoltok-es-naplozas/classloader_6_b.png)
+![Tomcat 6 osztálybetöltők](/artifacts/posts/2008-12-10-tomcat-6-osztalybetoltok-es-naplozas/classloader_6.png)
 
 Azon kívül hogy a ClassLoaderLogManager osztálybetöltőnként tárolja a
 logger példányokat, kiegészítette a konfigurálási lehetőségét is a Java

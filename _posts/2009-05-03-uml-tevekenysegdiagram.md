@@ -187,4 +187,4 @@ kóddal tetszőleges saját elemeket is definiálhatunk, amit aztán
 kitehetünk a többi előre definiált elem közé, és bármelyik diagramban
 használhatjuk. Érdemes kipróbálni.
 
-[![](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen.jpg)](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen.jpg)
+<a href="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen.png" class="glightbox">![UMLet](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen_850.png)</a>

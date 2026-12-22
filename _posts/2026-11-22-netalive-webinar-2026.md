@@ -18,4 +18,4 @@ Az előadáson végigmegyünk azon, mi változott a motorháztető alatt. Szó l
 A webinár 2026. november 26-án 18:00-kor lesz online formában a NETAcademia (powered by Training360) YouTube csatornáján a NETA.live webinársorozat keretében. A részvétel ingyenes, [de regisztrálnod kell itt](https://netacademia.hu/pages/neta-live). Az előadás
 közben kérdéseket is feltehetsz. Ha nem érsz rá, később visszanézheted.
 
-![NETA.live webinár](/artifacts/posts/netalive-webinar-2026/netalive-webinar-2026.jpg)
+![NETA.live webinár](/artifacts/posts/2026-11-22-netalive-webinar-2026/netalive-webinar-2026.jpg)

@@ -6,7 +6,7 @@ author: Viczián István
 description: Egy poszt arról, hogy alakítottam ki az otthoni hálózatomat és labor környezetemet. Képekkel! Egy kis nosztalgiázás és szerelés.
 tags:
 - Hardver és labor
-image: /artifacts/posts/otthoni-halozat-es-labor/og.png
+image: /artifacts/posts/2026-01-24-otthoni-halozat-es-labor/og.png
 ---
 
 Figyelem! A poszt nem AI-jal készült!
@@ -42,7 +42,7 @@ megoldásaira reagálnak. (Párat meg is fogok osztani.)
 
 Eljött az idő, hogy én is kialakítsam az otthoni hálózatomat, és labor környezetemet.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/rack.jpg" class="glightbox">![Rack](/artifacts/posts/otthoni-halozat-es-labor/rack_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/rack.jpg" class="glightbox">![Rack](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/rack_380.jpg)</a>
 
 <!-- more -->
 
@@ -109,7 +109,7 @@ iteratívan (agilisan) haladok előre.
 A következő lépés az volt, hogy egy ábrán összeírtam, hogy milyen eszközöknek kell mindenképp kábelen
 csatlakozni. Azt is megterveztem, hogy egy szobába kb. hány csatlakozó kéne, hogy ne kelljen a falon kívül kábeleket húzkodni.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/halozati-architectura.svg" class="glightbox">![Rack](/artifacts/posts/otthoni-halozat-es-labor/halozati-architectura.svg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/halozati-architectura.svg" class="glightbox">![Rack](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/halozati-architectura.svg)</a>
 
 Azt hiszem, itt érdemes pár dolgot megmagyarázni.
 
@@ -147,7 +147,7 @@ vájatot vágtak a kábelcsatornáknak, amit utána a felsők eltakartak.
 
 A kábelek behúzásával elszenvedtem egy jó napot, kábelbehúzó nélkül nem ment volna. Azt a tippet kaptam, hogy a kábelcsatornák vége ne lógjon ki a födém szigeteléséből, mert képes lecsapódni a pára, és lefolyni a fali csatlakozókig.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/falhoronymaras.jpg" class="glightbox">![Falhoronymarás](/artifacts/posts/otthoni-halozat-es-labor/falhoronymaras_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/falhoronymaras.jpg" class="glightbox">![Falhoronymarás](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/falhoronymaras_380.jpg)</a>
 
 A következő lépés a kábelvégek kialakítása volt. Nyilván a fal felől nem szerettem volna kilógó tyúkbeleket, ezért RJ45 aljzatokra volt szükségem. Amiket először kaptam, azok rendkívül nehezen szerelhetőek voltak.
 Olyan megoldást kerestem, ami szerszám nélkül megbízhatóan szerelhető és szabványos.
@@ -156,28 +156,28 @@ Olyan megoldást kerestem, ami szerszám nélkül megbízhatóan szerelhető és
 
 [Videó](https://www.youtube.com/watch?v=2lXpV7jDVk4)
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/keline-szereles.jpg" class="glightbox">![KE-Line Keystone szerelés](/artifacts/posts/otthoni-halozat-es-labor/keline-szereles_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/keline-szereles.jpg" class="glightbox">![KE-Line Keystone szerelés](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/keline-szereles_380.jpg)</a>
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/fali1.jpg" class="glightbox">![Szerelés előtt](/artifacts/posts/otthoni-halozat-es-labor/fali1_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali1.jpg" class="glightbox">![Szerelés előtt](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali1_380.jpg)</a>
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/fali2.jpg" class="glightbox">![Szerelés után](/artifacts/posts/otthoni-halozat-es-labor/fali2_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali2.jpg" class="glightbox">![Szerelés után](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali2_380.jpg)</a>
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/fali3.jpg" class="glightbox">![Csatlakoztatva](/artifacts/posts/otthoni-halozat-es-labor/fali3_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali3.jpg" class="glightbox">![Csatlakoztatva](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali3_380.jpg)</a>
 
 A rack oldalon pedig mindenképp szerettem volna egy patch panelt. Ez rendkívül rugalmasságot biztosít, ugyanis a kábelvégeket egyszer ehhez kötöd, utána a rack szekrényen belül
 egy patch kábellel oda kötöd, ahova szeretnéd. Ha módosítani akarod, csak a patch kábelt kell átdugni. Sőt, a patch panelből is van olyan, amibe Keystone modulokat lehet pattintani.
 Ez nagyon tetszett, ezt választottam.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/patch.jpg" class="glightbox">![Patch panel](/artifacts/posts/otthoni-halozat-es-labor/patch_750.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/patch.jpg" class="glightbox">![Patch panel](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/patch_750.jpg)</a>
 
 De egy AP-t még le kellett tenni a pincébe. Leírhatatlan volt az örömöm, mikor találtam egy kábelcsatornát, melybe még elfért egy kábel. Mellesleg a riasztó és a kaputelefon kábele ment még benne.
 Van falon kívül szerelhető doboz is, mely szintén Keystone adapterrel rendelkezik.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/fali-doboz.jpg" class="glightbox">![Fali doboz](/artifacts/posts/otthoni-halozat-es-labor/fali-doboz_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali-doboz.jpg" class="glightbox">![Fali doboz](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/fali-doboz_380.jpg)</a>
 
 Sok egyéni hosszúságú, normál RJ45 csatlakozóval rendelkező kábelre is szükségem volt a fali csatlakozó és az eszköz között. Bevallom, a hagyományos szerelési móddal nekem sok problémám volt, azonban felfedeztem a pass-through (azaz átmenő) csatlakozót. Ehhez egy speciális szerszám is kell, mely el is vágja a kilógó kábelvégeket, és rá is szorítja. Ezzel már gyerekjáték. Persze egy kábeltesztelő is jól jön.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/atmeno.jpg" class="glightbox">![Átmenő RJ45](/artifacts/posts/otthoni-halozat-es-labor/atmeno_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/atmeno.jpg" class="glightbox">![Átmenő RJ45](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/atmeno_380.jpg)</a>
 
 ## A vas
 
@@ -187,7 +187,7 @@ másik a közismert, hagyományos "európai" dugalj, azaz Schuko / Type F. Én a
 Nyilván a fali csatlakozókba életet kellett lehelni, erre a cégemtől kaptam egy Netgear JGS524v2 gigabites, 24 portos, nem menedzselhető, rackbe szerelhető switch-t.
 NAS pedig szintén ugyaninnen egy rackbe szerelhető Synology RS814+ hot swap, azaz menet közben cserélhető lemezekkel.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/switch.jpg" class="glightbox">![Switch](/artifacts/posts/otthoni-halozat-es-labor/switch_750.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/switch.jpg" class="glightbox">![Switch](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/switch_750.jpg)</a>
 
 A home lab egy rendkívül költséghatékony megoldás lett, a cégemtől leselejtezett asztali gép. i7 3.40GHz CPU, 32 GB DDR3, és 2 db 512 GB-os SSD. Bár nagyon régi gép, sok mindenre elég.
 Persze nagyon szerettem volna egy rackbe építhető szervert, de azok annyira túlárazottak, hogy elengedtem. Egy üres ház is drágább lett volna, mint a teljes gép maga.
@@ -195,7 +195,7 @@ Persze nagyon szerettem volna egy rackbe építhető szervert, de azok annyira t
 A rack szekrény kiválasztása nem volt egyszerű. Először kisebb, falra szerelhető megoldásban gondolkodtam. De a 40 cm mély szekrénybe nem fért volna be sem a NAS, sem a home lab.
 Így egy 19"-os (60 cm széles), 60 cm mély és 12U magas Lanberg WF01-6612-10B lett.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/szekreny.jpg" class="glightbox">![Szekrény](/artifacts/posts/otthoni-halozat-es-labor/szekreny_750.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/szekreny.jpg" class="glightbox">![Szekrény](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/szekreny_750.jpg)</a>
 
 Utolsó lépés volt a router és az AP-k kiválasztása. Szerintem itt a marketing és az ár lett a döntő tényező, és a TP-Link Omada megoldást választottam. Ez már kifejezetten kicsi és közepes méretű vállalkozások, irodák
 számára tervezett megoldás, tehát eggyel komolyabb, mint az otthoni felhasználásra szánt megoldások. A teljes hálózatot (akár lokálisan futtatott) központosított felületen lehet kezelni.
@@ -206,7 +206,7 @@ automatikusan át tud kapcsolni mobil internetre.
 Az AP-k TP-Link, mennyezetre szerelhető AC1350 gigabit AP-k (EAP225). Támogatják a Seamless Roamingot, valamint az ethernet kábelen keresztül táplálhatóak árammal (ún. Power over Ethernet - PoE), így nem kell
 külön tápot is oda vinni. Viszont használni kell a hozzá adott PoE injectort. Ezt úgy kell elképzelni, hogy konnektorba kell dugni, valamint a switch és az eszköz közé kell bekötni, szintén RJ45 csatlakozókkal. Így viszont bonyolítják a szekrény kábelezését. Az injektor mehetne az AP-hez is, azonban a szekrényben tudok neki szünetmentes tápot adni. Sokat egyszerűsítene egy PoE switch, mely önmaga képes feszültséget tenni az ethernet kábelre, így nem kéne PoE injektor. Bevallom, az AP-kat nem akartam mennyezetre szerelni őket, így maradtak a polcon.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/ap.jpg" class="glightbox">![Omada](/artifacts/posts/otthoni-halozat-es-labor/ap_380.jpg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/ap.jpg" class="glightbox">![Omada](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/ap_380.jpg)</a>
 
 Az UPS egy belépő szintű CyberPower UT850EG egység. Az UPS-eket szintén lehet IEC 60320 és Schuko aljzatokkal is választani. Amire figyeltem még, hogy USB-n csatlakoztatható legyen, így monitorozható, és áramszünet esetén értesítheti a gépeket, hogy kezdjék el a leállást. Sajnos ezzel megjártam, ugyanis a Raspberry Pi-t rádugva elvileg minden működik, azonban 4-5 naponta teljesen lefagy. A szünetmentest lehúzva 65 napja leállás nélkül megy a Pi.
 
@@ -224,7 +224,7 @@ Sávszélesség szabályozás sincs, azaz nem priorizálok előre bizonyos hál�
 
 Itthon szeretnék VLAN-okat kialakítani, melyek teljesen elkülönített hálózatok. Az IoT eszközöket, felhőhöz kapcsolódó kamerákat, nem annyira megbízható okos eszközöket érdemes lenne külön VLAN-ba tenni. Sajnos ehhez azonban menedzselhető switch kell.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/omada.png" class="glightbox">![Omada](/artifacts/posts/otthoni-halozat-es-labor/omada_750.png)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/omada.png" class="glightbox">![Omada](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/omada_750.png)</a>
  
 ## A szoftver
 
@@ -234,7 +234,7 @@ Kezdetben nem válogattam, azonban a Pi korlátozott erőforrásai miatt figyele
 
 Minden home labnál lennie kell egy dashboardnak, én a [Homepage](https://gethomepage.dev/) nevűt használom.
 
-<a href="/artifacts/posts/otthoni-halozat-es-labor/dashboard.png" class="glightbox">![Dashboard](/artifacts/posts/otthoni-halozat-es-labor/dashboard_750.png)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/dashboard.png" class="glightbox">![Dashboard](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/dashboard_750.png)</a>
 
 
 DLNA szerver a Gerbera, erről már a [DLNA, az otthoni médiahálózat alapja](/2022/01/05/dlna-otthoni-mediahalozat.html) posztomban írtam. [Transmission](https://transmissionbt.com/) a torrent kliens, kizárólag Linux ISO-k letöltésére.

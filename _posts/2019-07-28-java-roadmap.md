@@ -48,4 +48,4 @@ leírásokat is tervezek készíteni a roadmapen lévő alterületekkel kapcsola
 
 Bár a térkép magyar nyelven készült, egy idő után, amennyiben kicsit stabilizálódik, tervezem angol nyelvre is lefordítani.
 
-<a href="/artifacts/posts/images/jtechlog-java-roadmap-hu.png">![Java Technology Roadmap](/artifacts/posts/images/jtechlog-java-roadmap-hu_750.png)</a>
+<a href="/artifacts/posts/2019-07-28-java-roadmap/jtechlog-java-roadmap-hu.png">![Java Technology Roadmap](/artifacts/posts/2019-07-28-java-roadmap/jtechlog-java-roadmap-hu_750.png)</a>

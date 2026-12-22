@@ -8,7 +8,7 @@ tags:
 - Java
 - Spring
 - DevOps
-image: /artifacts/posts/spring-data-jpa-aot/og.png
+image: /artifacts/posts/2026-07-12-spring-data-jpa-aot/og.png
 ---
 
 A Spring Data JPA 4.0.0 verziójában jelent meg az a lehetőség, hogy a

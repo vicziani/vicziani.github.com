@@ -6,7 +6,7 @@ author: Viczián István
 description: Előadok a Magyarországi Web Konferencián Java és Spring témakörben.
 tags:
 - Hardver és labor
-image: /artifacts/posts/repulogepek-raspberry/og.png
+image: /artifacts/posts/2026-06-01-repulogepek-raspberry/og.png
 ---
 
 Ahogy egy korábbi [posztomban](/2013/10/27/hogy-mukodik-a-flightradar24.html) írtam, 
@@ -34,7 +34,7 @@ Ez sok mindenre felhasználható, többek között:
 Ezek a stickek természetesen Raspberry Pi-hez is csatlakoztathatóak, és
 igen kiforrott szoftverek vannak hozzá.
 
-<a href="/artifacts/posts/repulogepek-raspberry/setup.jpg" class="glightbox">![Kép leírása](/artifacts/posts/repulogepek-raspberry/setup_750.jpg)</a>
+<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/setup.jpg" class="glightbox">![Kép leírása](/artifacts/posts/2026-06-01-repulogepek-raspberry/setup_750.jpg)</a>
 
 <!-- more -->
 
@@ -56,7 +56,7 @@ A readsb kiszedi a 1090 MHz-es impulzusokat,
 dekódolja a PPM (pulse-position modulation) jelet (ugyanis a ADS-B nem klasszikus "szép" digitális jel, hanem rádiós impulzusok sorozata), 
 és visszaállítja a repülőgép üzenetet.
 
-![Folyamat](/artifacts/posts/repulogepek-raspberry/flow.svg)
+![Folyamat](/artifacts/posts/2026-06-01-repulogepek-raspberry/flow.svg)
 
 A readsb nem ad felületet, azonban létezik egy külön [wiedehopf/tar1090](https://github.com/wiedehopf/tar1090) projekt,
 mely képes hozzákapcsolódni, és webes felületet biztosítani.
@@ -91,7 +91,7 @@ sudo readsb-set-location 50.12344 10.23429
 
 Telepítés után a Raspberry Pin a böngészőben elérhető a felület a `http://localhost/tar1090` címen.
 
-<a href="/artifacts/posts/repulogepek-raspberry/tar1090.jpg" class="glightbox">![Kép leírása](/artifacts/posts/repulogepek-raspberry/tar1090_750.jpg)</a>
+<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/tar1090.jpg" class="glightbox">![Kép leírása](/artifacts/posts/2026-06-01-repulogepek-raspberry/tar1090_750.jpg)</a>
 
 Megjelenik egy OpenStreetMap layer, rajta a repülőgépekkel. Jobb oldalon a gépek tulajdonságai táblázatos formában.
 Jobbra a kiválasztott gép adatai.
@@ -115,7 +115,7 @@ megjeleníti a körülöttünk lévő domborzatot, tőlünk látható hegycsúcs
 az elméleti látótávolságot, hiszen hegy mögé "nem lát be" az antenna. Ezt be is lehet tölteni
 a tar1090-be.
 
-<a href="/artifacts/posts/repulogepek-raspberry/heywhatsthat.jpg" class="glightbox">![Kép leírása](/artifacts/posts/repulogepek-raspberry/heywhatsthat_750.jpg)</a>
+<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/heywhatsthat.jpg" class="glightbox">![Kép leírása](/artifacts/posts/2026-06-01-repulogepek-raspberry/heywhatsthat_750.jpg)</a>
 
 Van egy másik oldal is a `http://localhost/tar1090/?pTracks` címen, ahol az elmúlt 8 óra
 rögzített útvonalait lehet látni.
