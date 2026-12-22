@@ -138,7 +138,7 @@ kapcsolatban, hogy olyan dologra kérdezett rá, mely egyik felkészítő
 anyagban sem volt, és a mock vizsgákban sem.
 
 Végül álljon itt egy 
-[segédlet](/artifacts/certs/oce-jws.md),
+[segédlet](/artifacts/posts/2013-11-17-web-component-developer/oce-jwcd.md),
 mely a vizsgára készülés során összeszedett dolgokat tartalmazza. Aki
 erre a vizsgára készül, annak hasznos lehet, ha felkészülés gyanánt
 átfutja.

@@ -104,7 +104,7 @@ oldalon, valamint a
 oldalon.
 
 És itt egy 
-[segédlet](/artifacts/certs/oce-ejb_oca-jpa.md), 
+[segédlet](/artifacts/posts/2011-02-22-ejb-es-jpa-developer-certified-expert/oce-ejb_oca-jpa.md), 
 mely pár érdekességet tartalmaz, melyekre a vizsgára való készülés közben 
 bukkantam, vagy a vizsga közben tapasztaltam.
 

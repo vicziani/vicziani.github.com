@@ -133,7 +133,7 @@ Ha a munkahely meg támogatja, akár a vizsgadíj megfizetésével, akár
 felkészülési idővel, egyszerűen bűn kihagyni.
 
 Letölthető egy 
-[segédlet](/artifacts/certs/oce-jws.md) 
+[segédlet](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/oce-jws.md) 
 mely azoknak hasznos, akik vagy komolyan foglalkoznak a
 témával, vagy le akarják tenni a vizsgát. Megpróbáltam minden fogalmat
 összeszedni, nekem volt egy vázlat. Talán egy öntesztnek sem utolsó,
