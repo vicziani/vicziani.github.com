@@ -178,8 +178,6 @@ magának a lokális repository-ba feltelepítette, és erről megfeledkezett.
 Egy versenyző azon bukott meg sajnos, hogy nem lehetett build-elni, és
 azonnal telepíteni az alkalmazását.
 
-![Naplózás](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:CCBE&chp=0.1&chl=Log4J+%283%29%7Cjava.util.Logging+%283%29%7CEgy%C3%A9b+%281%29%7CNincs+%287%29&chtt=Napl%C3%B3z%C3%A1s&chts=676767,12.5)
-
 Ismét egy nagy csalódás. A versenyzők java nem naplózott. Aki használta
 is, az is inkább kötelességből, vagy a fejlesztőeszköz generálta oda.
 Úgy látszik, hogy nem érezték szükségét az értelmezhető napló
@@ -189,16 +187,11 @@ lett meghívva. Ez üzletileg kevés információt tartalmaz, talán érdemes
 kiegészíteni egyedi napló üzenetekkel is, melyek az üzleti folyamatokról
 és modellről adnak bővebb információkat.
 
-![Naplózás](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:DBF&chp=0.1&chl=JUnit+%285%29%7CTestNG+%281%29%7CNincs+%288%29&chtt=Teszt+esetek&chts=676767,12.5)
-
 Ez is érdekes, hogy teszt esetek írásával kevesen töltötték az idejüket,
 dacára annak, hogy mostanában a csapból is ez folyik. Akik mégis írtak
 ilyeneket, azoknál is volt, ahol keveredett a unit teszt és az
 integrációs teszt fogalma. Mock keretrendszer is csak egy munkában volt
 (EasyMock).
-
-![Adatbázis
-elérés](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:CCCBBB&chp=0.1&chl=JPA+-+Hibernate+%283%29%7CJPA+-+EclipseLink+%284%29%7CJDBC+%283%29%7CJDO+%281%29%7CHibernate+%282%29%7CNincs+%281%29&chtt=Adatb%C3%A1zis+el%C3%A9r%C3%A9s&chts=676767,12.5)
 
 Dícsérendő, hogy sokan használtak ORM réteget. Látható, hogy a szabvány
 nagy úr, a JPA használata messze leelőzte a Hibernate-et, és JDO-ból is
@@ -208,17 +201,10 @@ Glassfish alkalmazásszerver szerepelt, melynek a beépített JPA
 provider-e az EclipseLink, így egy kicsit torzít. Szép megoldások
 születtek, de a JPA 2 nyomait még nem nagyon találtam.
 
-![Üzleti logika
-réteg](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:CBBF&chl=EJB3+%283%29%7CSpring+%282%29%7CSeam+%281%29%7CNincs+%288%29&chtt=%C3%9Czleti+logika+r%C3%A9teg&chts=676767,12.5){width="400"
-height="200"}
-
 Szintén egy meglepő eredmény. És az is látszik, hogy a szabvány itt is
 tarol. Érdekes, hogy a Dependency Injection, Inversion of Control még
 nincs mindenkinek az eszköztárában, és nem hiányzik, ahogy az
 interfészekkel való programozás sem valósul meg mindenütt.
-
-![UI
-réteg](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:EBCBBB&chp=0.1&chl=JSF+%286%29%7CVaadin+%282%29%7CSwing+%283%29%7CSpring+MVC+%281%29%7CGWT+%281%29%7CServlet%2FJSP+%281%29&chtt=UI+r%C3%A9teg&chts=676767,12.5)
 
 Itt már nagyobb a szórás, de itt is az látszik, hogy a szabvány (JSF)
 szignifikánsan vezet. A számomra oly kedvelt, illetve az oly sokszor

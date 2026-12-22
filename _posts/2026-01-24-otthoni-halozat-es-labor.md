@@ -109,7 +109,7 @@ iteratívan (agilisan) haladok előre.
 A következő lépés az volt, hogy egy ábrán összeírtam, hogy milyen eszközöknek kell mindenképp kábelen
 csatlakozni. Azt is megterveztem, hogy egy szobába kb. hány csatlakozó kéne, hogy ne kelljen a falon kívül kábeleket húzkodni.
 
-<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/halozati-architectura.svg" class="glightbox">![Rack](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/halozati-architectura.svg)</a>
+<a href="/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/halozati-architectura.svg" class="glightbox">![Hálózati architektúra](/artifacts/posts/2026-01-24-otthoni-halozat-es-labor/halozati-architectura.svg)</a>
 
 Azt hiszem, itt érdemes pár dolgot megmagyarázni.
 

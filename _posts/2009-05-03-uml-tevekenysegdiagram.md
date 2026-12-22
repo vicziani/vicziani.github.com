@@ -143,7 +143,7 @@ egyszerű diagram használata, ahol a téglalapok a képernyők, a köztük
 lévő elnevezett nyilak pedig a navigációs útvonalak (pl. webes
 alkalmazás esetén a linkek).
 
-![](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/umldist.jpg)
+![Martin Fowler: UML Distilled könyv borítója](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/umldist.jpg)
 
 Az
 UML megértéséhez javasolt a magyarul is megjelent Eric J. Naiburg,

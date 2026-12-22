@@ -117,7 +117,7 @@ alkalmazás, mely városok adatait tartja nyilván. Nem implementáltam a JavaSc
 adatbázis. Egy városnak ismeri a koordinátáját. Haversine algoritmust használva kiszámolja és visszaadja annak távolságát
 Budapesttől. Valamint visszaadja a városban mért hőmérsékletet is, ehhez egy külső szolgáltatást vesz igénybe (Időkép).
 
-![Tesztpiramis](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/cities-architecture.png)
+![Architektúra](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/cities-architecture.png)
 
 A unit tesztelés ígéreteit azt hiszem mindannyian ismerjük. A további tárgyaláshoz azonban érdemes még
 meg ismerni a unit tesztelés két megközelítését:

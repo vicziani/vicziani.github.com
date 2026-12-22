@@ -222,7 +222,7 @@ Ezt kicsomagolva Base64-gyel egy bináris DER állományt kapunk. Ezt is ki
 lehet bontani, pl. [webes szolgáltatás](https://certlogik.com/decoder/)
 is van rá. Ekkor láthatjuk a felépítését szövegesen is.
 
-<a href="/artifacts/posts/2011-02-05-elektronikus-alairas-es-alkalmazasa/netlock_tanusitvany_kibontva_2_b.png" class="glightbox">![Cretificate Decoder](/artifacts/posts/2011-02-05-elektronikus-alairas-es-alkalmazasa/netlock_tanusitvany_kibontva_2.png)</a>
+<a href="/artifacts/posts/2011-02-05-elektronikus-alairas-es-alkalmazasa/netlock_tanusitvany_kibontva_2_b.png" class="glightbox">![Certificate Decoder](/artifacts/posts/2011-02-05-elektronikus-alairas-es-alkalmazasa/netlock_tanusitvany_kibontva_2.png)</a>
 
 Látható a használt hash és titkosító algoritmus is:
 sha256WithRSAEncryption, valamint a kiadó és a tárgy DN-je is.

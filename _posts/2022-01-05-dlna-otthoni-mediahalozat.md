@@ -224,7 +224,7 @@ cím látható az SSDP válaszüzenetben.
 Ezután már a VLC-ben is meg fog jelenni, ha a _Nézet / Lejátszólista_ menüpontban
 kiválasztjuk az _Univerzális Plug'n'Play_ elemet.
 
-![VNC DLNA](/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/vlc-dlna.png)
+![VLC DLNA](/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/vlc-dlna.png)
 
 ## Saját UDP szerver
 

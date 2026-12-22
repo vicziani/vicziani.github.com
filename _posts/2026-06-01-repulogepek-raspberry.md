@@ -34,7 +34,7 @@ Ez sok mindenre felhasználható, többek között:
 Ezek a stickek természetesen Raspberry Pi-hez is csatlakoztathatóak, és
 igen kiforrott szoftverek vannak hozzá.
 
-<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/setup.jpg" class="glightbox">![Kép leírása](/artifacts/posts/2026-06-01-repulogepek-raspberry/setup_750.jpg)</a>
+<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/setup.jpg" class="glightbox">![Raspberry Pi a hozzá csatlakoztatott USB-s vevővel és antennával](/artifacts/posts/2026-06-01-repulogepek-raspberry/setup_750.jpg)</a>
 
 <!-- more -->
 
@@ -91,7 +91,7 @@ sudo readsb-set-location 50.12344 10.23429
 
 Telepítés után a Raspberry Pin a böngészőben elérhető a felület a `http://localhost/tar1090` címen.
 
-<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/tar1090.jpg" class="glightbox">![Kép leírása](/artifacts/posts/2026-06-01-repulogepek-raspberry/tar1090_750.jpg)</a>
+<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/tar1090.jpg" class="glightbox">![A tar1090 felülete a térképen megjelenített repülőgépekkel](/artifacts/posts/2026-06-01-repulogepek-raspberry/tar1090_750.jpg)</a>
 
 Megjelenik egy OpenStreetMap layer, rajta a repülőgépekkel. Jobb oldalon a gépek tulajdonságai táblázatos formában.
 Jobbra a kiválasztott gép adatai.
@@ -115,7 +115,7 @@ megjeleníti a körülöttünk lévő domborzatot, tőlünk látható hegycsúcs
 az elméleti látótávolságot, hiszen hegy mögé "nem lát be" az antenna. Ezt be is lehet tölteni
 a tar1090-be.
 
-<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/heywhatsthat.jpg" class="glightbox">![Kép leírása](/artifacts/posts/2026-06-01-repulogepek-raspberry/heywhatsthat_750.jpg)</a>
+<a href="/artifacts/posts/2026-06-01-repulogepek-raspberry/heywhatsthat.jpg" class="glightbox">![A HeyWhatsThat oldal a környező domborzattal és a látható területekkel](/artifacts/posts/2026-06-01-repulogepek-raspberry/heywhatsthat_750.jpg)</a>
 
 Van egy másik oldal is a `http://localhost/tar1090/?pTracks` címen, ahol az elmúlt 8 óra
 rögzített útvonalait lehet látni.

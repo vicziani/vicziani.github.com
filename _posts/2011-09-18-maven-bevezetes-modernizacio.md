@@ -120,7 +120,7 @@ alkalmazni, ahol színekkel jelzem az alkalmazások típusait, valamint
 dependency-vel a függőségeket, kompozícióval a modul tartalmazást és
 generalizációval a szülő kapcsolatot.
 
-<a href="/artifacts/posts/2011-09-18-maven-bevezetes-modernizacio/modulok_b.png" class="glightbox">![Kép leírása](/artifacts/posts/2011-09-18-maven-bevezetes-modernizacio/modulok.png)</a>
+<a href="/artifacts/posts/2011-09-18-maven-bevezetes-modernizacio/modulok_b.png" class="glightbox">![Maven modulok függőségi gráfja osztálydiagramon](/artifacts/posts/2011-09-18-maven-bevezetes-modernizacio/modulok.png)</a>
 
 Nem javaslom a függőségi gráfok generálását. Egyrészt, ha magunk
 rajzoljuk, sokkal jobban megértjük, valamint vannak olyan függőségek,
