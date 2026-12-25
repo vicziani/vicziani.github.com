@@ -18,10 +18,14 @@ kiválasztani, hogy rá kell klikkelni. Ekkor egy kis négyzet jelenik meg
 a jobb alsó sarokban. A kiválasztást megszüntetni ismételt
 ráklikkeléssel lehet. Mozgatni a kivánt helyre klikkeléssel kell.
 
-<img src="/assets/img/fallinggems.png" class="img-fluid center-block" alt="Falling Gems">
+**A játék JavaScript verziója itt játszható!**
+
+<canvas id="game" class="img-fluid d-block mx-auto mb-4" width="600" height="200" aria-label="Falling Gems játéktábla"></canvas>
 
 A játék letölthető 
-[jar fájlként](https://github.com/vicziani/jtechlog-falling-gems/releases/download/1.0.0/jtechlog-falling-gems-1.0.0.jar),
-és a `java -jar jtechlog-falling-gems-1.0.0.jar` paranccsal futtatható.
+[jar fájlként](https://github.com/vicziani/jtechlog-falling-gems/releases/download/2.0.0/jtechlog-falling-gems-2.0.0.jar) is,
+és a `java -jar jtechlog-falling-gems-2.0.0.jar` paranccsal futtatható.
 A forráskódja elérhető a
 [GitHub-on.](https://github.com/vicziani/jtechlog-falling-gems)
+
+<script defer src="assets/falling-gems/falling-gems.js"></script>

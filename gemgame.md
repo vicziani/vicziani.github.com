@@ -29,10 +29,25 @@ Ha egy kis alsó tábla azonos színű négyzetekkel betelik, akkor az üressé
 fog válni. Minden 50. pont után nőni fog az új oszlopok érkezési
 sebessége.
 
-<img src="/assets/img/gemgame.png" class="img-fluid center-block" alt="Gem Game">
+## Irányítás billentyűzettel
+
+* `←` `→`: a kiválasztott kis tábla mozgatása
+* `↑`: forgatás
+* `Shift` + `←` `→`: a nagy tábla mozgatása
+* `↓` vagy `Szóköz`: ejtés
+* `1`–`4`: kis tábla kiválasztása (bal felső, jobb felső, bal alsó, jobb alsó),
+  a numerikus billentyűzeten is
+
+Vesztés után `Enter`, `Szóköz` vagy kattintás indít új játékot.
+
+**A játék JavaScript verziója itt játszható!**
+
+<canvas id="game" class="img-fluid d-block mx-auto mb-4" width="600" height="200" aria-label="Falling Gems játéktábla"></canvas>
 
 A játék letölthető 
-[jar fájlként](https://github.com/vicziani/jtechlog-gem-game/releases/download/1.0.0/jtechlog-gem-game-1.0.0.jar),
-és a `java -jar jtechlog-gem-game-1.0.0.jar` paranccsal futtatható.
+[jar fájlként](https://github.com/vicziani/jtechlog-gem-game/releases/download/2.0.0/jtechlog-gem-game-2.0.0.jar)
+is, és a `java -jar jtechlog-gem-game-2.0.0.jar` paranccsal futtatható.
 A forráskódja elérhető a
 [GitHub-on.](https://github.com/vicziani/jtechlog-gem-game)
+
+<script defer src="assets/gem-game/gem-game.js"></script>
