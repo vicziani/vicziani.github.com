@@ -11,7 +11,7 @@ description: Könyvismertető a Spring Recipes könyvről, kérdés-felelet form
 ---
 
 Egyikőtök hívta fel a figyelmem a Spring Recipes: A Problem-Solution
-Approach könyvre a [Spring In Action](/2010/05/28/spring-in-action.html)
+Approach könyvre a [Spring In Action](/2010/05/29/spring-in-action.html)
 könyvről szóló post-om után. Mivel a könyv a Spring In Action-höz képest
 más megközelítést alkalmaz, és a Spring 2.5-t is lefedi szemben az
 előzővel, kíváncsiságból elolvastam. Jelen post-omban próbálok azoknak

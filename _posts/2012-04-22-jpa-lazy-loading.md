@@ -63,7 +63,7 @@ EclipseLinkre, valamint ebben leírom, mi az a weaving, Java agent és
 instrumentation, így ezekre itt nem térek ki részletesebben.
 
 Példaként már egy [előző
-posztomban](/2010/09/09/entitasok-auditalasa-hibernate-envers.html)
+posztomban](/2010/09/10/entitasok-auditalasa-hibernate-envers.html)
 bemutatott esetet használok, kicsit módosítva.
 
 ![Osztálydiagram](/artifacts/posts/2012-04-22-jpa-lazy-loading/jpa-lazy.png)
@@ -255,7 +255,7 @@ Ugyanazzal az alapfelállással indulok, mint az EclipseLink esetében,
 azaz nincs plusz annotáció, és a `@OneToMany` annotációnál sincs plusz
 paraméter. Az előző cikkem óta a Hibernate 3.3.0.CR2-ben a bájtkód
 módosítását a CGLib helyett a javassist végzi (, amiről szintén írtam
-[korábban](/2011/12/12/instrumentation-javassisttal.html)) ,
+[korábban](/2011/12/13/instrumentation-javassisttal.html)) ,
 [ugyanis](https://hibernate.atlassian.net/browse/HHH-2505) az előbbi nagyon
 inaktív projekt lett, így leváltották. Mindkét service hívás esetén
 következő hibaüzenetet kapom:
@@ -484,7 +484,7 @@ hogy nincs-e felesleges lekérdezés, vagy nem-e lehet úgy megfogalmazni a
 JPA lekérdezést, hogy több SQL lekérdezés helyett csak egy fusson.
 
 Egy másik
-[posztban](/2011/02/21/ejb-es-jpa-developer-certified-expert.html) már
+[posztban](/2011/02/22/ejb-es-jpa-developer-certified-expert.html) már
 említett [Apress kiadó Pro JPA 2 Mastering the Java Persistence
 API](http://apress.com/book/view/9781430219569) könyve elég részletesen
 ír a lazy loading fogalmáról, de az implementációkat az sem hasonlítja

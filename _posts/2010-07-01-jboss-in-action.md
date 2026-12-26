@@ -213,7 +213,7 @@ egy másik adatbázisra.
 
 Az első függelék leírja a JNDI nevek problémáját, hogy a globális JNDI
 neveket a Java EE 5 szabvány még nem rögzítette, melyről már [én is
-írtam](/2009/01/09/jndi-nevek-ejb-kornyezetben.html). Erre javasol egy
+írtam](/2009/01/10/jndi-nevek-ejb-kornyezetben.html). Erre javasol egy
 megoldást. A második függelék a 5.0 GA-ban történt változásokról ír.
 Esik itt szó a webes adminisztrációs felületről, ami régóta hiányzik a
 JBoss-ból (hát a mostani sem egy lenyűgöző megoldás), a common/lib

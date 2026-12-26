@@ -88,7 +88,7 @@ lehetséges, ha a projektünk alkalmazkodik a konvenciókhoz, és nem
 használ semmiféle egzotikus megoldást, ami követendő. Használjunk
 szabványos megoldásokat, a Maven beépített eszközeit és pluginjeit.
 (Pl. verziószám megjelenítését [resource
-filtering](/2011/09/13/verzioszam-megjelenitese.html) segítségével.)
+filtering](/2011/09/14/verzioszam-megjelenitese.html) segítségével.)
 Használjuk a default értékeket, ahelyett, hogy konfigurálnánk
 (convention over configuration). Pl. standard könyvtárstruktúra.
 
@@ -192,7 +192,7 @@ osztályait. Ekkor javítsuk direkt függőségre.
 Pluginek esetén is mindig deklaráljuk a verziószámot, szülő projekt
 létezése esetén annak `pluginManagement` szekciójában, hiszen az
 öröklődik, ahogy egy régebbi
-[posztban](/2011/08/04/maven-pluginek-verzioszama.html) írtam.
+[posztban](/2011/08/05/maven-pluginek-verzioszama.html) írtam.
 
 Amennyiben ugyanazt a függőséget több modul is használja, érdemes a
 szülő projektben felsorolni a függőségek verziószámát, és `exclude`
@@ -264,7 +264,7 @@ projektet tartalmazza), de természetesen sajátot is tudunk gyártani.
 Bár nem így kéne lennie, egy kicsit kényszerpályán vagyunk azzal
 kapcsolatban, hogy hogyan szervezzük a verziókezelőben a projektjeinket,
 Subversion esetén trunkot, tageket, branch-eket, stb. Erről már írtam
-egy korábbi [posztban](/2010/10/24/release-mavennel-es-hudsonnel.html).
+egy korábbi [posztban](/2010/10/25/release-mavennel-es-hudsonnel.html).
 Egyszerű szabály, hogy a projekt neve és a könyvtár neve egyezzen meg.
 Nagyon tervezzük meg, dokumentáljuk, és teszteljük a választott
 struktúrát, különösen a release folyamat esetén.

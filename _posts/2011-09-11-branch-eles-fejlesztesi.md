@@ -95,7 +95,7 @@ jelölésrendszert kialakítanunk. Sajnálatos, hogy még nincs ilyen
 szabványosítva, ha a blogokat is olvasunk, mindenki saját
 jelölésrendszert használ erre.
 
-Egy [előző posztban](/2011/08/08/branch-eljunk-e-vagy-sem.html) már szó
+Egy [előző posztban](/2011/08/09/branch-eljunk-e-vagy-sem.html) már szó
 esett a continuous integration-ről, a feature vagy release branch-ek
 fogalmáról. Létezik köztes megközelítés is. Ilyenkor általában a
 trunk-ba mennek a javítások, csak a nagyobb fejlesztések, melyek több
@@ -155,7 +155,7 @@ Ennek előnye a maximális flexibilitás, hátránya azonban az overhead,
 hiszen sok branch-et kell kezelnünk. Ekkor a branch-et egy issue-val
 kell azonosítanunk. Másik módszer, ha egy branch több fejlesztést is
 tartalmaz, melyet verziószámmal tudunk azonosítani. Előző
-[posztban](/2011/09/07/subversion-branch-akar-maven-release.html)
+[posztban](/2011/09/07/subversion-branch-akar-maven-release-pluginnal.html)
 láthattuk, hogy a Maven, valamint a Maven Release plugin támogat minket
 ebben. Mindenképpen javasolt valami verziószám konvenciót alkalmazni.
 Leggyakoribb a hármas tagolású, ahol az elsőt akkor változtatjuk, ha API
@@ -215,7 +215,7 @@ job megszüntetése a CI-ben.
 Ami még egy dolog, ami a branch-hez tartozik (és ígérem, hogy utoljára
 írok erről), hogy a verziókezelőben hogyan érdemes több összetartozó
 projekt esetén a hierarchiát szervezni. Erről is szó került már egy
-[előző posztban](/2010/10/24/release-mavennel-es-hudsonnel.html). Első
+[előző posztban](/2010/10/25/release-mavennel-es-hudsonnel.html). Első
 eset, mikor a /branches, /tags és /trunk könyvtárak alá helyezzük a
 projektjeinket. A második, mikor minden projektnek van ez a három
 alkönyvtára. Mindegyiknek van előnye és hátránya. Sőt, a kettőt keverni

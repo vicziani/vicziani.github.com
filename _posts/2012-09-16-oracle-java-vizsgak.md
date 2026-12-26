@@ -61,7 +61,7 @@ fejlesztés alatt. Azonban szerencsére még bármelyik régebbi vizsgával
 az alábbi Oracle Certified Expert vizsgák: Java EE 6 Enterprise
 JavaBeans Developer, Java EE 6 Java Persistence API Developer (e
 kettőről már írtam
-[korábban](/2011/02/21/ejb-es-jpa-developer-certified-expert.html)),
+[korábban](/2011/02/22/ejb-es-jpa-developer-certified-expert.html)),
 Java EE 6 Web Services Developer, Java Platform, EE 6 Web Component
 Developer, Java ME 1 Mobile Application Developer. Java EE 7 még sehol,
 valamint a 6-os sorozatból sem létezik Enterprise Architect, ahogyan az

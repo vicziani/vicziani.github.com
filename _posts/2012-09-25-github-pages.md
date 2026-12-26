@@ -27,7 +27,7 @@ Az új oldal forrása böngészhető a
 <https://github.com/vicziani/vicziani.github.com> címen.
 
 Eddig elég manuális megoldást használtam, [Ant-ból hívtam Apache
-Texen-t](/2009/03/29/szoveg-generalas.html), mely a háttérben Velocity-t
+Texen-t](/2009/03/30/szoveg-generalas.html), mely a háttérben Velocity-t
 használ. A GitHub megoldása ennél sokkal jobban kézre esik.
 
 Amennyiben statikus html oldalakat akarunk kirakni, nagyon egyszerű a

@@ -36,7 +36,7 @@ bácsik vagy nénik állnak, és elérhetőek mind nyomtatott, mind
 elektronikus könyv (PDF) alakban.
 [Java](http://www.manning.com/catalog/java/) technológiákról is rengeteg
 könyvük szól, és egy párból példa fejezet is elérhető ([ld. 2003. feb.
-10)](#20030210), és azóta az [AspectJ In
+10)](/2003/02/10/szines-hirek.html), és azóta az [AspectJ In
 Action](http://www.theserverside.com/articles/article.jsp?l=AspectJReview)
 könyvből is letölthető egy fejezet.
 

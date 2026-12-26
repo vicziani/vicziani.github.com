@@ -16,7 +16,7 @@ description: A Legjobb fejlesztő 2010 verseny értékelése zsűritagként, tip
 2010\. szeptemberében került kiírásra a [Legjobb fejlesztő
 2010](http://java2010.legjobbfejleszto.com/) verseny, melyről már
 korábban is [hírt
-adtam](/2010/09/20/legjobb-fejleszto-2010-java-programozo.html). Az [IP
+adtam](/2010/09/21/legjobb-fejleszto-2010-java-programozo.html). Az [IP
 Systems Kft.](http://www.ipsystems.hu/) szervezte, és egy [valós
 probléma](http://java2010.legjobbfejleszto.com/feladat) leegyszerűsített
 változatát kellett megoldani egy konkrét alkalmazás kifejlesztésével.
@@ -151,7 +151,7 @@ volt, aki nem is használt build eszközt (na jó, a Maven több, project
 management and comprehension tool). A legtöbben nem tudták, hogy hogyan
 is érdemes a DataSource-t Tomcat-ben definiálni, vagy hogyan szokás, és
 hogyan kell használni. (Erről írtam
-[korábban](/2009/01/12/jndi-nevek-tomcat-alatt.html).) Több helyen
+[korábban](/2009/01/13/jndi-nevek-tomcat-alatt.html).) Több helyen
 kellett manuálisan szerkesztenem a context.xml állományt, pedig erre
 nincs szükség. Erről még részletesebben fogok értekezni egy későbbi
 posztban. Volt, akinek problémát okozott, hogy hol érdemes az adatbázist

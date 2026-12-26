@@ -15,7 +15,7 @@ description: Hogyan készítsünk saját grafikus komponenst az UMLet diagramraj
 Felhasznált technológiák: UMLet 14.2
 
 Már egy előző posztban ([UML
-tevékenységdiagram](/2009/05/02/uml-tevekenysegdiagram.html)) írtam az
+tevékenységdiagram](/2009/05/03/uml-tevekenysegdiagram.html)) írtam az
 [UMLet](http://www.umlet.com/) UML diagram rajzoló eszközről, és több
 diagramot is ezzel készítettem, mint pl. a [Fa ábrázolása
 adatbázisban](/2009/08/12/fa-abrazolasa-adatbazisban.html) posztban

@@ -234,7 +234,7 @@ alapján dolgozik, melyet a `clean` letöröl.
 Ezt a folyamatot a [Apache Maven 2: Effective
 Implementation](https://www.packtpub.com/application-development/apache-maven-2-effective-implementation)
 könyv is részletesen tárgyalja, míg a Sonatype-os
-[könyvek](%20http://www.sonatype.org/nexus/resources/resources-book-links-and-downloads/)
+[könyvek](http://www.sonatype.org/nexus/resources/resources-book-links-and-downloads/)
 viszont nem.
 
 Az érdekességek persze akkor fognak előjönni, ha nem egy egyszerű

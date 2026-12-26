@@ -18,7 +18,7 @@ Services](http://soabook.com/) című könyvet, de most jutott arra időm,
 hogy végigolvassam a majdnem 600 oldalas könyvet. A poszt egy
 könyvleírás, de érdemes végigolvasni, egy-két trükköt, tippet olvasható
 a webszolgáltatások használatával kapcsolatban. Régebben már írtam egy
-[posztot a JAX-WS-ről](/2009/11/22/jax-ws-melyviz.html), ott is
+[posztot a JAX-WS-ről](/2009/11/23/jax-ws-melyviz.html), ott is
 merítettem ebből a könyvből.
 
 ![SOA Using Java Web Services](/artifacts/posts/2012-08-12-soa-using-java-web-services/cover_300wide.jpg)

@@ -93,6 +93,3 @@ műveletet a TortoiseSVN-ből végzem. (Egy-két IDE-ben szerzett rossz
 tapasztalat után.) A [GIT](http://git-scm.com/)-tel is szemezgetek, de a
 jelenlegi projektjeink mérete és a lineáris fejlesztési menete miatt még
 biztos nem váltanék.
-
-Általam használt további, nem csak Java fejlesztéshez használt
-alkalmazásaimat is [összegyűjtöttem itt](/alkalmazasok-windows.html).

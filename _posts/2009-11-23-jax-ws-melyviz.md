@@ -36,7 +36,7 @@ Amennyiben nem saját rendszereink kommunikálnak, már a SOAP-pal
 kapcsolatban is sok mindenben meg kell egyezni a kommunikáló partnerrel,
 mely lehet a web szolgáltatást nyújtó, és a web szolgáltatást igénybe
 vevő fél is. Erről a [Webszolgáltatásokkal kapcsolatos
-szabványok](/2008/11/26/webszolgaltatas-szabvanyok.html) című előző
+szabványok](/2008/11/27/webszolgaltatas-szabvanyok.html) című előző
 posztomban írok. A WS-I-n kívül meg kell említeni a WS-Security (web
 szolgáltatások biztonsága), WS-Reliability (biztonságos pontosan
 egyszeri üzenetküldés web szolgáltatásokkal) és a WS-Transaction
@@ -59,7 +59,7 @@ többlet munkával (hasonlóan mint mikor az üzleti adatokat DTO-kba
 másoljuk).
 
 A webszolgáltatások alapját nyújtó JAXP API-ról a [Java és az XML
-posztban](/2014/01/19/java-es-az-xml.html) írok.
+posztban](/2014/01/20/java-es-az-xml.html) írok.
 
 Szorosan a webszolgáltatásokhoz tartozó API-k közül meg kell említeni a
 SAAJ API-t (JSR 67 - Java APIs for XML Messaging része), mely a SOAP

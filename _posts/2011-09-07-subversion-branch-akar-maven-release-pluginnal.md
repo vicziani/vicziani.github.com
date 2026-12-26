@@ -103,7 +103,7 @@ egyszerű. Először is sokszor van conflict. Ez az, mikor a két ágon olyan
 változás történik, ami látszólag ellentmond egymásnak. A Subversion
 amúgy is híresen rosszul kezeli ezeket az elosztott verziókezelőkhöz
 képest. És ráadásul még ott van az előző
-[posztban](/2011/08/08/branch-eljunk-e-vagy-sem.html) említett
+[posztban](/2011/08/09/branch-eljunk-e-vagy-sem.html) említett
 szemantikus ütközés is, amikor fordulni fordul ugyan a módosított
 projekt, azonban nem fog helyesen működni.
 
@@ -223,7 +223,7 @@ Subversion nem különbözteti meg a tag és branch fogalmát, azonban mégis
 jó, ha betartjuk a konvenciókat.
 
 Ezen ismeretekkel már meg lehet valósítani az előző
-[posztban](/2011/08/08/branch-eljunk-e-vagy-sem.html) említett feature
+[posztban](/2011/08/09/branch-eljunk-e-vagy-sem.html) említett feature
 és release branch-eket.
 
 A könyv megemlíti a vendor branches fogalmát is. Ezt akkor
@@ -240,7 +240,7 @@ belekeverem a Mavent is, pontosabban annak [Release
 Plugin](http://maven.apache.org/maven-release/maven-release-plugin/)-ját,
 ami ugyanis a [`release:branch` céllal (goal)](http://maven.apache.org/maven-release/maven-release-plugin/branch-mojo.html)
 remekül tud branch-elni is, nem csak release-elni, mint egy [előző
-posztban írtam](/2010/10/24/release-mavennel-es-hudsonnel.html). Ez a
+posztban írtam](/2010/10/25/release-mavennel-es-hudsonnel.html). Ez a
 cél igen jól paraméterezhető, de az alapbeállításokkal is el lehet
 boldogulni. A kötelező paramétere a `branchName`, amivel a branch nevét
 kell megadni. Amennyiben ezt nem adjuk meg, a következő hibaüzenetet

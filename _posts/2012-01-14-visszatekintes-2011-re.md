@@ -25,7 +25,7 @@ világ jövője kicsit bizonytalan, nem is ad mindig annyi lelkesedésre
 okot, és egy kiegészítő eszközt is kerestem, amivel gyakori ismétlődő
 feladatokat egyszerűen tudok elvégezni, így esett a választásom a
 Pythonra ([Második nyelv:
-Python?](/2011/06/13/masodik-nyelv-python.html)). Természetesen
+Python?](/2011/06/14/masodik-nyelv-python.html)). Természetesen
 posztjaim javát így is azok a dolgok tették ki, amivel projektjeim során
 találkoztam, így került sor a [NetBeans
 Platform](/2011/07/02/vastag-kliens-javaban-netbeans.html) bemutatására,
@@ -46,7 +46,7 @@ változás történt, ezek után a példa kódokat a
 
 Persze nem maradhatnak el a statisztikák sem. Magasan a legnézettebb
 poszt 2011-ben a [Java források
-tanuláshoz](/2009/09/30/java-forrasok-tanulashoz.html), mely egy
+tanuláshoz](/2009/10/01/java-forrasok-tanulashoz.html), mely egy
 kezdőknek szóló, 2009-es post. Második a már említett "Miért ne
 fejlesszünk saját keretrendszert?", és a harmadik a 2010-es [Maven
 kezdőlépések](/2010/04/28/maven-kezdolepesek.html), ami szintén

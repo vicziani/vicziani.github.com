@@ -16,7 +16,7 @@ description: Konfigurációs paraméterek tárolása és beolvasása EJB és web
 Technológiák: WildFly 8.2.0.Final (korábban JBoss), Maven 3.2.1, Java EE 7, EJB 3.1, JNDI
 
 Megjegyzés: ugyanezt leírtam Glassfish-sel is egy későbbi
-[posztban](/2011/04/17/konfiguracios-parameterek-Glassfish.html).
+[posztban](/2011/04/18/konfiguracios-parameterek-Glassfish.html).
 
 Ha az alkalmazás futtatásához szükséges konfigurációkat paramétereket
 akarunk tárolni, beolvasni, rengeteg lehetőségünk van. Tapasztalatom
@@ -211,7 +211,7 @@ for (String name: NAMES) {
 Nagyon sokat kínlódtam azzal, hogy a paramétereket globálisan
 definiáljam a JNDI-ben, majd azokat elérhetővé tegyem a bean, vagy a web
 alkalmazás ENC-jében, ahogyan arról [korábban
-írtam](/2009/01/09/jndi-nevek-ejb-kornyezetben.html), sőt ehhez akár a
+írtam](/2009/01/10/jndi-nevek-ejb-kornyezetben.html), sőt ehhez akár a
 `@Resource` annotációval hozzáférjek. Ezt azonban nem sikerült megoldani.
 
 <a href="/artifacts/posts/2011-02-27-konfiguracios-parameterek-WildFly/enc_overview.png" class="glightbox">![ENC áttekintés](/artifacts/posts/2011-02-27-konfiguracios-parameterek-WildFly/enc_overview_t.png)</a>
