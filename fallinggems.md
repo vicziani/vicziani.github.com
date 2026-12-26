@@ -2,6 +2,7 @@
 layout: default
 title: Falling Gems játék
 description: Falling Gems, Java logikai és ügyességi játék.
+last_modified_at: '2026-12-25'
 ---
 
 # Falling Gems

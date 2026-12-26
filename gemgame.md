@@ -2,7 +2,7 @@
 layout: default
 title: Gem Game játék
 description: Gem Game, Java ügyességi és logikai játék
-
+last_modified_at: '2026-12-25'
 ---
 
 # Gem Game
