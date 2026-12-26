@@ -6,7 +6,7 @@
 
   <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{site.description}}{% endif %}">
   <meta name="author" lang="hu" content="{{site.author}}"/>
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="{{ page.robots | default: 'index, follow' }}" />
 
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
 
