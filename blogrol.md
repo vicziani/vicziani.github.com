@@ -1,6 +1,6 @@
 ---
 layout: default
-title: A JTechLog blogról
+title: A blogról
 description: Hírek, tapasztalatok a Java platform világából.
 ---
 
