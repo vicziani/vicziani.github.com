@@ -73,7 +73,7 @@ gyártott, fejlesztett termékei (Product) használják fel a probléma
 megoldására valamilyen szabványt (Specification) implementálva. Az
 osztályok között tartalmazási és együttműködési kapcsolat is fennállhat.
 
-[![Java technológiák osztályai](/artifacts/posts/2009-04-06-java-szemantikus-web/java_technologiak_osztalyok.png)
+[<img src="/artifacts/posts/2009-04-06-java-szemantikus-web/java_technologiak_osztalyok.png" alt="Java technológiák osztályai" width="630" height="448" />
 
 Nézzünk erre egy egyszerű példát. Probléma a perzisztencia, azaz az
 üzleti objektumainkat szeretnénk perzisztens tárba elmenteni. Erre egy
@@ -90,7 +90,7 @@ kérdések, melyre a gép automatikusan választ tud adni. Pl. melyek azok a
 termékek, melyek a perzisztenciát oldják meg, lehetőleg támogatják a JPA
 specifikációt, és nem Oracle termékek.
 
-<a href="/artifacts/posts/2009-04-06-java-szemantikus-web/java_technologiak_owl_b.png" class="glightbox">![OWL](/artifacts/posts/2009-04-06-java-szemantikus-web/java_technologiak_owl.png)</a>
+<a href="/artifacts/posts/2009-04-06-java-szemantikus-web/java_technologiak_owl_b.png" class="glightbox"><img src="/artifacts/posts/2009-04-06-java-szemantikus-web/java_technologiak_owl.png" alt="OWL" width="320" height="189" /></a>
 
 Az RDF/OWL formátumok szerkesztéséhez már rengeteg eszköz megjelent,
 ebből egy lehet pl. az Altova SemanticWorks, mely meglehetősen bugos,

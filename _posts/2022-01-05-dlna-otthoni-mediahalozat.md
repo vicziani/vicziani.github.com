@@ -62,7 +62,7 @@ használtam, mobilon a VLC for Mobile-t. A tévém egy LG okostévé, melynek Sm
 képes a media server által szolgáltatott tartalmat lejátszani. (Ebből is látszik, hogy bizonyos cégek valamilyen
 fantázianév mögé bújtatják a DLNA-t.)
 
-![Médiahálózat](/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/dlna-network.png)
+<img src="/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/dlna-network.png" alt="Médiahálózat" width="501" height="341" />
 
 ## DLNA működésének bemutatása
 
@@ -219,12 +219,12 @@ Ekkor a szerver elérhető a `http://localhost:49494` címen, vagy lokális hál
 pl. a `http://192.168.0.145` címen. Ezért volt a `http://192.168.0.145:49494/description.xml` 
 cím látható az SSDP válaszüzenetben.
 
-![Gerbera](/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/gerbera.png)
+<img src="/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/gerbera.png" alt="Gerbera" width="1003" height="359" />
 
 Ezután már a VLC-ben is meg fog jelenni, ha a _Nézet / Lejátszólista_ menüpontban
 kiválasztjuk az _Univerzális Plug'n'Play_ elemet.
 
-![VLC DLNA](/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/vlc-dlna.png)
+<img src="/artifacts/posts/2022-01-05-dlna-otthoni-mediahalozat/vlc-dlna.png" alt="VLC DLNA" width="1029" height="842" />
 
 ## Saját UDP szerver
 

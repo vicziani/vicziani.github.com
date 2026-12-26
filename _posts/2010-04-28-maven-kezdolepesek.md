@@ -33,7 +33,7 @@ Egyik a [Maven by Example](https://books.sonatype.com/mvnex-book/reference/index
 a másik a [Maven: The Complete Reference](https://books.sonatype.com/mvnref-book/reference/index.html),
 mely a Sonatype-nál ingyen elolvasható, és egyik szerzője Jason Van Zyl, a Maven megalkotója.
 
-<a href="/artifacts/posts/2010-04-28-maven-kezdolepesek/sonatype_maven_the_complete_reference_b.png" class="glightbox">![Maven: The Complete Reference könyv borítója](/artifacts/posts/2010-04-28-maven-kezdolepesek/sonatype_maven_the_complete_reference.png)</a>
+<a href="/artifacts/posts/2010-04-28-maven-kezdolepesek/sonatype_maven_the_complete_reference_b.png" class="glightbox"><img src="/artifacts/posts/2010-04-28-maven-kezdolepesek/sonatype_maven_the_complete_reference.png" alt="Maven: The Complete Reference könyv borítója" width="246" height="320" /></a>
 
 
 Sonatype-nak ezen kívül magyar vonatkozása is van, hiszen a Nexus
@@ -346,7 +346,7 @@ megadásnál is, ugyanis automatikusan felajánlja az elérhető artifactok
 koordinátáit. A NetBeans esetén alul a státuszsorban látszik, hogy a
 hálózathoz kapcsolódik, és átviszi a repository indexét.
 
-![Kódkiegészítés](/artifacts/posts/2010-04-28-maven-kezdolepesek/pom_code_complete_b.png)
+<img src="/artifacts/posts/2010-04-28-maven-kezdolepesek/pom_code_complete_b.png" alt="Kódkiegészítés" width="411" height="184" />
 
 #### Provided
 

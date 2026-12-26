@@ -19,7 +19,7 @@ is csemegét nyújtani, akiket nem érdekel a könyvismertető, ezért
 megpróbálom kérdés-felelet formájában ismertetni az érdekesebb részeket,
 így mindenki ellenőrizheti kicsit a Spring-es tudását.
 
-![Spring Recipes](/artifacts/posts/2010-07-27-spring-recipes/spring_recipes_cover_b.png)
+<img src="/artifacts/posts/2010-07-27-spring-recipes/spring_recipes_cover_b.png" alt="Spring Recipes" width="277" height="350" />
 
 A Spring Recipes könyv tematikája szinte teljesen megegyezik a Spring In
 Action könyv tematikájával, a tartalmi különbségek főleg a a 2.5-ös

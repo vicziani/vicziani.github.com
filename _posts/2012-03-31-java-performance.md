@@ -30,7 +30,7 @@ tapasztalatuk nagyban meglátszik a könyvön is. A könyvvel kapcsolatban
 [egy interjú](https://www.infoq.com/articles/book-java-performance) is
 készült velük.
 
-![Java Performance](/artifacts/posts/2012-03-31-java-performance/JavaPerformanceCover_375x500.gif)
+<img src="/artifacts/posts/2012-03-31-java-performance/JavaPerformanceCover_375x500.gif" alt="Java Performance" width="375" height="500" />
 
 A könyv egészen az alapoktól indul. A teljesítmény optimalizálás
 fogalmait, és egy lehetséges módszertanát ismerteti. Két megközelítést

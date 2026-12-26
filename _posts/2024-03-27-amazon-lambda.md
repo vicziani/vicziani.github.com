@@ -49,7 +49,7 @@ szolgáltatásba kell feltöltenünk.
 
 Ha a Lambda függvényünket REST-en akarjuk meghívni, akkor még az API Gateway szolgáltatást kell használnunk.
 
-![Architektúra](/artifacts/posts/2024-03-27-amazon-lambda/aws.drawio.svg)
+<img src="/artifacts/posts/2024-03-27-amazon-lambda/aws.drawio.svg" alt="Architektúra" width="289" height="440" />
 
 Ezek alapján mikor érdemes az AWS Lambdát használni? Olyan funkciók megvalósítására ideális, 
 amik eseményekre reagálnak, nincs rá folyamatosan szükségünk, nem kell azonnali választ adnunk, 
@@ -187,7 +187,7 @@ Majd a _Runtime settings_ panelen az _Edit_ gombra kattintva meg kell adni a kö
 
 * _Handler_: `hello.HelloHandler::handleRequest`, ez az osztály és metódus neve
 
-<a href="/artifacts/posts/2024-03-27-amazon-lambda/lambda-java-se_750.png" class="glightbox">![AWS Lambda függvény](/artifacts/posts/2024-03-27-amazon-lambda/lambda-java-se.png)</a>
+<a href="/artifacts/posts/2024-03-27-amazon-lambda/lambda-java-se_750.png" class="glightbox"><img src="/artifacts/posts/2024-03-27-amazon-lambda/lambda-java-se.png" alt="AWS Lambda függvény" width="1682" height="1298" /></a>
 
 ## Függvény tesztelése
 
@@ -264,7 +264,7 @@ A válasz a `response.json` fájlban található.
 
 Az IDEA-hoz letölthető egy AWS Toolkit plugin. Ebben meg lehet tekinteni a telepített függvényeket, és meg is lehet hívni azokat.
 
-![Függvény futtatása IDEA-ból](/artifacts/posts/2024-03-27-amazon-lambda/lambda-idea.png)
+<img src="/artifacts/posts/2024-03-27-amazon-lambda/lambda-idea.png" alt="Függvény futtatása IDEA-ból" width="548" height="560" />
 
 ## AWS Serverless Application Model (AWS SAM)
 

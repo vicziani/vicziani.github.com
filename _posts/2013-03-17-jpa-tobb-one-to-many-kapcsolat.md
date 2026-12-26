@@ -25,7 +25,7 @@ is performancia szempontból.
 Az adatmodell a következő osztálydiagramon látható. Egy `Employee`
 példányhoz több `Phone` és több `Address` példány kapcsolódik.
 
-![Osztálydiagram](/artifacts/posts/2013-03-17-jpa-tobb-one-to-many-kapcsolat/jpa-onetomany.png)
+<img src="/artifacts/posts/2013-03-17-jpa-tobb-one-to-many-kapcsolat/jpa-onetomany.png" alt="Osztálydiagram" width="352" height="266" />
 
 {% include github-callout.html url="https://github.com/vicziani/jtechlog-jpa-descartes" %}
 

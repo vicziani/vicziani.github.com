@@ -62,7 +62,7 @@ műveleteket végző `EmployeeService` osztályból, mely JPA-t használ. Az
 esetek az `mvn test` parancs kiadásával futtathatóak. Adatbázis telepítése
 nem szükséges, memóriában futó HSQLDB-t használ.
 
-[![Osztálydiagram](/artifacts/posts/2010-09-10-entitasok-auditalasa-hibernate-envers/envers.png)
+[<img src="/artifacts/posts/2010-09-10-entitasok-auditalasa-hibernate-envers/envers.png" alt="Osztálydiagram" width="697" height="304" />
 
 Az Envers használatához szükséges, hogy a classpath-ban legyen, ehhez a
 Mavenben a következő függőséget kell felvennünk:

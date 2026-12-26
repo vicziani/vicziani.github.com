@@ -233,7 +233,7 @@ repository-ban a http://search.maven.org címen.
 A pluginek verziószámát a site generálás is szépen megmutatja a Maven
 2-ben, a `plugin-management.html` oldalon.
 
-![Project Plugin Management](/artifacts/posts/2011-08-05-maven-pluginek-verzioszama/plugin-management_b.png)
+<img src="/artifacts/posts/2011-08-05-maven-pluginek-verzioszama/plugin-management_b.png" alt="Project Plugin Management" width="572" height="542" />
 
 A Maven 3-ban ez [nem ilyen
 egyszerű](https://cwiki.apache.org/MAVEN/maven-3x-and-site-plugin.html).

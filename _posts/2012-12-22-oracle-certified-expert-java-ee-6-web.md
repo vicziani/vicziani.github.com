@@ -97,7 +97,7 @@ a JAX-WS specifikációval próbálják megugrani, ami erre alkalmatlan,
 pláne a JAX-RS-hez hasonlítva. Az utóbbi könyv említi ugyan a Jersey-t,
 de nagyon felületesen, ennél a vizsgára jóval több kell.
 
-[![Java Web Services - Up and Running](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/up_and_running_x320.jpg)](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/up_and_running.jpg)
+[<img src="/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/up_and_running_x320.jpg" alt="Java Web Services - Up and Running" width="244" height="320" />](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/up_and_running.jpg)
 
 Ezen kívül a következő dokumentációkat érdemes elolvasni. A 
 [Metro projekt dokumentációját](http://metro.java.net/guide/ch01.html)
@@ -120,7 +120,7 @@ fejezetben, példákkal együtt, a másik pedig egy workbook, gyakorlatilag
 egy tutorial, 10 fejezeten keresztül. Olyan dolgokat mutatott be, melyek
 létezéséről nem is tudtam a JAX-RS-ben, mindezt példás részletességgel.
 
-[![RESTful Java with JAX-RS](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/restful_java_x320.jpg)](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/restful_java.jpg)
+[<img src="/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/restful_java_x320.jpg" alt="RESTful Java with JAX-RS" width="244" height="320" />](/artifacts/posts/2012-12-22-oracle-certified-expert-java-ee-6-web/restful_java.jpg)
 
 Még egy kis magyarázkodás, hogy mi értelme is volt letenni a vizsgát,
 hiszen közvetlen előnye nincs. Egyrészt én oktatom ezt az anyagot, ezért

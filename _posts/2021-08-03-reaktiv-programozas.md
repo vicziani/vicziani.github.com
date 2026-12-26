@@ -163,7 +163,7 @@ található operátorokhoz, annyi különbséggel, hogy ezen library-kban akár 
 operátor is található. Ezek dokumentálása egységes, és nagyon látványos,
 ún. marble diagramokkal dolgozik. Pl. itt látható a `map()` metódus diagramja.
 
-<img src="/artifacts/posts/2021-08-03-reaktiv-programozas/mapForFlux.svg" width="600" alt="Marble diagram"/>
+<img src="/artifacts/posts/2021-08-03-reaktiv-programozas/mapForFlux.svg" alt="Marble diagram" width="600" height="279"/>
 
 ## Project Reactor
 
@@ -188,7 +188,7 @@ hogy ez bekerült a Java 9-be Flow API néven (`java.util.concurrent.Flow` oszt�
 interfészei és osztályai). A következő osztályok és interfészek
 kerültek kialakításra: `Publisher`, `Subscriber`, `Subscription`.
 
-![Java 9 Flow API](/artifacts/posts/2021-08-03-reaktiv-programozas/java-9-flow-api.png)
+<img src="/artifacts/posts/2021-08-03-reaktiv-programozas/java-9-flow-api.png" alt="Java 9 Flow API" width="840" height="500" />
 
 A `Publisher` mely az elemeket állítja elő. Erre egy `Subscriber` fel tud iratkozni,
 ekkor jön létre egy `Subscription` objektum. Ezen keresztül lehet kérni a következő
@@ -224,7 +224,7 @@ reaktív webes keretrendszer, a Spring WebFlux. Jellemzője, hogy aszinkron, nem
 funkcionális programozást tesz lehetővé a Project Reactorra építve, valamint a más platformokon bizonyító
 keretrendszerekhez hasonlóan a kiszolgálás kevés újrafelhasználható szálon történik (event loop workers).
 
-![Request processing](/artifacts/posts/2021-08-03-reaktiv-programozas/Non-blocking-request-processing.png)
+<img src="/artifacts/posts/2021-08-03-reaktiv-programozas/Non-blocking-request-processing.png" alt="Request processing" width="1198" height="438" />
 
 A Spring fejlesztői úgy döntöttek, hogy nem ágaztatják el a Spring MVC keretrendszer kódját, hanem
 a Spring MVC tapasztalataira építve vele párhuzamosan fejlesztik ki a Spring WebFluxot. 

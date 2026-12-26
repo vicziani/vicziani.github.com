@@ -94,8 +94,7 @@ fizetést is lehető tévő fizetési modult (, hasonlóan az autópálya
 matrica vásárlásához). A következő tevékenységdiagram egy SMS-es
 fizetést ír le.
 
-<a href="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/activity_b.png" class="glightbox">![SMS-es fizetés
-tevékenységdiagramja](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/activity.png)</a>
+<a href="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/activity_b.png" class="glightbox"><img src="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/activity.png" alt="SMS-es fizetés tevékenységdiagramja" width="299" height="320" /></a>
 
 Az ügyfél a kereskedelmi rendszer honlapján kiválaszt egy terméket, a
 kosárba teszi, majd fizetni próbál. A termék fő adatai átkerülnek a
@@ -144,7 +143,7 @@ egyszerű diagram használata, ahol a téglalapok a képernyők, a köztük
 lévő elnevezett nyilak pedig a navigációs útvonalak (pl. webes
 alkalmazás esetén a linkek).
 
-![Martin Fowler: UML Distilled könyv borítója](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/umldist.jpg)
+<img src="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/umldist.jpg" alt="Martin Fowler: UML Distilled könyv borítója" width="208" height="278" />
 
 Az
 UML megértéséhez javasolt a magyarul is megjelent Eric J. Naiburg,
@@ -188,4 +187,4 @@ kóddal tetszőleges saját elemeket is definiálhatunk, amit aztán
 kitehetünk a többi előre definiált elem közé, és bármelyik diagramban
 használhatjuk. Érdemes kipróbálni.
 
-<a href="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen.png" class="glightbox">![UMLet](/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen_850.png)</a>
+<a href="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen.png" class="glightbox"><img src="/artifacts/posts/2009-05-03-uml-tevekenysegdiagram/screen_850.png" alt="UMLet" width="850" height="679" /></a>

@@ -30,4 +30,4 @@ posztokat eddig a Tumblren írtam, de most átköltöztettem a Bloggerre
 -   És számomra a legfontosabb, nem mindig működött a posztjaim közötti
     keresés
 
-![Tumblr hiba](//artifacts/posts/2011-01-14-tumblrrol-bloggerre-migralas/tumblr_750.png)</a>
+<img src="//artifacts/posts/2011-01-14-tumblrrol-bloggerre-migralas/tumblr_750.png" alt="Tumblr hiba" width="750" height="280" /></a>

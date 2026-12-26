@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="'Open Sans', 'DejaVu Sans', Arial, sans-serif">
+<title>Adatbázisok a versenyen: MySQL 7, PostgreSQL 2, Oracle 3, Embedded - H2 1, Nincs 1</title>
+<rect width="480" height="260" fill="#ffffff"/>
+<text x="240" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#191919">Adatbázis</text>
+<path d="M240 146L240.00 58.00A88 88 0 0 1 240.00 234.00Z" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="342.0" y="150.5" text-anchor="start" font-size="13" fill="#191919">MySQL (7)</text>
+<path d="M240 146L240.00 234.00A88 88 0 0 1 171.20 200.87Z" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="195.7" y="242.4" text-anchor="end" font-size="13" fill="#191919">PostgreSQL (2)</text>
+<path d="M240 146L171.20 200.87A88 88 0 0 1 171.20 91.13Z" fill="#00b894" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="138.0" y="150.5" text-anchor="end" font-size="13" fill="#191919">Oracle (3)</text>
+<path d="M240 146L171.20 91.13A88 88 0 0 1 201.82 66.71Z" fill="#f2a600" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="176.4" y="70.8" text-anchor="end" font-size="13" fill="#191919">Embedded - H2 (1)</text>
+<path d="M240 146L201.82 66.71A88 88 0 0 1 240.00 58.00Z" fill="#9c9c9c" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="217.3" y="51.1" text-anchor="end" font-size="13" fill="#191919">Nincs (1)</text>
+</svg>

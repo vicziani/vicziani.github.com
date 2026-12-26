@@ -322,7 +322,7 @@ Maven release build checkbox. Ha ezt bepipáljuk, akkor a
 konfigurálhatjuk azokat a release-sel kapcsolatos dolgokat, melyeket
 parancssorban is.
 
-![Build environment](/artifacts/posts/2010-10-25-release-mavennel-es-hudsonnel/hudson-maven-release-1_b.png)
+<img src="/artifacts/posts/2010-10-25-release-mavennel-es-hudsonnel/hudson-maven-release-1_b.png" alt="Build environment" width="594" height="161" />
 
 Ha ezt bekapcsoljuk, akkor meg fog jelenni egy Perform Maven Release
 menüpont az adott jobnál, melyre klikkelve választhatunk, hogy batch
@@ -330,7 +330,7 @@ módben fusson, automatikus verziószámozással, vagy mi adhassuk meg az
 összes almodulnak a verziószámát, vagy egy verziószámot adunk meg az
 összes modulnak.
 
-<a href="/artifacts/posts/2010-10-25-release-mavennel-es-hudsonnel/hudson-maven-release-2_b.png" class="glightbox">![Perform Maven Release](/artifacts/posts/2010-10-25-release-mavennel-es-hudsonnel/hudson-maven-release-2.png)</a>
+<a href="/artifacts/posts/2010-10-25-release-mavennel-es-hudsonnel/hudson-maven-release-2_b.png" class="glightbox"><img src="/artifacts/posts/2010-10-25-release-mavennel-es-hudsonnel/hudson-maven-release-2.png" alt="Perform Maven Release" width="320" height="119" /></a>
 
 Viszont multi modul projekt esetén mi van, ha a modulok külön életet
 élnek (release child modules independently)? Azaz egy almodulban

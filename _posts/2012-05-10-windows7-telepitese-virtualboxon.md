@@ -16,4 +16,4 @@ a hálózati kártyát Intel PRO/1000 MT Desktop (82540EM) kártyára. Ezt
 csak úgy lehet, ha le van állítva a virtuális gép, mert különben szürke,
 read-only.
 
-![Windows7 telepítése VirtualBoxon](/artifacts/posts/2012-05-10-windows7-telepitese-virtualboxon/windows7_virtualbox.png)
+<img src="/artifacts/posts/2012-05-10-windows7-telepitese-virtualboxon/windows7_virtualbox.png" alt="Windows7 telepítése VirtualBoxon" width="668" height="473" />

@@ -32,7 +32,7 @@ felületet fejlesztünk, ezek adhatnak hírt a build folyamat pillanatnyi
 A `BuildListener` interfész leszármazottja a `BuildLogger` interfész, ahogy
 a következő UML osztálydiagram is mutatja.
 
-![BuildLogger osztálydiagram](/artifacts/posts/2010-01-03-ant-listener-es-logger-osztalyok/buildlogger.png)
+<img src="/artifacts/posts/2010-01-03-ant-listener-es-logger-osztalyok/buildlogger.png" alt="BuildLogger osztálydiagram" width="413" height="196" />
 
 A `BuildListener` interfészben a build folyamat különböző lépéseinek
 elindításához és elvégzéséhez is tartozik egy metódus, melyet az Ant hív

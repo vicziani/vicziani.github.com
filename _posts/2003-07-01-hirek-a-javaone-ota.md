@@ -15,7 +15,7 @@ Azon neves alkalomból, hogy
 1.4.2-es verziója, muszáj írnom egy kicsit a JavaONE konferencia óta
 történt dolgokról, hiszen nem állt meg az élet azóta sem.
 
-![Object Management Group](/artifacts/posts/2003-07-01-hirek-a-javaone-ota/omg-home.gif)
+<img src="/artifacts/posts/2003-07-01-hirek-a-javaone-ota/omg-home.gif" alt="Object Management Group" width="187" height="74" />
 
 Az új verzió újdonságairól már írtam régebben, annyit érdemes még
 megjegyezni, hogy letölthető egy olyan verzió is, mely magában foglalja

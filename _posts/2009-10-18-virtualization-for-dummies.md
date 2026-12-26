@@ -22,8 +22,7 @@ virtualizáció alapjairól, másrészt természetesen az ehhez tartozó Sun
 fejlesztései és a storage rendszerek) és AMD (AMD Opteron processzorban
 alkalmazott AMD-V) technológiákról.
 
-![Virtualization for
-Dummies](/artifacts/posts/2009-10-18-virtualization-for-dummies/tumblr_krphvaQehp1qzkp8u.png)
+<img src="/artifacts/posts/2009-10-18-virtualization-for-dummies/tumblr_krphvaQehp1qzkp8u.png" alt="Virtualization for Dummies" width="453" height="700" />
 
 Itt összefoglalnám az általános dolgokat. Mikor jó a virtualizáció:
 

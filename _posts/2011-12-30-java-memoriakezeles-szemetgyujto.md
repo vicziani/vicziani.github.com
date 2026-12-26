@@ -132,8 +132,7 @@ látunk futni. A VisualVM a JDK-ban megtalálható, a `jvisualvm` paranccsal
 indítható. A VisualGC plugin a Tools/Plugins menüpontból indítva külön
 letölthető. Mindkettő ingyenes, nyílt forráskódú eszköz.
 
-![Visual GC plugin egy JBoss futtatása
-közben](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/visualgc_gifanim.gif)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/visualgc_gifanim.gif" alt="Visual GC plugin egy JBoss futtatása közben" width="609" height="569" />
 
 A Spaces ablakban a JVM heapje látható, ami három részre van felosztva:
 permanent generation (permgen), young és old. A permgen memóriaterületen
@@ -166,21 +165,18 @@ használva a következő lépésekből áll tehát a young generationön a
 szemétgyűjtés. Az eden és az egyik survivor területen is gyűltek az
 objektumok.
 
-![Mark-sweep-compact algoritmus első
-lépése](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/yg_1.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/yg_1.png" alt="Mark-sweep-compact algoritmus első lépése" width="565" height="287" />
 
 A túlélő objektumok az edenből és az egyik survivorből is a másik
 survivor területre kerülnek, valamint az egyik survivorből a bizonyos
 kort megélt objektumok az old generationbe kerülnek.
 
-![Mark-sweep-compact algoritmus második
-lépése](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/yg_2.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/yg_2.png" alt="Mark-sweep-compact algoritmus második lépése" width="565" height="430" />
 
 A szemétgyűjtés után mind az eden, mind az egyik survivor teljesen
 kiürül.
 
-![Mark-sweep-compact algoritmus harmadik
-lépése](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/yg_3.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/yg_3.png" alt="Mark-sweep-compact algoritmus harmadik lépése" width="565" height="430" />
 
 Ha megnézünk egy más parancssori paraméterekkel indított JVM-et (a JDK
 `demo/jfc/Java2D` könyvtárában a Java2D-t demonstráló példaprogramot a
@@ -191,8 +187,7 @@ young generation objektumait, hogy hány százaléka hány szemétgyűjtést
 élt túl. Az ábrán a Tenuring threshold azt jelenti, hogy 15
 szemétgyűjtés túlélése után kerül az objektum az old generation-be.
 
-![Visual GC a Java2Demo futtatása
-közben](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/visualgc.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/visualgc.png" alt="Visual GC a Java2Demo futtatása közben" width="1057" height="758" />
 
 Vizsgáljuk meg az első ábrát, az talán látványosabb. Egyrészt kevésbé
 észrevehető, hogy a Spaces ablakban a háttér világosabb és sötétebb
@@ -353,8 +348,7 @@ számlázás, tudományos számítások, stb. Automatikusan kiválasztásra ker�
 szerver osztályú gépeken, egyéb esetben a `-XX:+UseParallelGC`
 parancssori kapcsolóval lehet bekapcsolni.
 
-![Serial és parallel collector
-összehasonlítása](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/serial_parallel.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/serial_parallel.png" alt="Serial és parallel collector összehasonlítása" width="638" height="447" />
 
 ### Parallel Compacting Collector
 
@@ -419,8 +413,7 @@ viszonylag sok hosszú életű objektum van. Ilyenek tipikusan a
 többprocesszoros gépeken futó webes alkalmazások. A
 `-XX:+UseConcMarkSweepGC` parancssori kapcsolóval lehet bekapcsolni.
 
-![Serial és CMS collector
-összehasonlítása](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/serial_cms.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/serial_cms.png" alt="Serial és CMS collector összehasonlítása" width="825" height="520" />
 
 Összefoglalva a következőket lehet megállapítani, a szemétgyűjtőket a
 következő tulajdonságok alapján lehet vizsgálni:
@@ -438,8 +431,7 @@ következő tulajdonságok alapján lehet vizsgálni:
     compacting esetben az adminisztráció is bonyolultabb, valamint
     töredezettség léphet fel.
 
-![Szemétgyűjtő algoritmusok
-összehasonlítása](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/tablazat.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/tablazat.png" alt="Szemétgyűjtő algoritmusok összehasonlítása" width="751" height="245" />
 
 [Our
 Collectors](https://blogs.oracle.com/jonthecollector/our-collectors)
@@ -458,8 +450,7 @@ futtatása. Nézzünk szét a JVM developer paraméterei között, rengeteg
 statisztikát ki lehet nyerni. A másik megoldás, ha a fentebb említett
 VisualVM Visual GC plugin-ját használjuk.
 
-![A JVM -XX:PrintGCDetails paraméterrel
-indítva](/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/gc_details.png)
+<img src="/artifacts/posts/2011-12-30-java-memoriakezeles-szemetgyujto/gc_details.png" alt="A JVM -XX:PrintGCDetails paraméterrel indítva" width="668" height="511" />
 
 Nem szorosan ide tartozik, de nagyon hasznos lehet a JVM ún. Fatal Error
 Handling tulajdonsága. Amennyiben olyan hiba keletkezik, melyet nem

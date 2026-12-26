@@ -225,8 +225,7 @@ megkönnyíti a vastag kliens fejlesztést. Csak az érdekesebbeket emelem
 ki, az összeset a [JavaDoc-ban](http://bits.netbeans.org/dev/javadoc/)
 lehet megtalálni.
 
-![NetBeans Platform
-architektúra](/artifacts/posts/2011-07-02-vastag-kliens-javaban-netbeans/netbeans-platform-architecture.png)
+<img src="/artifacts/posts/2011-07-02-vastag-kliens-javaban-netbeans/netbeans-platform-architecture.png" alt="NetBeans Platform architektúra" width="640" height="355" />
 
 -   Module System API: Modulok kezelése, függőségek (tranzitív is),
     verziózás, automatikus frissítés, életciklus kezelés.
@@ -298,8 +297,7 @@ hogy hiába vannak nagyon szép és részletes dokumentációk, sok dolgot úgy
 lehet a legegyszerűbben kitalálni, hogy keresni kell egy hasonló
 funkciót a NetBeans IDE-ben, és annak kell megnézni a forrását.
 
-![Simple Validation
-API](/artifacts/posts/2011-07-02-vastag-kliens-javaban-netbeans/simple_validation.png)
+<img src="/artifacts/posts/2011-07-02-vastag-kliens-javaban-netbeans/simple_validation.png" alt="Simple Validation API" width="474" height="436" />
 
 A NetBeans Platform támogatja a Maven eszközt, az artifact-ok benne
 vannak a saját repository-ban (http://bits.netbeans.org/maven2/), így
@@ -333,8 +331,7 @@ bevezetőt ír, amin el lehet indulni, néhány kódrészlettel. Nem megy bele
 mélyen a témákba, erre nincs is szükség, a többi részt már bőven ki
 lehet nézni az API-ból, vagy a forráskódból.
 
-![The Definitive Guide to NetBeans
-Platform](/artifacts/posts/2011-07-02-vastag-kliens-javaban-netbeans/netbeans_book.png)
+<img src="/artifacts/posts/2011-07-02-vastag-kliens-javaban-netbeans/netbeans_book.png" alt="The Definitive Guide to NetBeans Platform" width="300" height="398" />
 
 Javaslom mindenkinek, hogy akinek lehetősége van, próbáljon részt venni
 vastag kliens fejlesztésben is, utána a webes alkalmazásokat is másik

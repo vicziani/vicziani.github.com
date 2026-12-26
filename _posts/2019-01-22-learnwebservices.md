@@ -30,7 +30,7 @@ tesztelni, valamint webszolgáltatás kliens programok, forráskóddal, különb
 Az oldal érdekessége, hogy az oldal tartalmaz egy JavaScript kódot is, mely meghívja a webszolgáltatást, így ellenőrizve, hogy
 működik-e, és azonnal kiírja annak elérhetőségét. Valamint egy űrlapot kitöltve és elküldve is meg lehet hívni a webszolgáltatást.
 
-![Learn webservices site](/artifacts/posts/2019-01-22-learnwebservices/learnwebservices.png)
+<img src="/artifacts/posts/2019-01-22-learnwebservices/learnwebservices.png" alt="Learn webservices site" width="498" height="418" />
 
 Egy WSDL fájl formázottan is [elérhető](http://www.learnwebservices.com/wsdl.html), valamint a címe egy gombnyomással vágólapra helyezhető.
 

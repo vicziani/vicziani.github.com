@@ -123,7 +123,7 @@ Az eszköz nem támogatja a USB Mass Storage Mode-ot.
 
 A GPS adatok fel- és letöltése a GPSBabel alkalmazásból tökéletesen ment. Ha a GPS eszközön a geoládák vannak kiválasztva, és a GPSBabellel töltök fel újakat, azok azonnal megjelennek a GPS képernyőjén anélkül, hogy bármilyen gombot is nyomni kéne. 
 
-![GPSmap 60](/artifacts/posts/2014-12-30-geocaching-linux/gpsmap60.jpg)
+<img src="/artifacts/posts/2014-12-30-geocaching-linux/gpsmap60.jpg" alt="GPSmap 60" width="300" height="300" />
 
 
 

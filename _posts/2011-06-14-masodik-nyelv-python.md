@@ -34,7 +34,7 @@ miért. A posztban egy nyelv professzionális elsajátítása mellett
 esetekben (pl. mennyien használnak JavaScript-et, PL/SQL-t annak alapos
 ismerete nélkül).
 
-![Python](/artifacts/posts/2011-06-14-masodik-nyelv-python/python-logo-master-v3-TM_b.png)
+<img src="/artifacts/posts/2011-06-14-masodik-nyelv-python/python-logo-master-v3-TM_b.png" alt="Python" width="601" height="203" />
 
 Semmiképp nem akartam nagyon elrugaszkodni, egy imperatív nyelvet
 akartam választani. Először egy olyan nyelvet akartam választani, melyet
@@ -313,7 +313,7 @@ alkalmazást, adni neki egy nevet, melyet az előbbi konfig állományban is
 át kell írni. Az SDK-ban a Deploy gombot megnyomva máris próbálhatjuk az
 alkalmazásunkat a http://\[alkalmazás neve\].appspot.com címen.
 
-<a href="/artifacts/posts/2011-06-14-masodik-nyelv-python/google-app-engine-python-sdk_b.png" class="glightbox">![Google App Engine](/artifacts/posts/2011-06-14-masodik-nyelv-python/google-app-engine-python-sdk.png)</a>
+<a href="/artifacts/posts/2011-06-14-masodik-nyelv-python/google-app-engine-python-sdk_b.png" class="glightbox"><img src="/artifacts/posts/2011-06-14-masodik-nyelv-python/google-app-engine-python-sdk.png" alt="Google App Engine" width="320" height="228" /></a>
 
 Ugyanilyen egyszerű az ütemezés, valamint a hozzáférés a Datastore-hoz,
 Memcache-hez, stb.

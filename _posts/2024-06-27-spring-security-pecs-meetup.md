@@ -27,7 +27,7 @@ Ezt is említettem a [XV. Pécs IT Meetupon](https://www.meetup.com/pecs-it-meet
 A meghívást ezennel is köszönöm a Kovács Bálintnak, a meetup egyik szervezőjének,
 aki többedmagával a [Webstar](https://www.webstar.hu/) céget is képviselte.
 
-![XV. Pécs IT Meetup](/artifacts/posts/2024-06-27-spring-security-pecs-meetup/meetup.webp)
+<img src="/artifacts/posts/2024-06-27-spring-security-pecs-meetup/meetup.webp" alt="XV. Pécs IT Meetup" width="600" height="338" />
 
 <!-- more -->
 
@@ -47,7 +47,7 @@ megtekinthető.
 Az Authorization Code Grant Grant Type-hoz egy ábrát is készítettem, melyen szerepelnek a kommunikáció során átadott adatok is.
 
 <a href="/artifacts/posts/2024-06-27-spring-security-pecs-meetup/oauth-auth-code-grant-type_3.drawio.svg" class="glightbox">
-    <img src="/artifacts/posts/2024-06-27-spring-security-pecs-meetup/oauth-auth-code-grant-type_3.drawio.svg" alt="Az OAuth 2.0 Authorization Code Grant Type folyamata a kommunikáció során átadott adatokkal" style="width:750px">
+    <img src="/artifacts/posts/2024-06-27-spring-security-pecs-meetup/oauth-auth-code-grant-type_3.drawio.svg" alt="Az OAuth 2.0 Authorization Code Grant Type folyamata a kommunikáció során átadott adatokkal" style="width:750px" width="750" height="549">
 </a>
 
 A Spring Boot 3.3-ban megjelent lehetőséget a Backend alkalmazásnál tudjuk kihasználni.
@@ -66,7 +66,7 @@ Content-Type: application/json
 }
 ```
 
-![Spring Security](/artifacts/posts/2024-06-27-spring-security-pecs-meetup/jwtauthenticationprovider.png)
+<img src="/artifacts/posts/2024-06-27-spring-security-pecs-meetup/jwtauthenticationprovider.png" alt="Spring Security" width="932" height="584" />
 
 A beérkező kérés során autentikációt az `AuthenticationManager` fogadja, annak is a `ProviderManager`
 implementációja. Ez végighívja a különböző providereket, hogy valamelyik tudja-e kezelni a kérést.

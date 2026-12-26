@@ -108,14 +108,14 @@ bevetni.
 És akkor jöjjön néhány adat, hogy ki és mit használt, valamint néhány
 tapasztalat ezzel kapcsolatban.
 
-![IDE](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:CDBC&chl=Eclipse+%284%29%7CNetBeans+%285%29%7CIDEA+%281%29%7CIsmeretlen+%284%29&chtt=IDE&chts=676767,12.5)
+<img src="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/ide.svg" alt="Fejlesztőeszközök a versenyen: Eclipse 4, NetBeans 5, IDEA 1, Ismeretlen 4" width="480" height="260" />
 
 A fejlesztőeszköz területén nem volt nagy meglepetés, a NetBeans és
 Eclipse fej-fej mellett, valamint egy IDEA felhasználó. A többi
 projektről nem derült ki, pl. Maven-nel fordult, és csak a Maven-es
 pom.xml volt a projektben.
 
-![Adatbázis](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:EBCBB&chl=MySQL+%287%29%7CPostgreSQL+%282%29%7COracle+%283%29%7CEmbedded+-+H2+%281%29%7CNincs+%281%29&chtt=Adatb%C3%A1zis&chts=676767,12.5)
+<img src="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/adatbazis.svg" alt="Adatbázisok a versenyen: MySQL 7, PostgreSQL 2, Oracle 3, Embedded - H2 1, Nincs 1" width="480" height="260" />
 
 Adatbázisok közül egyértelműen a MySQL volt a legnépszerűbb. Meglepő
 volt számomra, hogy beágyazott adatbázist csak egy versenyző használt.
@@ -128,7 +128,7 @@ merte ezt mégis megrizikózni. Természetesen nem kapott ezért kevesebb
 pontot, hiszen nem volt követelmény. Egyszerűen Java Collections
 Framework-kel oldotta meg a tárolást.
 
-![Alkalmazásszerver](http://chart.apis.google.com/chart?chs=420x200&cht=p&chd=s:ECBC&chl=Tomcat+%286%29%7CGlassfish+%284%29%7CJetty+%281%29%7CVastag+%283%29&chtt=Alkalmaz%C3%A1sszerver&chts=676767,12.5)
+<img src="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/alkalmazasszerver.svg" alt="Alkalmazásszerverek a versenyen: Tomcat 6, Glassfish 4, Jetty 1, Vastag 3" width="480" height="260" />
 
 Alkalmazásszerverek, pontosabban web konténerek és alkalmazásszerverek
 között a Tomcat volt a favorit, ami nem meglepő. Igaz, hogy csak ezt a
@@ -140,7 +140,7 @@ volt opció, a Seam-et, EJB3-astúl, JSF-estűl rágyógyította a Tomcat-re.
 használatát, volt aki Hibernate-et használt Glassfish-on, volt, aki
 Spring-et. Hárman nem is webes, hanem Swing-es alkalmazást készítettek.
 
-![Build](http://chart.apis.google.com/chart?chs=400x200&cht=p&chd=s:EDB&chp=0.1&chl=Ant+%287%29%7CMaven+%285%29%7CNincs+%282%29&chtt=Build&chts=676767,12.5)
+<img src="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/build.svg" alt="Build eszközök a versenyen: Ant 7, Maven 5, Nincs 2" width="480" height="260" />
 
 A legnagyobb csalódást a build folyamatok és a telepítés (deploy)
 okozták. Különösen úgy, hogy kizárással fenyegettünk, ha valakinek nem
@@ -261,7 +261,7 @@ hallgatni, hogy mivel gyűlt meg a legtöbb bajuk. Jó hír, hogy nem
 technológiát mondtak, hanem inkább az üzleti problémán kellett többet
 gondolkodniuk.
 
-<a href="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/dijkioszto_b.jpg" class="glightbox">![Díjkiosztó](/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/dijkioszto.jpg)</a>
+<a href="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/dijkioszto_b.jpg" class="glightbox"><img src="/artifacts/posts/2010-12-18-legjobb-fejleszto-2010-verseny/dijkioszto.jpg" alt="Díjkiosztó" width="320" height="214" /></a>
 
 Összességében elmondható, hogy nagyon tanulságos verseny volt,
 számunkra, mint zsűri számára, és úgy ítélem, a versenyzők számára is.

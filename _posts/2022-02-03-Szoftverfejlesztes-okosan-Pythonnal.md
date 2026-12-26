@@ -38,7 +38,7 @@ különböző szakmai konferenciákon is, pl. kifejezetten ajánlom a
 _Python és a turbó csiga_ című előadását a Python teljesítményhangolásról,
 mely a HWSW free! meetup-sorozaton [hangzott el](https://www.youtube.com/watch?v=MCJZWrPVgcs) 2020. februárjában.
 
-<a href="/artifacts/posts/2022-02-03-Szoftverfejlesztes-okosan-Pythonnal/szoftverfejlesztes-okosan-pythonnal-agilis-csapatok-kozos-nyelve.jpg" class="glightbox">![Guta Gábor: Szoftverfejlesztés okosan Pythonnal könyv borítója](/artifacts/posts/2022-02-03-Szoftverfejlesztes-okosan-Pythonnal/szoftverfejlesztes-okosan-pythonnal-agilis-csapatok-kozos-nyelve-thumb.jpg)</a>
+<a href="/artifacts/posts/2022-02-03-Szoftverfejlesztes-okosan-Pythonnal/szoftverfejlesztes-okosan-pythonnal-agilis-csapatok-kozos-nyelve.jpg" class="glightbox"><img src="/artifacts/posts/2022-02-03-Szoftverfejlesztes-okosan-Pythonnal/szoftverfejlesztes-okosan-pythonnal-agilis-csapatok-kozos-nyelve-thumb.jpg" alt="Guta Gábor: Szoftverfejlesztés okosan Pythonnal könyv borítója" width="400" height="520" /></a>
 
 
 <!-- more -->

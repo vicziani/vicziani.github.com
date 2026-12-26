@@ -45,7 +45,7 @@ Az első ábran vizuálisan hasonlítjuk össze a két architektúrát. A három
 a szokástól eltérően nem egymás alatt, hanem egymás mellett ábrázoljuk a rétegeket, a könnyebb
 összehasonlíthatóság kedvéért. A balról jobbra mutató nyilak a függőség irányát, de a hívás irányát is mutatják.
 
-![Architektúrák](/artifacts/posts/2023-08-01-modell-osztalyok/architekturak.png)
+<img src="/artifacts/posts/2023-08-01-modell-osztalyok/architekturak.png" alt="Architektúrák" width="641" height="281" />
 
 A Clean Architecture esetén középen van a üzleti logika réteg, és erre hivatkozik a prezentációs
 és a perzisztens réteg is, tehát látható hogy a függőség a perzisztens rétegnél megfordul.
@@ -75,7 +75,7 @@ ezáltal összemosva a két fogalmat. Én ezekre perzisztens entitásokként fog
 A legegyszerűbb persze, ha ugyanazt az üzleti entitást használjuk az összes rétegbe. Ekkor nincs
 szükség megfeleltetésre sem. Ezt a könyv _No Mapping_ stratégiának hívja.
 
-![No mapping](/artifacts/posts/2023-08-01-modell-osztalyok/no-mapping.png)
+<img src="/artifacts/posts/2023-08-01-modell-osztalyok/no-mapping.png" alt="No mapping" width="641" height="217" />
 
 Ebben az esetben képzeljünk el egy `Employee` entitást, mely el van látva JPA és JSON annotációkkal is,
 és ez utazik metódus paraméterekben és visszatérési értékként is.
@@ -86,7 +86,7 @@ az entitás, akkor nagy eséllyel változik a JSON dokumentum és a táblaszerke
 
 A következő stratégia, mikor minden rétegnek saját modellje van, ezt a könyv _Two-Way Mapping_ stratégiának hívja.
 
-![Two-Way Mapping](/artifacts/posts/2023-08-01-modell-osztalyok/two-way-mapping.png)
+<img src="/artifacts/posts/2023-08-01-modell-osztalyok/two-way-mapping.png" alt="Two-Way Mapping" width="641" height="226" />
 
 Ekkor természetesen szükség van a mappingre. A kérdés, hogy mely modell utazik a rétegek között, hol történik
 a mapping. Ebben az esetben az üzleti entitás szokott utazni, és a prezentációs és perzisztens réteg is hivatkozik
@@ -106,7 +106,7 @@ Itt már nincs szoros kapcsolat a modellek között, azonban aggályos lehet, ho
 A következő, mikor az üzleti entitás a üzleti logika rétegen belül marad, és a metódusok paraméterei és visszatérési 
 értékei külön osztályok, még szintén az üzleti logika rétegben elhelyezkedő input/output modell. Ez a _Full Mapping_.
 
-![Full Mapping](/artifacts/posts/2023-08-01-modell-osztalyok/full-mapping.png)
+<img src="/artifacts/posts/2023-08-01-modell-osztalyok/full-mapping.png" alt="Full Mapping" width="641" height="287" />
 
 Ekkor az üzleti rétegben megjelenik az input/output modell, melyek adják a metódusok paramétereit, valamint a visszatérési
 típusokat. Használhatóak itt pl. a `Command`, `Query`, `Result` elnevezések.
@@ -118,13 +118,13 @@ ezt kell mappelni `CreateEmployeeCommand` input modellé, majd ez alapján hozun
 teljes mértékben az input/output modellt használom erre a célra. Bár a könyvben ez nem szerepel, ezt önkényesen _Half Mapping_
 stratégiának nevezem.)
 
-![Half Mapping](/artifacts/posts/2023-08-01-modell-osztalyok/half-mapping.png)
+<img src="/artifacts/posts/2023-08-01-modell-osztalyok/half-mapping.png" alt="Half Mapping" width="641" height="279" />
 
 A könyv említ egy olyan megoldást is, mikor bevezet egy közös modell interfészt, melyet az összes modell implementál. Ez csak
 getterekkel rendelkezik.
 Így a  paramétereknél és a visszatérési értékeknél lehet ezt az interfészt használni, nem tudjuk, hogy pontosan milyen példány van mögötte. Ezt _One-Way Mapping_ stratégiának hívja.
 
-![One-Way Mapping](/artifacts/posts/2023-08-01-modell-osztalyok/one-way-mapping.png)
+<img src="/artifacts/posts/2023-08-01-modell-osztalyok/one-way-mapping.png" alt="One-Way Mapping" width="641" height="307" />
 
 ## Változatok
 

@@ -20,7 +20,7 @@ Map nevezetű kiadványa,
 mely egy lapon próbálja a Java részeit, és a Java világához tartozó
 dolgokat megemlíteni.
 
-![Java Technology Concept Map](/artifacts/posts/2009-01-25-apache-lucene-keresomotor/java_map.png)
+<img src="/artifacts/posts/2009-01-25-apache-lucene-keresomotor/java_map.png" alt="Java Technology Concept Map" width="450" height="319" />
 
 Nézzük melyek is azok a nevek, technológiák, szabványok nagy vonalakban,
 melyeket mindenképp érdemes megemlíteni:

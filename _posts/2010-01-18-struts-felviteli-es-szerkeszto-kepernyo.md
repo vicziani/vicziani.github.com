@@ -31,7 +31,7 @@ töröl egy tételt. Az első két esetben mindenképp megjelenik egy űrlap
 adatokkal. Az űrlapot elküldve megtörténik a mentés, visszakerül a
 felhasználó a listázó képernyőre, valamilyen üzenettel.
 
-![Struts képernyők](/artifacts/posts/2010-01-18-struts-felviteli-es-szerkeszto-kepernyo/struts_kepernyok_b.png)
+<img src="/artifacts/posts/2010-01-18-struts-felviteli-es-szerkeszto-kepernyo/struts_kepernyok_b.png" alt="Struts képernyők" width="555" height="151" />
 
 A [szakirodalom](http://wiki.apache.org/struts/DataEntryForm) ezt
 DataEntryForm-nak nevezi. Két fázisból áll, ahol az első fázis az űrlap
@@ -296,7 +296,7 @@ részből áll. Első az űrlap lekérése (felvitel vagy módosítás), másodi
 az űrlap elküldése hibákkal és a harmadik az űrlap elküldése hibák
 nélkül.
 
-<a href="/artifacts/posts/2010-01-18-struts-felviteli-es-szerkeszto-kepernyo/struts_szekvencia_b.png" class="glightbox">![UML szekvenciadiagram](/artifacts/posts/2010-01-18-struts-felviteli-es-szerkeszto-kepernyo/struts_szekvencia.png)</a>
+<a href="/artifacts/posts/2010-01-18-struts-felviteli-es-szerkeszto-kepernyo/struts_szekvencia_b.png" class="glightbox"><img src="/artifacts/posts/2010-01-18-struts-felviteli-es-szerkeszto-kepernyo/struts_szekvencia.png" alt="UML szekvenciadiagram" width="320" height="318" /></a>
 
 Látható, hogy a Struts gyermekbetegséggekkel szenved, melyből sokat
 tanultak a későbbi keretrendszerek fejlesztői.

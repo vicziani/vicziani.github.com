@@ -47,7 +47,7 @@ API-t biztosítanak a tranzakció koordinátor (, melyet a JTA Transaction Manag
 erőforráskezelők (Resource Manager) közötti kommunikációra. Így tudnak egymáshoz
 lazán kapcsolódva együttműködni.
 
-![JTA](/artifacts/posts/2021-01-04-spring-boot-elosztott-tranzakciokezeles/jta.png)
+<img src="/artifacts/posts/2021-01-04-spring-boot-elosztott-tranzakciokezeles/jta.png" alt="JTA" width="441" height="431" />
 
 Több JTA implementáció is van, mint pl. az Atomicos vagy Narayana. A Spring Boot 2-es verziói
 még támogatták az Atomicos-t, azonban a 3-as verzióban ezt megszüntették. 
@@ -72,7 +72,7 @@ PostgreSQL adatbázist, melyhez Spring Data JPA-val fér hozzá. Ennek `max_prep
 Valamint elindít
 egy beágyazott Apache ActiveMQ Artemis JMS providert.
 
-![Alkalmazás](/artifacts/posts/2021-01-04-spring-boot-elosztott-tranzakciokezeles/alkalmazas.png)
+<img src="/artifacts/posts/2021-01-04-spring-boot-elosztott-tranzakciokezeles/alkalmazas.png" alt="Alkalmazás" width="691" height="521" />
 
 Ha beküldünk egy kérést, akkor az `EmployeesService` indít egy tranzakciót, 
 és beszúr egy rekordot az `employees`

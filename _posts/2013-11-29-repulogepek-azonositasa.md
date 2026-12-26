@@ -88,4 +88,4 @@ olvassák be.
 Ezek az adatok a [Flightradar24](https://www.flightradar24.com/) oldalán is
 megtalálhatóak.
 
-![Flightradar24](/artifacts/posts/2013-11-29-repulogepek-azonositasa/jelmagyarazat.png)
+<img src="/artifacts/posts/2013-11-29-repulogepek-azonositasa/jelmagyarazat.png" alt="Flightradar24" width="440" height="548" />

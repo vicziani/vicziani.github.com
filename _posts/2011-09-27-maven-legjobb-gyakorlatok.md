@@ -232,7 +232,7 @@ közös dolgokat kiemeljük egy szülő projektbe, külön az ejb rétegeknek
 egy, külön a web rétegeknek egy. Ezeket a projekteket hívják prototípus
 projekteknek.
 
-![Prototype projekt](/artifacts/posts/2011-09-27-maven-legjobb-gyakorlatok/maven_prototype_b.png)
+<img src="/artifacts/posts/2011-09-27-maven-legjobb-gyakorlatok/maven_prototype_b.png" alt="Prototype projekt" width="570" height="250" />
 
 ## Archetype
 

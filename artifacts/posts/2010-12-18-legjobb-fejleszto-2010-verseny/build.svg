@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="'Open Sans', 'DejaVu Sans', Arial, sans-serif">
+<title>Build eszközök a versenyen: Ant 7, Maven 5, Nincs 2</title>
+<rect width="480" height="260" fill="#ffffff"/>
+<text x="240" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#191919">Build</text>
+<path d="M240 146L240.00 58.00A88 88 0 0 1 240.00 234.00Z" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="342.0" y="150.5" text-anchor="start" font-size="13" fill="#191919">Ant (7)</text>
+<path d="M240 146L240.00 234.00A88 88 0 0 1 171.20 91.13Z" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="148.1" y="194.8" text-anchor="end" font-size="13" fill="#191919">Maven (5)</text>
+<path d="M240 146L171.20 91.13A88 88 0 0 1 240.00 58.00Z" fill="#9c9c9c" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="195.7" y="58.6" text-anchor="end" font-size="13" fill="#191919">Nincs (2)</text>
+</svg>

@@ -108,7 +108,7 @@ volt elindulni, a következő hibaüzenetet dobta:
 Igen, egy X-et kellett hozzá indítani, csak azért, hogy kitegye a
 Licence Agreement képernyőt.
 
-![Licence Agreement](/artifacts/posts/2009-09-15-glassfish-tavoli-szerveren/licence_agreement_b.png)
+<img src="/artifacts/posts/2009-09-15-glassfish-tavoli-szerveren/licence_agreement_b.png" alt="Licence Agreement" width="558" height="477" />
 
 Ezután
 konfigurálni kellett Ant alapú eszközzel a Glassfish-t a következő

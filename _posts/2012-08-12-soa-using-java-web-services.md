@@ -21,7 +21,7 @@ a webszolgáltatások használatával kapcsolatban. Régebben már írtam egy
 [posztot a JAX-WS-ről](/2009/11/23/jax-ws-melyviz.html), ott is
 merítettem ebből a könyvből.
 
-![SOA Using Java Web Services](/artifacts/posts/2012-08-12-soa-using-java-web-services/cover_300wide.jpg)
+<img src="/artifacts/posts/2012-08-12-soa-using-java-web-services/cover_300wide.jpg" alt="SOA Using Java Web Services" width="300" height="400" />
 
 A könyv alapvetően a JAX-WS 2.0, JAXB 2.0, WS-Metadata 2.0 és a WSEE 1.2
 szabványt mutatja be. A könyv nem új, 2007-ben jelent meg, de

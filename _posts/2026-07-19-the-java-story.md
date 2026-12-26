@@ -23,7 +23,7 @@ nagymértékben dinamikussá téve az oldalakat. Sajnos ez sem terjedt el, viszo
 meghozta a hírnevet, ugyanis a böngészőjük a Netscape Navigator képes volt apró Java programok,
 ún. appletek futtatására.
 
-![The Java Story](/artifacts/posts/2026-07-19-the-java-story/the-java-story.jpg)
+<img src="/artifacts/posts/2026-07-19-the-java-story/the-java-story.jpg" alt="The Java Story" width="1712" height="719" />
 
 <!-- more -->
 

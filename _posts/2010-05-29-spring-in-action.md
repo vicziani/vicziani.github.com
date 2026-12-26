@@ -18,8 +18,7 @@ itt megismert technológiára is. A könyv második kiadása a Spring 2.0-val
 foglalkozik. Előkészületben van a harmadik kiadás is, mely a 3.0-ás
 verzióval fog foglalkozni.
 
-![Spring In
-Action](/artifacts/posts/2010-05-29-spring-in-action/walls3_cover150.jpg)
+<img src="/artifacts/posts/2010-05-29-spring-in-action/walls3_cover150.jpg" alt="Spring In Action" width="150" height="188" />
 
 A könyv bevezetője alapján az In Action egyrészt utal arra, hogy
 példákon keresztül mutatja be a Spring használatát, másrészt a

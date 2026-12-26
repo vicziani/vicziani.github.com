@@ -12,4 +12,4 @@ description: Születésnapi ikon a Maven és a Python szerelmeseinek.
 Szülinapomra kaptam [Pistitől](http://www.facebook.com/ibencze) az
 alábbi ikont. Ismer. :)
 
-![I Love Maven and Python](/artifacts/posts/2011-06-24-i-love-maven-python/ilovemp_b.png)
+<img src="/artifacts/posts/2011-06-24-i-love-maven-python/ilovemp_b.png" alt="I Love Maven and Python" width="469" height="513" />

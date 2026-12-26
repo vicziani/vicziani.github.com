@@ -66,7 +66,7 @@ Példaként már egy [előző
 posztomban](/2010/09/10/entitasok-auditalasa-hibernate-envers.html)
 bemutatott esetet használok, kicsit módosítva.
 
-![Osztálydiagram](/artifacts/posts/2012-04-22-jpa-lazy-loading/jpa-lazy.png)
+<img src="/artifacts/posts/2012-04-22-jpa-lazy-loading/jpa-lazy.png" alt="Osztálydiagram" width="291" height="121" />
 
 {% include github-callout.html url="https://github.com/vicziani/jtechlog-lazy" %}
 

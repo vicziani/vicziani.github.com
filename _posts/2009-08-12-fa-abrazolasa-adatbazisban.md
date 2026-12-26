@@ -124,7 +124,7 @@ egy testvérhez érünk, és ekkor ismét a bal értékeket osztjuk ki, és így
 tovább. Gyakorlatilag óramutató járásával ellentétes irányban
 körbejárjuk a fát.
 
-<a href="/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_1_b.png" class="glightbox">![AWT és Swing osztályhierarchia fája a csomópontok bal és jobb értékeivel](/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_1.png)</a>
+<a href="/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_1_b.png" class="glightbox"><img src="/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_1.png" alt="AWT és Swing osztályhierarchia fája a csomópontok bal és jobb értékeivel" width="320" height="134" /></a>
 
 Az így nyert számozás azért nagyon hatékony részfák lekérdezésére, mert
 egy elem részfáját úgy kérhetjük le, ráadásul a preorder bejárással
@@ -218,7 +218,7 @@ kell, melynek bal értéke nagyobb vagy egyenlő, mint 9, és ugyanígy az
 összes elem jobb értékét 2-vel növelni kell, melynek jobb értéke nagyobb
 vagy egyenlő, mint 9.
 
-<a href="/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_2_b.png" class="glightbox">![A fa bal és jobb értékei a java.awt.FileDialog elem beszúrása után](/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_2.png)</a>
+<a href="/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_2_b.png" class="glightbox"><img src="/artifacts/posts/2009-08-12-fa-abrazolasa-adatbazisban/nested_2.png" alt="A fa bal és jobb értékei a java.awt.FileDialog elem beszúrása után" width="320" height="159" /></a>
 
 Ezek alapján a további műveletek is könnyen implementálhatóak. Egy
 részfa törlésénél töröljük az adott elemet, majd az így keletkezett

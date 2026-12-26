@@ -18,7 +18,7 @@ járatszám, magasság, sebesség, stb. Egyrészt elérhető weben is, de az
 összes nagy mobil platformon is van kliense.
 
 <a href="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/flightradar.png" class="glightbox">
-![Flightradar24](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/flightradar_600.png)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/flightradar_600.png" alt="Flightradar24" width="600" height="337" />
 </a>
 
 Hogyan is működik? A szolgáltatás több forrásból gyűjti be az adatokat,
@@ -35,7 +35,7 @@ rádiófrekvencián keresztül sugározzák. Ezeket a jeleket földi
 vevőkészülékek veszik, és küldik az adatokat a Flightradar24
 szolgáltatásnak.
 
-![Működési elv](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/adsb.jpg)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/adsb.jpg" alt="Működési elv" width="600" height="500" />
 
 A következő adatokat küldi a gép: lajstromjel, magasság, heading - a
 repülőgép hosszanti tengelyének iránya, géptengelyirány -, pozíció,
@@ -46,7 +46,7 @@ squawk, sebesség. A következőket fogadja a földi adótól: időjárás
 TIS-B használatával) és forgalmi adatok (környező gépek lajstromjele,
 magassága, géptengelyiránya, sebessége és távolsága).
 
-![Jelmagyarázat](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/jelmagyarazat.png)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/jelmagyarazat.png" alt="Jelmagyarázat" width="440" height="548" />
 
 Nem minden repülőgépen van ilyen szerkezet, de a különböző
 szabályozásoknak köszönhetően egyre többre kerül, hiszen ez a
@@ -88,7 +88,7 @@ közötti kommunikációra is, veszélyes helyzetekben képes lekommunikálni,
 hogy melyik emelkedjen, és melyik süllyedjen.
 
 <a href="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/PA251740.JPG" class="glightbox">
-![Radar](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/PA251740_600.JPG)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/PA251740_600.JPG" alt="Radar" width="600" height="450" />
 </a>
 
 
@@ -103,7 +103,7 @@ pozíciójából, valamint abból, hogy a jel ezekhez mennyi idő alatt ér el
 (Time Difference of Arrival - TDOA), ki tudják számolni a repülőgép
 helyzetét. Ehhez minimum négy földi vevő kell.
 
-![Multilateration](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/Multilateration.jpg)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/Multilateration.jpg" alt="Multilateration" width="475" height="190" />
 
 Az ADS-B adók módosított Mode S transzponderek.
 
@@ -124,7 +124,7 @@ hogy 360 fokban tudja venni a jeleket, és hálózatra kell dugni, hogy a
 nap 24 órájában küldje az adatokat a Flightradar24 szolgáltatásnak.
 Ekkor persze ingyen kapunk Pro tagságot.
 
-![Flightradar24 földi egység](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/free-ads-b-equipment-66_400.jpg)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/free-ads-b-equipment-66_400.jpg" alt="Flightradar24 földi egység" width="400" height="266" />
 
 Amennyiben jó lefedettségű helyen vagyunk, akkor sem kell lemondanunk
 arról, hogy a repülőgépek jeleit foghassuk, és amennyiben szeretnénk,
@@ -138,7 +138,7 @@ rendelve](https://www.ebay.com/sch/i.html?_trksid=p2050601.m570.l1313.TR0.TRC0&_
 kb. 2000-3000 forintért juthatunk hozzá DVB-T usb stickekhez, melyek az
 alább leírt módon szintén alkalmasak ADS-B jelek vételére.
 
-![DVB-T stick](/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/dvbt-stick-adsb-receiver-48_380.jpg)
+<img src="/artifacts/posts/2013-10-27-hogy-mukodik-a-flightradar24/dvbt-stick-adsb-receiver-48_380.jpg" alt="DVB-T stick" width="379" height="259" />
 
 A DVB-T stickek a digitális földfelszíni videó adások vételére szolgáló
 eszközök. Azonban hamar rájöttek, hogy ennél sokkal több mindenre

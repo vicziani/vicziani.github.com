@@ -35,7 +35,7 @@ projekt csoport esetén a könyvtárat kell megadni. Én általában a
 szabadon összeválogatott projektet használom, mert így egy csoporthoz
 szabadon adhatom hozzá, és vehetem el a projekteket.
 
-![Csoport létrehozása](/artifacts/posts/2009-08-28-munka-egyszerre-tobb-projekten/netbeans_project_group_create_b.png)
+<img src="/artifacts/posts/2009-08-28-munka-egyszerre-tobb-projekten/netbeans_project_group_create_b.png" alt="Csoport létrehozása" width="477" height="355" />
 
 A projekt csoportok váltása között nem kell újraindítani a NetBeans-t,
 egyszerűen a File/Project Group menüpontban kell kiválasztani a projekt
@@ -45,7 +45,7 @@ megnyitott állományokat is, így ott folytathatjuk a munkát, ahol
 abbahagytuk. Ebben a menüpontban lehet a projekt csoport tulajdonságait
 is szerkeszteni, vagy projekt csoportot törölni.
 
-![Csoport választása](/artifacts/posts/2009-08-28-munka-egyszerre-tobb-projekten/netbeans_project_group_menu_b.png)
+<img src="/artifacts/posts/2009-08-28-munka-egyszerre-tobb-projekten/netbeans_project_group_menu_b.png" alt="Csoport választása" width="420" height="476" />
 
 Ez a koncepció ismerős lehet az Eclipse felhasználóknak, ott Workspace
 néven fut ugyanez.

@@ -19,7 +19,7 @@ változás, és ugyanúgy együtt fog működni a Jakartas projectekkel, mint
 eddig. Sőt, tervezik már a 2-es verziót, a felhasználók [feature
 requestjei](http://ant.apache.org/ant2/requested-features.txt) alapján.
 
-![Apache Ant](/artifacts/posts/2003-02-09-apache-ant/ant_logo_large.gif)
+<img src="/artifacts/posts/2003-02-09-apache-ant/ant_logo_large.gif" alt="Apache Ant" width="190" height="120" />
 
 Mi is az Ant? Egy Java alapú build tool (fordításhoz, disztribúció
 készítéshez, installáláshoz, teszteléshez), hasonló a Make-hez, csak

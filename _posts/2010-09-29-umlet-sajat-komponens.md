@@ -42,7 +42,7 @@ három szövegmezővel. Az első szövegmezőben a komponens tulajdonságait
 adhatjuk meg. A másodikban a forráskódját, a harmadikban pedig látunk
 egy előnézeti képet.
 
-<a href="/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_screenshot.png" rel="sonarqube">![UMLet](/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_screenshot_600.png)</a>
+<a href="/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_screenshot.png" rel="sonarqube"><img src="/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_screenshot_600.png" alt="UMLet" width="600" height="437" /></a>
 
 A példában a következő forráskód szerepel:
 
@@ -94,7 +94,7 @@ for (String textline : textlines) {
 
 A komponensünket elmenteni a képernyő jobb alsó sarkában elbújó Add to diargram and close editor gombbal lehet.
 
-![UMLet custom element](/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_custom_element.png)
+<img src="/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_custom_element.png" alt="UMLet custom element" width="228" height="89" />
 
 Itt a legérdekesebb, hogy a `g2` egy `Graphics2D` objektum, melyre lehet
 rajzolni, ez egy standard JDK-ban található osztály. Ez gyakorlatilag a
@@ -198,7 +198,7 @@ for (String textLine : textlines) {
 }
 ```
 
-![UMLet lépcsős komponens](/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_custom_element_step.png)
+<img src="/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_custom_element_step.png" alt="UMLet lépcsős komponens" width="200" height="104" />
 
 Ha elmentjük a diagramot, akkor a Custom Element kódját is bele menti,
 tehát hordozható.
@@ -223,7 +223,7 @@ leíráson látható, hogy a struktúrát a behúzás mértéke adja meg:
 
 Ennek grafikus reprezentációja:
 
-![UMLet könyvtárstruktúra](/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_package_tree.png)
+<img src="/artifacts/posts/2010-09-29-umlet-sajat-komponens/umlet_package_tree.png" alt="UMLet könyvtárstruktúra" width="242" height="320" />
 
 Jó egy kicsit elszakadni a webes alkalmazásoktól, HTML-től, és kézben
 tartani minden pixelt.

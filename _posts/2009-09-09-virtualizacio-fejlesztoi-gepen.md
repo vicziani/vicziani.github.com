@@ -74,7 +74,7 @@ melynek a poszt írása pillanatában legfrissebb verziója a 3.0.4:
 -   Sun vásárolta meg
 -   GPL-es nyílt forráskódú termék
 
-![VirtualBox](/artifacts/posts/2009-09-09-virtualizacio-fejlesztoi-gepen/vb_b.png)
+<img src="/artifacts/posts/2009-09-09-virtualizacio-fejlesztoi-gepen/vb_b.png" alt="VirtualBox" width="648" height="507" />
 
 Telepítés nagyon egyszerű, varázslóval történik. Párszor megjelenik a
 felirat: "A telepítés alatt álló szoftver szoftver nem ment át a Windows
@@ -117,7 +117,7 @@ határozza meg, hogy hogyan csatlakozzon a jelenlegi hálózathoz. Lássuk,
 hogy ez a verzió milyen lehetőségeket biztosít, először is a képernyő,
 amin a konfigurációt lehet állítani:
 
-![Hálózati beállítások](/artifacts/posts/2009-09-09-virtualizacio-fejlesztoi-gepen/vb_config_b.png)
+<img src="/artifacts/posts/2009-09-09-virtualizacio-fejlesztoi-gepen/vb_config_b.png" alt="Hálózati beállítások" width="567" height="507" />
 
 -   not attached (nincs csatolva): ugyan hálózati kártyát jelez a vendég
     operációs rendszer, de azt mutatja, hogy nincs kábel bedugva, ennél

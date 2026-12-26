@@ -16,7 +16,7 @@ fejlesztők bibliájává vált, vannak cégek, ahol a céges kódolási konvenc
 kimondják a könyvben található szabályok és iránymutatások betartását.
 (A könyv megjelent magyarul is Tiszta kód címmel.)
 
-![Clean Code könyv](/artifacts/posts/2019-02-24-clean-code/clean-code.jpg)
+<img src="/artifacts/posts/2019-02-24-clean-code/clean-code.jpg" alt="Clean Code könyv" width="260" height="335" />
 
 A könyvnek a 14. fejezete Successive Refinement címen tartalmaz egy 
 esettanulmányt. Egy olyan kódrészletet kell írni, melynek meg lehet adni,

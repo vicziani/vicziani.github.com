@@ -65,7 +65,7 @@ Ez az ún. deklaratív fázisban történik, ez az _assembly time_.
 Itt valójában három fő operátor szerepel egymás után: `filter`, `map`, `map`. A `doOnNext()` operátoroktól
 most tekintsünk el, hiszen azok csak naplóznak, hogy lássuk, hogy azt épp milyen szál futtatja.
 
-![Egyszerű pipeline](/artifacts/posts/2024-02-01-project-reactor-szalkezeles/simple-pipeline.drawio.png)
+<img src="/artifacts/posts/2024-02-01-project-reactor-szalkezeles/simple-pipeline.drawio.png" alt="Egyszerű pipeline" width="161" height="381" />
 
 A teszteset `StepVerifier`-t használ az ellenőrzésre.
 
@@ -83,7 +83,7 @@ a `doOnNext()` paramétereként átadott lambda kifejezésben lévő szövegek.
 dokumentációja gyakran hivatkozik erre. Egy operátor szempontjából _upstream_
 az operátort megelőző stream, és _downstream_.
 
-![Upstream, downstream](/artifacts/posts/2024-02-01-project-reactor-szalkezeles/upstream-downstream.drawio.png)
+<img src="/artifacts/posts/2024-02-01-project-reactor-szalkezeles/upstream-downstream.drawio.png" alt="Upstream, downstream" width="242" height="381" />
 
 ## Alapértelmezett szálkezelés
 
@@ -256,7 +256,7 @@ var upperCaseNames = Flux.fromIterable(employees)
 
 Ez grafikusan is igen jól ábrázolható.
 
-![`publishOn()` és `subscribeOn()` keverése](/artifacts/posts/2024-02-01-project-reactor-szalkezeles/mixed.drawio.png)
+<img src="/artifacts/posts/2024-02-01-project-reactor-szalkezeles/mixed.drawio.png" alt="`publishOn()` és `subscribeOn()` keverése" width="281" height="701" />
 
 * [Flight of the Flux 1 - Assembly vs Subscription](https://spring.io/blog/2019/03/06/flight-of-the-flux-1-assembly-vs-subscription)
 * [Reactor 3 Reference Guide](https://projectreactor.io/docs/core/release/reference/index.html)

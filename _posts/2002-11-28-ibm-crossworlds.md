@@ -14,7 +14,7 @@ Ma volt az IBM-nél egy Szoftver Partner Klub
 nevezetű rendezvény, ahol dr. Sugár Péter beszélt az [IBM
 Crossworlds](http://www.ibm.com/software/integration/cw/) szoftverről.
 
-![Websphere](/artifacts/posts/2002-11-28-ibm-crossworlds/tridiagram.icons23.gif)
+<img src="/artifacts/posts/2002-11-28-ibm-crossworlds/tridiagram.icons23.gif" alt="Websphere" width="225" height="223" />
 
 Az [üzleti
 integrációnak](http://www.ibm.com/developerworks/websphere/zones/businessintegration/)

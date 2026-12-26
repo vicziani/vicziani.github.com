@@ -11,7 +11,7 @@ tags:
 image: /artifacts/posts/2026-04-06-magyarorszagi-web-konferencia-2026/og.png
 ---
 
-![Magyarországi Web Konferencia 2026](/artifacts/posts/2026-04-06-magyarorszagi-web-konferencia-2026/logo.svg)
+<img src="/artifacts/posts/2026-04-06-magyarorszagi-web-konferencia-2026/logo.svg" alt="Magyarországi Web Konferencia 2026" width="441" height="103" />
 
 Újra megrendezik a [Magyarországi Web Konferenciát](https://webkonf.hu/) 2026. április 18-án, az Óbudai Egyetemen.
 

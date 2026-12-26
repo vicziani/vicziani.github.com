@@ -31,9 +31,9 @@ Java - start ! könyve is. Mindannyiukat személyesen ismerem, főiskolai,
 egyetemi tanárok, rengeteg tapasztalattal rendelkező kiváló oktatók, így
 könyveik mindenképpen javasolt.
 
-![Objektumorientált tervezés és programozás - JAVA 1.](/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/angster1_b.jpg)
+<img src="/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/angster1_b.jpg" alt="Objektumorientált tervezés és programozás - JAVA 1." width="257" height="326" />
 
-![Objektumorientált tervezés és programozás - JAVA 2.](/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/angster2_b.jpg)
+<img src="/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/angster2_b.jpg" alt="Objektumorientált tervezés és programozás - JAVA 2." width="250" height="312" />
 
 Amennyiben már rendelkezünk programozási ismeretekkel, a legteljesebb,
 gördülékenyen olvasható könyv [Cay S. Horstmann, Gary Cornell: Core
@@ -93,7 +93,7 @@ Ez utóbbinak elkészült a [magyar
 fordítása](http://sourceforge.net/projects/eclipsetutorial/files/1.%20Total%20Beginners-Hungarian/)
 is [Dorothy](http://eclipsefelfedezo.blogspot.com/) jóvoltából.
 
-![Java 2 útikalauz programozóknak 5.0](/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/se_utikalauz_b.jpg)
+<img src="/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/se_utikalauz_b.jpg" alt="Java 2 útikalauz programozóknak 5.0" width="450" height="434" />
 
 Az ingyen letölthető [The Java Language
 Specification](http://java.sun.com/docs/books/jls/) a Java nyelv
@@ -111,7 +111,7 @@ Java](http://java.sun.com/docs/books/effective/) (magyarul is megjelent
 Hatékony Java címmel). Ez már nagyon mélyen tárgyalja a Java nyelvet, és
 78 tippet ad ahhoz, hogy hatékonyabb Java kódot írjunk.
 
-![Hatékony Java](/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/hatekony_java_b.jpg)
+<img src="/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/hatekony_java_b.jpg" alt="Hatékony Java" width="250" height="316" />
 
 Aki az elméletet is szereti, annak ajánlom [Bruce Eckel: Thinking in
 Patterns with Java](http://www.mindview.net/Books/TIPatterns/) ingyen
@@ -123,7 +123,7 @@ magyarul is megjelent Programtervezési minták címmel. Valamint érdekes
 Martin Fowler: Refactoring: Improving the Design of Existing Code könyve
 (magyarul Refactoring - Kódjavítás újratervezéssel).
 
-![Refactoring - Kódjavítás újratervezéssel](/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/refactoring_b.jpg)
+<img src="/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/refactoring_b.jpg" alt="Refactoring - Kódjavítás újratervezéssel" width="250" height="314" />
 
 Aki a webes fejlesztés irányába akar elmenni, az Java nyelven nem
 kerülheti ki a Servlet és JSP technológiát. Ebben a témakörben a
@@ -160,7 +160,7 @@ annak nem elég, még egy másik könyvet is el kell olvasnia. Van a J2EE
 szabványt tárgyalja, ezért csak annak lehet érdekes, aki ezen a verzión
 beragadt alkalmazást fejleszt.
 
-![J2EE Útikalauz Java Programozóknak](/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/javaee_b.jpg)
+<img src="/artifacts/posts/2009-10-01-java-forrasok-tanulashoz/javaee_b.jpg" alt="J2EE Útikalauz Java Programozóknak" width="250" height="359" />
 
 Kiemelném még Anil Hemrajani: Agile Java Development with Spring,
 Hibernate and Eclipse könyvét, ami nem csak azért jó, mert bevezet az

@@ -152,7 +152,7 @@ Tomcat 6.0.26. A témában magasan a legjobb könyv a [Professional Apache
 Tomcat 6 (WROX Professional
 Guides)](http://www.amazon.com/Professional-Apache-Tomcat-WROX-Guides/dp/0471753610)
 
-![Tomcat](/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/tomcat.gif)
+<img src="/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/tomcat.gif" alt="Tomcat" width="146" height="92" />
 
 A legegyszerűbb konfiguráció, ha a felhasználók kéréseit a Tomcat
 szolgálja ki egy példányban. Ennél bonyolultabb konfiguráció, ha a
@@ -263,7 +263,7 @@ A balancer-manager szekció lehetővé teszi, hogy a böngészőbe a
 /balancer-manager címet beírva egy táblázatot kapunk a cluster tagok
 állapotáról.
 
-![Load Balancer Manager](/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/balancer-manager_b.png)
+<img src="/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/balancer-manager_b.png" alt="Load Balancer Manager" width="526" height="349" />
 
 A ProxyRequests direktíva kikapcsolja a proxy-zást, kivéve a ProxyPass
 és ProxyPassReverse sorokban megadottaknál. A ProxyPreserveHost
@@ -632,4 +632,4 @@ az RMI lesz. A Spring is lehetőséget biztosít erre, itt viszont
 választhatunk különböző protokollok között, mint RMI, Hessian/Burlap,
 HTTPInvoker, JMS, SOAP, stb.
 
-<a href="/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/cluster-workspace_b.png" class="glightbox">![Desktop](/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/cluster-workspace.png)</a>
+<a href="/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/cluster-workspace_b.png" class="glightbox"><img src="/artifacts/posts/2010-06-20-clusterezes-altalaban-es-tomcaten/cluster-workspace.png" alt="Desktop" width="320" height="194" /></a>

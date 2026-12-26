@@ -32,7 +32,7 @@ lényeg, hogy olyan eszközt rendeljük, melyben a RTL2832U és a R820T chip
 van.
 
 <a href="/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/rtl2832u-r820t-mini-dvb-t-dab-fm-usb-digital.jpg" class="glightbox">
-![DVB-T usb stick](/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/rtl2832u-r820t-mini-dvb-t-dab-fm-usb-digital_600.jpg)
+<img src="/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/rtl2832u-r820t-mini-dvb-t-dab-fm-usb-digital_600.jpg" alt="DVB-T usb stick" width="600" height="600" />
 </a>
 
 Első körben venni szerettem volna a repülőgépek jeleit, majd ezek
@@ -67,7 +67,7 @@ használtuk, mert legközelebb is erre kell dugni a sticket, vagy a
 másikra is feltelepíteni a drivert. Sokan panaszkodtak, hogy az USB 3.0
 porton problémák voltak, így az USB 2.0 portokat használjuk.
 
-![WinUSB](/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/dvbt-stick-60_500.jpg)
+<img src="/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/dvbt-stick-60_500.jpg" alt="WinUSB" width="499" height="219" />
 
 Majd következhet a dekóder feltelepítése. A következők közül
 választhatunk:
@@ -131,7 +131,7 @@ kaptam:
 
 Ekkor valami hasonlót kell látnunk:
 
-![RTL1090](/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/rtl1090.png)
+<img src="/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/rtl1090.png" alt="RTL1090" width="389" height="572" />
 
 A program
 [kézikönyve](http://rtl1090.com/homepage/index.php?way=1&site=READOUT&DERNAME=Manual&dm=rtl1090&USER=rtl1090&goto=1&XURL=rtl1090&WB=1&EXTRAX=X&PIDX=102385)
@@ -201,7 +201,7 @@ is van. Vigyázat, a kézikönyv nem a RTL1090 verziót írja le, de
 minimális a különbség, néhány fejlettebb funkció hiányzik csak.
 
 <a href="/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/globes.png" class="glightbox">
-![Globe-S for RTL1090](/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/globes_600.png)
+<img src="/artifacts/posts/2013-12-16-otthoni-radar-egy-dvb-t-stickkel/globes_600.png" alt="Globe-S for RTL1090" width="600" height="465" />
 </a>
 
 Először az RTL1090 programban nézzük meg, hogy mi szerepel a Table 2

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="'Open Sans', 'DejaVu Sans', Arial, sans-serif">
+<title>Alkalmazásszerverek a versenyen: Tomcat 6, Glassfish 4, Jetty 1, Vastag 3</title>
+<rect width="480" height="260" fill="#ffffff"/>
+<text x="240" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#191919">Alkalmazásszerver</text>
+<path d="M240 146L240.00 58.00A88 88 0 0 1 278.18 225.29Z" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="339.4" y="127.8" text-anchor="start" font-size="13" fill="#191919">Tomcat (6)</text>
+<path d="M240 146L278.18 225.29A88 88 0 0 1 154.21 165.58Z" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="195.7" y="242.4" text-anchor="end" font-size="13" fill="#191919">Glassfish (4)</text>
+<path d="M240 146L154.21 165.58A88 88 0 0 1 154.21 126.42Z" fill="#00b894" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="138.0" y="150.5" text-anchor="end" font-size="13" fill="#191919">Jetty (1)</text>
+<path d="M240 146L154.21 126.42A88 88 0 0 1 240.00 58.00Z" fill="#f2a600" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="176.4" y="70.8" text-anchor="end" font-size="13" fill="#191919">Vastag (3)</text>
+</svg>

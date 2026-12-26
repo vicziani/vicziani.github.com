@@ -36,7 +36,7 @@ A virtualizáció, majd a konténerizáció ezen sokat segített.
 A Testcontainers használatával a háttérszolgáltatásokat tartalmazó konténereket kódban tudjuk definiálni,
 és kezeli ezek életciklusát, azaz a megfelelő időben elindítja és leállítja őket.
 
-![Testcontainers](/artifacts/posts/2024-07-16-testcontainers/testcontainers-testcontainers.drawio.svg)
+<img src="/artifacts/posts/2024-07-16-testcontainers/testcontainers-testcontainers.drawio.svg" alt="Testcontainers" width="644" height="321" />
 
 A Spring Boot a 3.1-es verziótól kezdve különösképp támogatja a Testcontainers használatát.
 Nem egyedülálló módon, a Quarkusban is megjelenik Dev Services néven.

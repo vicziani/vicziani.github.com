@@ -75,7 +75,7 @@ Egy egyszerű
 munkafolyamatot implementáltam, mely során egy szabadságigényt kell
 jóváhagyni. Ezt először ábrázoljuk UML activity diagramon.
 
-![Activity diagram](/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/activity_diagram_1.png)
+<img src="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/activity_diagram_1.png" alt="Activity diagram" width="200" height="210" />
 
 A workflow motorral járó kockázatokat úgy próbáltam csökkenteni, hogy a
 vele kapcsolatos műveleteket egy interfész mögé próbáltam elrejteni,
@@ -85,7 +85,7 @@ sor, azonban az architektúra tisztasága miatt ez a döntés később is
 jónak bizonyult.
 
 <a href="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/class_diagram_1.png" class="glightbox">
-![Class diagram](/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/class_diagram_1_600.png)
+<img src="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/class_diagram_1_600.png" alt="Class diagram" width="600" height="114" />
 </a>
 
 A példa projekten is tehát definiáltam egy `TimeOffRequest` osztályt,
@@ -102,7 +102,7 @@ diagramon egy start event, egy end event, és köztük egy user task. (Egy
 egyszerű IDEA plugin is létezik már.)
 
 <a href="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/activiti_eclipse_designer.png" class="glightbox">
-  ![Activiti Eclipse Designer](/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/activiti_eclipse_designer_600.png)
+  <img src="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/activiti_eclipse_designer_600.png" alt="Activiti Eclipse Designer" width="600" height="437" />
 </a>
 
 Ennek XML ábrázolása is nagyon egyszerű, semmi rémisztő nincs benne,
@@ -171,7 +171,7 @@ a `taskService` segítségével lehet lekérdezni az elvégzendő feladatokat.
 Van még egy pár, úgymint `managementService`, `identityService`,
 `historyService` és `FormService`.
 
-![Activity API](https://www.activiti.org/userguide/images/api.services.png)
+<img src="https://www.activiti.org/userguide/images/api.services.png" alt="Activity API" width="495" height="207" />
 
 Definiáljuk tehát őket.
 
@@ -266,7 +266,7 @@ mockolható is. Valamint érdemes egy darab ilyen interfészt kialakítani,
 a Facade tervezési mintának megfelelően.
 
 <a href="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/timeoff_2.png" class="glightbox">
-  ![Activiti Eclipse Designer](/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/timeoff_2_600.png)
+  <img src="/artifacts/posts/2014-07-26-pehelysulyu-workflow-activitivel/timeoff_2_600.png" alt="Activiti Eclipse Designer" width="600" height="167" />
 </a>
 
 

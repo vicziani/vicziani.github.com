@@ -29,7 +29,7 @@ való átültetéséről, az
 beszél, és nem véletlen az ilyen platformok, pl. a Coursera
 népszerűsége.
 
-![OpenBadges](/artifacts/posts/2014-03-09-openbadges/OpenBadges_Insignia_WeIssue.png)
+<img src="/artifacts/posts/2014-03-09-openbadges/OpenBadges_Insignia_WeIssue.png" alt="OpenBadges" width="200" height="40" />
 
 ### Hogyan működik?
 
@@ -46,7 +46,7 @@ tölteni. Aztán a felhasználó csoportokba rendezheti, adminisztrálhatja a
 jelvényeit, és dönthet arról, hogy ki melyiket láthatja. A jelvény
 bármikor később visszaellenőrizhető.
 
-![Mozilla Backpack](/artifacts/posts/2014-03-09-openbadges/backpack.png)
+<img src="/artifacts/posts/2014-03-09-openbadges/backpack.png" alt="Mozilla Backpack" width="502" height="210" />
 
 ### Mi a technológia?
 

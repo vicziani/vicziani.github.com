@@ -44,7 +44,7 @@ kialakítva az `adoptopenjdk` image-et, majd
 arra a saját alkalmazásunk, egy JAR állománnyal, melynek
 eredménye a `demo` image. Ez layer szinten elnagyoltan így néz ki.
 
-![Docker layers](/artifacts/posts/2020-10-18-docker-layers/docker-layers.png)
+<img src="/artifacts/posts/2020-10-18-docker-layers/docker-layers.png" alt="Docker layers" width="731" height="121" />
 
 Ebből az ábrából már elég szépen látható, hogy mennyi tárhelyet nyerünk,
 ha az `ubuntu` és `adoptopenjdk` layer csak egyszer kerül letárolásra.
@@ -130,7 +130,7 @@ elszállni, ha üres könyvtárat másolunk. (Az én alkalmazásomban
 nem volt SNAPSHOT dependency, így ezt nem kellett másolni.)
 Az alkalmazásunk így (nagyjából) a következő layerekből épül fel.
 
-![Spring Boot layers](/artifacts/posts/2020-10-18-docker-layers/spring-boot-layers.png)
+<img src="/artifacts/posts/2020-10-18-docker-layers/spring-boot-layers.png" alt="Spring Boot layers" width="211" height="241" />
 
 Már direkt nem egymásba ágyazva rajzoltam a rétegeket, jelezve, hogy
 ezek függetlenek egymástól. Az alkalmazásom egy darab statikus html

@@ -264,7 +264,7 @@ return Observation.createNotStarted("controller.hello", observationRegistry)
 
 Ez a következőképp fog kinézni a Zipkinben (feltételezve, hogy a service-ben is van egy `service.hello` span):
 
-<a href="/artifacts/posts/2022-09-12-spring-boot-3/zipkin_sb.png" class="glightbox">![Zipkin](/artifacts/posts/2022-09-12-spring-boot-3/zipkin_sb_750.png)</a>
+<a href="/artifacts/posts/2022-09-12-spring-boot-3/zipkin_sb.png" class="glightbox"><img src="/artifacts/posts/2022-09-12-spring-boot-3/zipkin_sb_750.png" alt="Zipkin" width="750" height="625" /></a>
 
 A `spring.application.name` property-ben beállított név lett a service neve. 
 
@@ -526,4 +526,4 @@ cd employees
 docker compose up
 ```
 
-<a href="/artifacts/posts/2022-09-12-spring-boot-3/spring-boot-native.png" class="glightbox">![Spring Boot indulás](/artifacts/posts/2022-09-12-spring-boot-3/spring-boot-native_750.png)</a>
+<a href="/artifacts/posts/2022-09-12-spring-boot-3/spring-boot-native.png" class="glightbox"><img src="/artifacts/posts/2022-09-12-spring-boot-3/spring-boot-native_750.png" alt="Spring Boot indulás" width="750" height="352" /></a>

@@ -192,7 +192,7 @@ End-to-end tesztek, melyekkel a teljes alkalmazást teszteljük,
 az adott környezetben, azok függőségeivel integrálva. Ráadásul nem egy-egy kiragadott
 funkció darabkát, hanem teljes üzleti folyamatot az elejétől a végéig.
 
-![Tesztpiramis](/artifacts/posts/2022-08-20-fejlesztok-es-tesztelok/pyramid.png)
+<img src="/artifacts/posts/2022-08-20-fejlesztok-es-tesztelok/pyramid.png" alt="Tesztpiramis" width="288" height="221" />
 
 A tesztpiramis formája abból következik, hogy az alaptól felfelé
 a tesztek egyre nagyobb hatókörrel dolgoznak, egyre erőforrásigényesebb

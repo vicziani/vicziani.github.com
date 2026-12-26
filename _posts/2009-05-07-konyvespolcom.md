@@ -31,4 +31,4 @@ ezekből:
     szükségem. Nagyon részletesen bemutatja a JPA-t, és tanácsokat is
     ad, hogyan kéne jól használni.
 
-<a href="/artifacts/posts/2009-05-07-konyvespolcom/konyvespolc_b.jpg" class="glightbox">![Könyvespolcom](/artifacts/posts/2009-05-07-konyvespolcom/konyvespolc.jpg)</a>
+<a href="/artifacts/posts/2009-05-07-konyvespolcom/konyvespolc_b.jpg" class="glightbox"><img src="/artifacts/posts/2009-05-07-konyvespolcom/konyvespolc.jpg" alt="Könyvespolcom" width="320" height="119" /></a>

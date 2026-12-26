@@ -38,9 +38,9 @@ Bevezetés, mely az első oldalon, valamint az RSS-ben jelenik meg.
 
 <!-- more -->
 
-![Kép leírása](/img.png)
+<img src="/img.png" alt="Kép leírása" width="750" height="400" />
 
-<a href="/artifacts/posts/slug/img.png" class="glightbox">![Kép leírása](/artifacts/posts/slug/img_750.png)</a>
+<a href="/artifacts/posts/slug/img.png" class="glightbox"><img src="/artifacts/posts/slug/img_750.png" alt="Kép leírása" width="750" height="400" /></a>
 
 ```java
 public class HelloWorld {

@@ -37,7 +37,7 @@ dolgokat lehet kötni, mint ledek, nyomógombok, hőmérséklet/légnyomás
 érzékelők, szervómotorok, stb.
 
 <a href="/artifacts/posts/2013-12-30-raspberry-pi-alapok/800px-RaspberryPi.jpg" class="glightbox">
-![Raspberry Pi](/artifacts/posts/2013-12-30-raspberry-pi-alapok/800px-RaspberryPi_600.jpg)
+<img src="/artifacts/posts/2013-12-30-raspberry-pi-alapok/800px-RaspberryPi_600.jpg" alt="Raspberry Pi" width="600" height="400" />
 </a>
 
 Többféle Linux disztribúciót is rá lehet tenni, legelterjedtebb a Debian
@@ -103,7 +103,7 @@ mely az eBay-ről 2400 Ft-ból meg volt, könnyen telepíthető (csak egy
 módosítani](http://pi.rook.hu/raspberry-pi-konfiguracio-a-halozat-2013-06.html)),
 kifogástalanul működik.
 
-![Edimax EW-7811UN Wireless N 150Mbps USB Nano Adapter](/artifacts/posts/2013-12-30-raspberry-pi-alapok/EW-7811Un_217X205.jpg)
+<img src="/artifacts/posts/2013-12-30-raspberry-pi-alapok/EW-7811Un_217X205.jpg" alt="Edimax EW-7811UN Wireless N 150Mbps USB Nano Adapter" width="217" height="205" />
 
 Feltehetően szükség lesz egy USB hub-ra is. Ebből saját tápellátással
 rendelkezőt érdemes venni, hogy pl. egy külső winyót is meg tudjon
@@ -209,6 +209,6 @@ ablakkezelővel van felszerelve, az elején kiválaszthatjuk, hogy mindig
 ez induljon el, bár én még el sem indítottam, kizárólag távoli
 terminálról használom.
 
-![Raspberry Pi ikon](/artifacts/posts/2013-12-30-raspberry-pi-alapok/Raspi_Colour_R_300.png)
+<img src="/artifacts/posts/2013-12-30-raspberry-pi-alapok/Raspi_Colour_R_300.png" alt="Raspberry Pi ikon" width="300" height="362" />
 
 Raspberry Pi is a trademark of the Raspberry Pi Foundation

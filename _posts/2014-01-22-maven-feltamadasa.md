@@ -79,7 +79,7 @@ kell ütemezni a többi fordítást, hogy e mellett párhuzamosan
 egyenletesen elosztva menjen. Így érdemes pl. ezt a critical path
 hosszát is csökkenteni.
 
-<a href="/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-parallel_b.png" class="glightbox">![Parallel build](/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-parallel.png)</a>
+<a href="/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-parallel_b.png" class="glightbox"><img src="/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-parallel.png" alt="Parallel build" width="320" height="182" /></a>
 
 Annak azonban, aki már küzdött azzal, hogy a Mavent Continuous Delivery
 (CD) környezetben használja, a legérdekesebb újdonság a generációk
@@ -100,7 +100,7 @@ adódóan az az alapja, hogy csak a különbség utazik, és tárolva sem
 lesznek az azonos artifactok, hanem egy operációs rendszerbeli hardlink
 készül.
 
-<a href="/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-gen-collab_b.png" class="glightbox">![Delta protocol](/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-gen-collab.png)</a>
+<a href="/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-gen-collab_b.png" class="glightbox"><img src="/artifacts/posts/2014-01-22-maven-feltamadasa/2014-01-gen-collab.png" alt="Delta protocol" width="320" height="182" /></a>
 
 A polygot támogatás lehetővé teszi a pom (Project Object Model) más
 nyelvekben való meghatározását, pl. Ruby, Groovy, Scala, stb. Az

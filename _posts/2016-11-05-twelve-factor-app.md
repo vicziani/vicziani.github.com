@@ -65,7 +65,7 @@ elolvasnia, azoknak is, akik más környezetben fejlesztenek.
 
 {% include github-callout.html url="https://github.com/vicziani/jtechlog-houg-2016" %}
 
-![Viczián István a HOUG konferencián](/artifacts/posts/2016-11-05-twelve-factor-app/houg-2016-osz.jpg)
+<img src="/artifacts/posts/2016-11-05-twelve-factor-app/houg-2016-osz.jpg" alt="Viczián István a HOUG konferencián" width="600" height="430" />
 
 <!-- more -->
 

@@ -22,7 +22,7 @@ De melyik is lehet az az IoT eszköz, melyet a legegyszerűbben, lehetőleg bark
 Már régóta szemezem a Xiaomi Mi Temperature and Humidity Monitor 2 hőmérséklet-, és páratartalom mérővel, amihez most 2000 Ft-ért
 lehet hozzájutni az [mStore akciója keretében](https://mstore.hu/xiaomi-mi-temprerature-humidity-monitor-2-1473).
 
-![Xiaomi Mi Temperature and Humidity Monitor 2](/artifacts/posts/2023-08-18-homerseklet-monitorozas/xiaomi-temperature-and-humidity-monitor.jpg)
+<img src="/artifacts/posts/2023-08-18-homerseklet-monitorozas/xiaomi-temperature-and-humidity-monitor.jpg" alt="Xiaomi Mi Temperature and Humidity Monitor 2" width="420" height="420" />
 
 Ez pontosan a LYWSD03MMC modell, mely egy precíz Sensirion szenzorral, 1,5"-os LCD kijelzővel rendelkezik, és Bluetooth 4.2 BLE
 vezeték nélküli kapcsolaton keresztül kommunikál. Egy CR2032 elemmel működik, ezt külön szerezzük be, mert nem része
@@ -33,7 +33,7 @@ hozzá kapcsolódni, és kinyerni belőle az adatokat. (Nincs szükség egyedi f
 Ezt utána csak be kell kötni a Prometheusba, mely időközönként lekérdezi és eltárolja az adatokat, majd egy Grafana dashboardot
 létrehozni, mely megjeleníti azokat.
 
-<a href="/artifacts/posts/2023-08-18-homerseklet-monitorozas/dashboard.png" class="glightbox">![Grafana dashboard](/artifacts/posts/2023-08-18-homerseklet-monitorozas/dashboard_700px.png)</a>
+<a href="/artifacts/posts/2023-08-18-homerseklet-monitorozas/dashboard.png" class="glightbox"><img src="/artifacts/posts/2023-08-18-homerseklet-monitorozas/dashboard_700px.png" alt="Grafana dashboard" width="700" height="182" /></a>
 
 Közben természetesen szerettem volna megismerni a kapcsolódó technológiákat is.
 

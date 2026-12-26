@@ -26,7 +26,7 @@ A könyv a Robert C. Martin sorozatban jelent meg, az előszót is ő
 fogalma, mely az öt alapvető szoftverfejlesztési elv rövidítéseinek
 mozaikszava. A könyv egyetlen melléklete is ezek kifejtését tartalmazza.
 
-![Java Application Architecture könyv](/artifacts/posts/2014-10-04-java-application-architecture/java_application_architecture.jpg)
+<img src="/artifacts/posts/2014-10-04-java-application-architecture/java_application_architecture.jpg" alt="Java Application Architecture könyv" width="383" height="500" />
 
 Nekem már a könyv felütése is tetszik, hogy rengeteget foglalkozunk a
 logikai tervezéssel, mikor is OOP elvek mentén interfészeket,
@@ -118,7 +118,7 @@ de lejjebb találtok egy nagyítható képet is. Próbáltam a mintákat
 lefordítani, de nem szó szerint, hanem a célja alapján.
 
 <a href="/artifacts/posts/2014-10-04-java-application-architecture/modul-tervezesi-mintak.png" class="glightbox">
-![Java Application Architecture könyv](/artifacts/posts/2014-10-04-java-application-architecture/modul-tervezesi-mintak_600.png)
+<img src="/artifacts/posts/2014-10-04-java-application-architecture/modul-tervezesi-mintak_600.png" alt="Java Application Architecture könyv" width="600" height="453" />
 </a>
 
 Készült hozzá

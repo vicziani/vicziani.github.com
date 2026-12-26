@@ -18,7 +18,7 @@ fejlesztők, akik el szeretnék sajátítani az objektumorientált (oo.)
 gondolkodásmód alapjait, mindezt programozási nyelv és technológia
 függetlenül.
 
-![The object-oriented thought process](/artifacts/posts/2009-12-27-matt-weisfeld-object-oriented-thought/oo_book.jpg)
+<img src="/artifacts/posts/2009-12-27-matt-weisfeld-object-oriented-thought/oo_book.jpg" alt="The object-oriented thought process" width="164" height="210" />
 
 Az első kilenc fejezet az oo. alapfogalmait mutatja be: objektumok,
 osztályok, egységbezárás (encapsulation), információrejtés elve (data

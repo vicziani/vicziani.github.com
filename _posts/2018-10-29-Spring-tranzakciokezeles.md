@@ -33,7 +33,7 @@ A kivetelkezeléssel kapcsolatba belefutottam a Spring Boot egy érdekes tulajdo
 
 Ebben szereplő hívásokat mutatja az alábbi UML szekvenciadiagram.
 
-![szekvenciadiagram](/artifacts/posts/2018-10-29-Spring-tranzakciokezeles/seq-diagram.png)
+<img src="/artifacts/posts/2018-10-29-Spring-tranzakciokezeles/seq-diagram.png" alt="szekvenciadiagram" width="505" height="167" />
 
 A példaprogramban létezik egy `EmployeeDao` osztály, annak egy `saveEmployee(String name)` metódusa,
 mely hívja a `LoggerDao` osztály `saveLog(String message)` metódusát.

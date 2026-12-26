@@ -21,7 +21,7 @@ elvet Barbara Liskovtól). Ő a szerzője a közismert Clean Code
 Clean Architecture könyvről szól ez a poszt, és a poszt végén
 a saját véleményem is megosztom veletek.
 
-![Clean Architecture könyv](/artifacts/posts/2020-03-03-clean-architecture/clean-architecture-cover.jpg)
+<img src="/artifacts/posts/2020-03-03-clean-architecture/clean-architecture-cover.jpg" alt="Clean Architecture könyv" width="318" height="414" />
 
 A Clean Architecture a szerző által megfogalmazott architektúráról ír,
 azonban részletesen bemutatja azokat az elveket is, melyek mentén eljutott a
@@ -64,7 +64,7 @@ A dependency inversion architektúra szempontjából azért kiemelten fontos, ug
 használatával meg lehet fordítani a függőség irányát. Nézzük a következő
 példát, melyet az ábra is reprezentál.
 
-![Dependency Inversion](/artifacts/posts/2020-03-03-clean-architecture/dependency-inversion.png)
+<img src="/artifacts/posts/2020-03-03-clean-architecture/dependency-inversion.png" alt="Dependency Inversion" width="341" height="281" />
 
 Klasszikus esetben az üzleti logika rétegben lévő osztály tartalmaz referenciát
 a perzisztens rétegben lévő data access objectre (DAO). A függőség itt az üzleti
@@ -114,7 +114,7 @@ kell függeniük a stabil komponensektől, valamint a konkrét komponenseknek ke
 függenie a magasabb absztrakciós szinten lévő komponensektől, a details
 komponensei függeni fognak a policy-től.
 
-![Clean Architecture](/artifacts/posts/2020-03-03-clean-architecture/clean-architecture.jpg)
+<img src="/artifacts/posts/2020-03-03-clean-architecture/clean-architecture.jpg" alt="Clean Architecture" width="772" height="567" />
 
 Ha plasztikusan akarjuk megfogalmazni, akkor a legfontosabbak az entitások, azon függnek a
 használati esetek, és arról lógnak a details-ek. Az üzleti logika stabil, a details-ek

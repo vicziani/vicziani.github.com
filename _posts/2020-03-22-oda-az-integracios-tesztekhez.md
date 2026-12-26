@@ -21,7 +21,7 @@ Célom annak a hangsúlyozása, hogy olyan alapvető állításokat, tételeket 
 néha meg kell kérdőjeleznünk, mint a tesztpiramis. Ezért a posztban
 találkozhattok némi hangsúly áthelyezéssel, kéretik ezt a helyén kezelni.
 
-![Fotó a meetupról](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/2019-meetup-photo_750.jpg)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/2019-meetup-photo_750.jpg" alt="Fotó a meetupról" width="750" height="563" />
 
 A rendezvényre készült [diák elérhetőek itt](/artifacts/2019-10-meetup/meetup-2019-10.html).
 
@@ -47,7 +47,7 @@ End-to-end tesztek, melyekkel a teljes alkalmazást teszteljük,
 az adott környezetben, azok függőségeivel integrálva. Ráadásul nem egy-egy kiragadott
 funkció darabkát, hanem teljes üzleti folyamatot az elejétől a végéig.
 
-![Tesztpiramis](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/pyramid.png)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/pyramid.png" alt="Tesztpiramis" width="288" height="221" />
 
 A tesztpiramis formája abból következik, hogy az alaptól felfelé
 a tesztek egyre nagyobb hatókörrel dolgoznak, egyre erőforrásigényesebb
@@ -117,7 +117,7 @@ alkalmazás, mely városok adatait tartja nyilván. Nem implementáltam a JavaSc
 adatbázis. Egy városnak ismeri a koordinátáját. Haversine algoritmust használva kiszámolja és visszaadja annak távolságát
 Budapesttől. Valamint visszaadja a városban mért hőmérsékletet is, ehhez egy külső szolgáltatást vesz igénybe (Időkép).
 
-![Architektúra](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/cities-architecture.png)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/cities-architecture.png" alt="Architektúra" width="641" height="291" />
 
 A unit tesztelés ígéreteit azt hiszem mindannyian ismerjük. A további tárgyaláshoz azonban érdemes még
 meg ismerni a unit tesztelés két megközelítését:
@@ -321,7 +321,7 @@ Ez azt jelenti, hogy az integrációs tesztekből írjunk a legtöbbet.
 A Clean Architecture könyv is ezt javasolja, hogy ne annyira erőltessük a unit tesztek használatát,
 hiszen azzal az implementációs részleteket teszteljük, és nehéz a karbantartásuk.
 
-![Testing honeycomb](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/honeycomb.png)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/honeycomb.png" alt="Testing honeycomb" width="117" height="221" />
 
 (Nevét arról kapta, hogy alakja a méhkaptárban lévő hatszög alakú lépsejtekhez hasonlít.)
 
@@ -376,19 +376,19 @@ public class InMemoryCityIT {
 }
 ```
 
-![Mockolt osztályok](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/teszteles-hatokore-mock.png)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/teszteles-hatokore-mock.png" alt="Mockolt osztályok" width="431" height="422" />
 
 A következő lépés, hogy az alkalmazást már a REST-assured 3rd party library-val hajtjuk meg,
 az adatbázis egy beágyazott H2, és a `TemperatureGateway` egy WireMockkal megvalósított
 beágyazott http szerverhez kapcsolódik.
 
-![Mockolt osztályok](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/teszteles-hatokore-embed.png)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/teszteles-hatokore-embed.png" alt="Mockolt osztályok" width="581" height="492" />
 
 Amennyiben még jobban le akarjuk választani az alkalmazásunk a keretrendszerektől, külön indítsuk el
 az alkalmazást, melyhez külön processzben futó REST-assured kapcsolódik, adatbázisa valós
 adatbázis, és egy külön processzben futó WireMock szerverhez kapcsolódik a hőmérséklet adatokért.
 
-![Mockolt osztályok](/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/teszteles-hatokore-backing.png)
+<img src="/artifacts/posts/2020-03-22-oda-az-integracios-tesztekhez/teszteles-hatokore-backing.png" alt="Mockolt osztályok" width="561" height="441" />
 
 ## Összefoglalás
 

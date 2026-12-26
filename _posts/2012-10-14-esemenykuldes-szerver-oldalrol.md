@@ -192,7 +192,7 @@ public class StatusEventSender implements StatusEventListener {
 ```
 
 <a href="/artifacts/posts/2012-10-14-esemenykuldes-szerver-oldalrol/event-osztalydiagram.png" class="glightbox">
-  ![Osztálydiagram](/artifacts/posts/2012-10-14-esemenykuldes-szerver-oldalrol/event-osztalydiagram_600.png)
+  <img src="/artifacts/posts/2012-10-14-esemenykuldes-szerver-oldalrol/event-osztalydiagram_600.png" alt="Osztálydiagram" width="600" height="290" />
 </a>
 
 Ezzel már teljesítettük a feladatot, a `StatusService` lazán csatolt a

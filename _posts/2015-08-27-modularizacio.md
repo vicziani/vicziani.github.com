@@ -17,7 +17,7 @@ bugokról és érdekességekről. Utána jöttem én. Ezt követte Veres Péter 
 
 Az objektumorientált programozás megjelenése óta az alkalmazásaink alap építőkövei az interfészek és osztályok, melyek az igen finom szemcsézettséget képviselik, azaz a sok és apró komponens együttműködése biztosítja a funkcionalitást. Újrafelhasználhatóságuk nagyon magas, gondoljunk csak a `List` interfészre vagy a `String` osztályra, azonban felhasználásuk magas szaktudást igényel. A skála másik oldalán az alkalmazások helyezkednek el, melyek a SOA elterjedésével szolgáltatásokat biztosítanak. Ezek szemcsézettsége durva, kevésbé újrafelhasználhatóak, viszont jól definiált és viszonylag egyszerű interfészein keresztül könnyen használhatóak, akár fejlesztői tudás nélkül is. Minél jobban arra törekszünk, hogy komponenseink újrafelhasználhatóak legyenek, annál lesznek azok komplexebbek, annál több tudás kell a használatukhoz.
 
-![Használhatóság és újrafelhasználhatóság](/artifacts/posts/2015-08-27-modularizacio/UseReuseParadox.jpg)
+<img src="/artifacts/posts/2015-08-27-modularizacio/UseReuseParadox.jpg" alt="Használhatóság és újrafelhasználhatóság" width="530" height="387" />
 
 A kettő között hiányzik azonban egy szint, olyan komponensek, melyek újrafelhasználhatóak és használatuk viszonylag egyszerű. Ez a szint [Kirk Knoernschild: Java Application Architecture](http://www.amazon.com/Java-Application-Architecture-Modularity-Patterns/dp/0321247132) könyve szerint a modul szint. A könyvről már írtam a [Java Application Architecture posztomban](http://www.jtechlog.hu/2014/10/04/java-application-architecture.html). Definíciója szerint a modulok a következő tulajdonságokkal rendelkeznek. Külön telepíthető. Külön kezelhető, mely futás közben annyit jelent, hogy külön lehet elindítani és leállítani. Fejlesztési aspektusa, hogy külön lehet fejleszteni, buildelni, release-elni. Külön tesztelhető. Különösebb plusz architektúra nélkül használhatóak, azaz egyszerű metódushívásokon keresztül. Több kisebb modulból  összetett funkcionalitású összetett modul építhető. Modul, mint olyan nem példányosítható, állapottal nem rendelkezik, csupán a benne lévő komponensek, az objektumok léteznek a virtuális gépen belül. Tömör, jól definiált és egyszerűen használható interfésszel rendelkeznek a külvilág felé.
 
@@ -31,13 +31,13 @@ De nézzük meg pontosan, hogy tényleg az újrafelhasználhatóság az egyik le
 
 Mostanában felkapott fogalom lett a microservices, mely definíciója korántsem olyan egyértelmű. A microservices ígérete szerint olyan külön fejleszthető, tesztelhető, telepíthető és skálázható szolgáltatásokat implementálhatunk általa, ahol a szolgáltatások architektúrája, platformja akár teljesen eltérő lehet, sőt idővel tetszőlegesen cserélgethetjük őket. A microservices azonban nem csodafegyver. Amennyiben nem tudunk jól felépített, spagetti kódtól mentes monolitikus alkalmazásokat fejleszteni, a microservices használatába is bele fogunk bukni. Ugyanis a komplexitás megmarad, csak azokat máshova, tipikusan üzemeltetési oldalra toljuk. Új problémák jönnek be, úgymint hálózati késleltetés, hibakezelés, tranzakciókezelés, verziózás.
 
-![Microservices](/artifacts/posts/2015-08-27-modularizacio/microservices_600.png)
+<img src="/artifacts/posts/2015-08-27-modularizacio/microservices_600.png" alt="Microservices" width="600" height="171" />
 
 Mit javaslok hát? Az objektumorientált alapelveket betartva próbáljunk az egyszerűbb felől kiindulni, és csak szükség esetén továbblépni. Mivel Java platformon a modularizáció egyik eszköze a csomagok, alkossunk olyan monolitikus rendszert, mely megfelelően van csomagokra bontva. Amennyiben ez nem elég, vágjuk szét külön
 JAR állományokra, mely az elterjedt Maven project management tool fogalmai szerint
 projektek, melyek kimenete egy vagy több artifact. A build történhet egy lépésben, de akár tovább is léphetünk, hogy külön buildeljük, release-eljük. Csomagoljuk statikusan össze az alkalmazást, de amennyiben szükségünk van a dinamikus betöltésre, indításra és leállításra, lépjünk pl. az OSGi felé. Amennyiben ez sem megfelelő, és ki akarjuk használni az elosztott architektúra előnyeit, de meg tudunk birkózni a kihívásokkal, lépjünk a microservices irányba. Itt is lehet, hogy először érdemes valami különálló funkciót kiszervezni, pl. import/export, vagy riportolás, csak aztán átállítani az összes modult.
 
-![Robbanthatóság](/artifacts/posts/2015-08-27-modularizacio/robbantas_600.png)
+<img src="/artifacts/posts/2015-08-27-modularizacio/robbantas_600.png" alt="Robbanthatóság" width="600" height="124" />
 
 Egy hasonlattal tudok élni. Gyakran látom, hogy egy projekt indításakor kialakítanak egy könyvtárstruktúrát egy közös meghajtón, vagy dokumentumkezelő rendszerben, hogy mit hova fognak tenni. Ennek az elején általában van sok könyvtár, úgy kell bennük a dokumentumokat keresgélni. A projekt előrehaladtával azonban kiderül, hogy a struktúra nem is jó, rengeteg üres könyvtár, és pár olyan könyvtár, mely kezelhetetlenül nagy mennyiségű dokumentumot tartalmaz. Láttam ugyanezt Java csomagokkal, és `pom.xml` állományokkal is.
 
@@ -69,7 +69,7 @@ Amennyiben továbblépünk, és Maven projektekbe szervezzük moduljainkat, a [D
 
 A modulokat szintekbe szervezhetjük. Túl sok szint használata itt sem javasolt. Érdemes egy core modul kiépítése melyben a gyakran használt value object-eket, util osztályokat, alap entitásokat tárolhatjuk. Kerülhetnek ide a modulok között definiált interfészek megfelelően csomagokba szervezve és a default (dummy) implementációk. (Ez szentségtörésnek hathat, hogy miért nem a modulok mellett helyezkedik el - az is egy megoldás.) Amennyiben a modulok nem szinkron metódushívással, hanem eseményekkel kommunikálnak, azok osztályai is kerülhetnek ide.
 
-![Szintek](/artifacts/posts/2015-08-27-modularizacio/leverize_600.png)
+<img src="/artifacts/posts/2015-08-27-modularizacio/leverize_600.png" alt="Szintek" width="600" height="286" />
 
 A következő szint az üzleti funkciókhoz tartozó modulok. Tipikus független modul lehet az üzleti modulokon átívelő funkcionalitást implementáló infrastrukturális modul (pl. audit naplózás), valamint másik modul lehet az alkalmazás kapcsolatait kezelő kommunikációs modul is (webszolgáltatás kliensek és definíciók). Ezen modulok tartalmazzák saját felhasználói felületüket, külön tesztelhetőek és indíthatóak is. Verziókezelőben függetlenül jelennek meg, teljesen külön buildelhetők és release-elhetők.
 
@@ -103,7 +103,7 @@ public ModuleContainer {
 
 A fizikai rétegek alapján történő modularizálást erősen ellenjavallom. Amennyiben vágni kell, mindig üzleti funkciónként vágjunk, és csak azon belül fizikai rétegenként. Ugyanis az egy implementációs részlet, igazából az API felől lényegtelen. Egyedül a technológia kényszeríthet arra, hogy külön Maven projektbe szervezzük, ugyanis más pluginekkel és életciklussal buildelhető egy Java backend és egy JavaScript frontend. Ha ilyen az alkalmazásunk, akkor is multimodule Maven projektként érdemes definiálni, nem érdemes külön buildelhetővé és release-elhetővé tenni. Amennyiben a moduljaink felépítése azonos, és nem akarunk a `pom.xml` állományokban a függőségeket másolni, prototype szülő projekteket alkalmazhatunk, melyek csak a függőségeket sorolják fel.
 
-![Csomagok](/artifacts/posts/2015-08-27-modularizacio/package.png)
+<img src="/artifacts/posts/2015-08-27-modularizacio/package.png" alt="Csomagok" width="310" height="470" />
 
 A fizikai layerek szerinti vágást a Spring úgy támogatja, hogy külön lehet a backendhez (`ContextLoaderListener` használatával) és külön a frontendhez (`DispatcherServlet`) ApplicationContext-et definiálni, ami szülő-gyermek kapcsolatban áll egymással (teszt esetekben `@ContextHierarchy` annotációval egyenértékű). A gyermekben látszanak a szülőben definiált beanek, de fordítva ez nem igaz. Így megakadályozható, hogy egy controller legyen egy service-be injektálva.
 
@@ -201,4 +201,4 @@ Az integrációs teszteseteket a funkcionális modulokon belül külön almodulb
 
 Összefoglalásként elmondható, hogy az OSGi vagy Jigsaw a modularizáció szempontjából csak egy implementációs választás, sokkal fontosabb, hogy tiszta objektumorientált elveket alkalmazzunk. Egyszerű felépítéssel induljunk, és ne féljünk ezen módosítani. Csomagokkal szervezett monolitikus alkalmazással induljunk, melyet később szétrobbanthatunk külön modulokra, vagy akár szolgáltatásokra is. A Maven és a Spring néha nem annyira ismert tulajdonságai támogatják a modularizációs tervezési mintákat.
 
-![Fotó](/artifacts/posts/2015-08-27-modularizacio/photo_600.jpg)
+<img src="/artifacts/posts/2015-08-27-modularizacio/photo_600.jpg" alt="Fotó" width="600" height="400" />

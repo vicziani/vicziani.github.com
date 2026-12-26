@@ -147,7 +147,7 @@ A programozott tranzakciókezelés a `TransactionTemplate`-tel történhet.
 A *Spring In Action* könyvben van egy nagyon szemléletes ábra, hogy mire
 kell figyelni a deklaratív tranzakcióknál.
 
-![Tranzakciókezelés tulajdonságai](/artifacts/posts/2010-05-31-tranzakciokezeles/tranzakcio-kezeles1.png)
+<img src="/artifacts/posts/2010-05-31-tranzakciokezeles/tranzakcio-kezeles1.png" alt="Tranzakciókezelés tulajdonságai" width="242" height="213" />
 
 Az izolációt már említettem az izolációs szinteknél. A JSR 220:
 Enterprise JavaBeans, Version 3.0 - EJB Core Contracts and Requirements
@@ -197,7 +197,7 @@ A következő tulajdonság a propagáció, melynek a deklaratív
 tranzakciókezelésnél van értelme, hiszen a propagációs tulajdonságokkal
 adhatjuk meg egy metódusra, hogy hogyan vegyen részt egy tranzakcióban.
 
-![Tranzakció propagáció UML szekvencia diagram](/artifacts/posts/2010-05-31-tranzakciokezeles/seq-diagram.png)
+<img src="/artifacts/posts/2010-05-31-tranzakciokezeles/seq-diagram.png" alt="Tranzakció propagáció UML szekvencia diagram" width="605" height="248" />
 
 Először nézzünk egy egyszerű esetet, mikor is egy kliens meghívja a
 `Bean1` beanünk üzleti metódusát, ami meghívja a `Bean2` beanünk üzleti

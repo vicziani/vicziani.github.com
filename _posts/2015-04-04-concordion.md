@@ -227,13 +227,13 @@ Continuous Integrationbe kötésnél hasznos.
 
 A html a következőt tartalmazza:
 
-![Concordion sikeres futás eredménye](/artifacts/posts/2015-04-04-concordion/concordion-success.png)
+<img src="/artifacts/posts/2015-04-04-concordion/concordion-success.png" alt="Concordion sikeres futás eredménye" width="520" height="500" />
 
 Látható, hogy azok az értékek, melyek sikeresen ellenőrizve lettek, zöld színnel kerültek kiemelésre.
 A következő képen látható, hogy amennyiben a visszaadott érték nem egyezik az elvárttal, pirossal kerül
 kiemelésre.
 
-![Concordion sikertelen futás eredménye](/artifacts/posts/2015-04-04-concordion/concordion-failure.png)
+<img src="/artifacts/posts/2015-04-04-concordion/concordion-failure.png" alt="Concordion sikertelen futás eredménye" width="510" height="540" />
 
 Amennyiben nem egy értéket, hanem egy listát akarunk ellenőrizni, akkor az elvárt értékeket
 egy táblázatban is meg lehet adni használva a `concordion:verifyRows` attribútumot.

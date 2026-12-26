@@ -39,19 +39,19 @@ A beérkező adatokat három fő kategóriába soroljuk:
 A metrikák valamilyen mérőszámok, hozzárendelt mértékegységgel. Ezek lehetnek valamilyen aktuális 
 értékek (pl. szabad lemezterület), számláló (pl. hány kivételt kaptunk), lefutás hossza (pl. beérkező kérés kiszolgálásának ideje), stb.
 
-![Mérők](/artifacts/posts/2024-06-11-telemetria-es-java/gauges.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/gauges.png" alt="Mérők" width="750" height="205" />
 
 A trace egy bejővő kéréshez, tranzakcióhoz, önálló művelethez tartozik, és leírja, hogy milyen lépésekből épül fel, és melyik lépés
 mennyi ideig tart. Egy kérés egy trace, amely egy vagy több _span_-ból épül fel. Pl. egy kérés kiszolgálása két lépésből áll,
 hívás egy másik szolgáltatás felé, valamint egy adatbázis lekérdezés. Egy trace-en látszik, hogy melyik mennyi ideig tart.
 
-![Trace](/artifacts/posts/2024-06-11-telemetria-es-java/trace.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/trace.png" alt="Trace" width="750" height="452" />
 
 Természetesen ennek a legnagyobb előnye elosztott rendszereknél jelenik meg, így a különböző szolgáltatásokból
 jövő spaneket lehet összerendezni egy trace alá. Ehhez persze a service-ek között továbbítani kell valamilyen
 értéket, mely alapján a spaneket trace-hez lehet kötni. Ez a context propagation.
 
-![Context propagation](/artifacts/posts/2024-06-11-telemetria-es-java/context-propagation.drawio.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/context-propagation.drawio.png" alt="Context propagation" width="401" height="181" />
 
 A legismertebb talán a napló, mely az adott szolgáltatásban lévő eseményeket tartalmazza, ún. napló bejegyzésként (_log record_).
 
@@ -82,7 +82,7 @@ Mivel ezek általában speciális formátumú, és  felhasználású adatok, ez�
 nem megfelelőek, és valamilyen NoSQL adatbázist használnak.
 Végül az adatokat aggregálni kell és a felhasználó számára könnyen emészthető formában megjeleníteni. 
 
-![Workflow](/artifacts/posts/2024-06-11-telemetria-es-java/workflow.drawio.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/workflow.drawio.png" alt="Workflow" width="681" height="91" />
 
 Nem feltétlen szükséges minden feladatot megvalósítani, és vannak eszközök melyek több feladatot is megvalósítanak.
 
@@ -94,7 +94,7 @@ vagy MySQL). A Zipkin saját felhasználói felülettel is rendelkezik.
 
 Ahhoz, hogy egy service ide trace-eket tudjon küldeni, instrumentálni kell, kell egy könyvtár (_instrumentation library_). Java esetén ez a [Brave](https://github.com/openzipkin/brave).
 
-![Zipkin](/artifacts/posts/2024-06-11-telemetria-es-java/zipkin.drawio.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/zipkin.drawio.png" alt="Zipkin" width="321" height="82" />
 
 Ennek a megoldásnak több hátránya is van. A service csak egy trace eszközzel, a Zipkinnel képes kommunikálni, és ha cserélni akarjuk, akkor
 át kell írni az alkalmazást. Valamint a Zipkin csak a trace-eket kezeli, külön eszköz kell a metrikák és a napló kezelésére.
@@ -111,7 +111,7 @@ Az OpenTelemetry [Cloud Native Computing Foundation (CNCF) inkubátor projekt](h
 Abból a célból jött létre, hogy adjon egy eszközfüggetlen telemetria szabványt, és egységesítse
 a metrikák, trace-k és a naplók kezelését, amit összefoglaló néven _signaloknak_ nevez.
 
-<img src="/artifacts/posts/2024-06-11-telemetria-es-java/opentelemetry.svg" alt="OpenTelemetry" width="750px">
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/opentelemetry.svg" alt="OpenTelemetry" width="750" height="281">
 
 Az OpenTelemetry szabványok, API-k, SDK-k és eszközök összessége, nézzük [ezek közül](https://opentelemetry.io/docs/what-is-opentelemetry/#main-opentelemetry-components) 
 a legfontosabbakat:
@@ -168,7 +168,7 @@ kiegészíteni (_enrich_). Exporterek segítségével pedig képes központi hel
 és formátumokban. Ezért tökéletesen használható protokollfordításra is, azaz ha a szolgáltatás exportere, valamint az adatokat
 fogadó és tároló rendszer nem ugyanazt a protokollt beszéli.
 
-<img src="/artifacts/posts/2024-06-11-telemetria-es-java/otel-collector.svg" alt="OpenTelemetry Collector" width="750px">
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/otel-collector.svg" alt="OpenTelemetry Collector" width="750" height="532">
 
 ## Micrometer
 
@@ -204,13 +204,13 @@ vagy a szintén előbb említett OpenTelemetry-t használó tracer.
 A küldéshez a tracerhez egy _exporter_/_reporter_ könyvtárat kell kapcsolni. Ez Brave esetén lehet Zipkin vagy Wavefront felé kommunikáló tracer,
 OpenTelemetry esetén Zipkin, Wavefront vagy bármilyen OTLP (OpenTelemetry Protocol) protokollt támogató eszköz felé kommunikáló tracer.
 
-![Micrometer](/artifacts/posts/2024-06-11-telemetria-es-java/micrometer.drawio.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/micrometer.drawio.png" alt="Micrometer" width="671" height="131" />
 
 Különösen érdekes az a megoldás, amikor az alkalmazásban Micrometer Tracinget használunk, amit át lehet forgatni
 OpenTelemetry-re egy bridge-dzsel, azt OTLP exporterrel lehet bármilyen OLTP protokollt támogató eszközhöz, akár
 pl. OpenTelemetry Collectorhoz kötni.
 
-![Micrometer OpenTelemetry](/artifacts/posts/2024-06-11-telemetria-es-java/micrometer-otel.drawio.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/micrometer-otel.drawio.png" alt="Micrometer OpenTelemetry" width="671" height="131" />
 
 Ide tartozik még a [Micrometer Observation](https://docs.micrometer.io/micrometer/reference/observation.html) is. Itt az ötlet az,
 hogy egy helyen instrumentáljuk a kódot, egy közös absztrakciót használunk, és az ezzel nyert adatok megjelenthetnek a metrikák, trace-ek és logok
@@ -234,16 +234,16 @@ dolgozik, azaz ő kéri le az adatokat. Bár van grafikus felülete,
 gyakran együtt szokták használni a [Grafanával](https://grafana.com/), mely segítségével nagyon látványos irányítópultokat (_dashboard_)
 lehet létrehozni, és adatforrásként mindegyik itt említett eszközt tudja használni, és még ennél is többet.
 
-![Grafana Dashboard](/artifacts/posts/2024-06-11-telemetria-es-java/grafana-dashboard.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/grafana-dashboard.png" alt="Grafana Dashboard" width="750" height="419" />
 
-![Prometheus és Grafana](/artifacts/posts/2024-06-11-telemetria-es-java/prometheus-grafana.drawio.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/prometheus-grafana.drawio.png" alt="Prometheus és Grafana" width="358" height="61" />
 
 Trace gyűjtésére és megjelenítésére használható a Zipkin, valamint a [Jaeger](https://www.jaegertracing.io/) (CNCF projekt).
 
 Napló gyűjtésére gyakran használják az ELK vagy EFK stacket. Az előbbi az ElasticSearch-Logback-Kibana, míg az utóbbi az
 ElasticSearch-Fluentd-Kibana.
 
-![EFK](/artifacts/posts/2024-06-11-telemetria-es-java/efk.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/efk.png" alt="EFK" width="784" height="176" />
 
 A napló adatokat a [Logstash](https://www.elastic.co/logstash), vagy a [Fluentd](https://www.fluentd.org/) fogadja.
 Több protokollt és formátumot támogatnak, melyek használatával képesek adatot fogadni és adatot továbbítani.
@@ -262,11 +262,11 @@ A metrikákat a Prometheusnak továbbítja. A Trace-eket a [Grafana Tempo](https
 adatbázisba. A naplókat pedig a [Grafana Loki](https://grafana.com/oss/loki/) adatbázisba.
 Ez utóbbi háromból dolgozik a Grafana felület.
 
-![otel-lgtm](/artifacts/posts/2024-06-11-telemetria-es-java/otel-lgtm.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/otel-lgtm.png" alt="otel-lgtm" width="1577" height="658" />
 
 Fizetős pl. az [Elastic Observability](https://www.elastic.co/observability).
 
-![Elastic Observability](/artifacts/posts/2024-06-11-telemetria-es-java/elastic-observability.png)
+<img src="/artifacts/posts/2024-06-11-telemetria-es-java/elastic-observability.png" alt="Elastic Observability" width="2048" height="817" />
 
 
 

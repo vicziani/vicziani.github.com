@@ -37,7 +37,7 @@ definiálva, hogy hogyan kéne implementálni, az meg aztán pláne nincs, hogy 
 hogyan feleltessük meg egymásnak. És ennek az az eredménye, hogy minden projekten
 teljesen más megoldásokat látok, a legtöbb helyen kompromisszumokkal.
 
-![Absztrakciók](/artifacts/posts/2023-08-31-workflow-es-rest/absztakciok.png)
+<img src="/artifacts/posts/2023-08-31-workflow-es-rest/absztakciok.png" alt="Absztrakciók" width="521" height="421" />
 
 Az RPC alapú kommunikáció esetén igazából nincs ilyen probléma, mert nem szükséges
 átfordítás, nincs szükség az absztrakció váltására. Hiszen ott is eljárások vannak,
@@ -66,7 +66,7 @@ alkalmazás lehetővé teszi, hogy egyedi munkafolyamatot lehessen benne létreh
 ettől most tekintsünk el, mert akkor megint más problémák merülnek fel.
 Ezt egy egyszerű állapotdiagrammal lehet a legegyszerűbben szemléltetni.
 
-![Absztrakciók](/artifacts/posts/2023-08-31-workflow-es-rest/allapotatmenet-diagram.png)
+<img src="/artifacts/posts/2023-08-31-workflow-es-rest/allapotatmenet-diagram.png" alt="Absztrakciók" width="521" height="61" />
 
 Talán egy hibajegy felvételét még el tudom képzelni REST API-n (bár már ott is vannak
 kérdéseim), azonban a különböző munkafolyamat lépések implementálásakor már 

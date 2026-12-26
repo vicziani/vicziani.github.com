@@ -51,4 +51,4 @@ hozzájutni. Érződik, hogy nagy hangsúlyt fektetnek a játékokra, hiszen a
 MIDP 2.0-ba bekerült egy új API, Game API néven, mely layereket,
 sprite-okat tud kezelni, így egy akciójátékot hamar össze lehet dobni.
 
-![Java technológiák](/artifacts/posts/2003-04-29-mobil-java/java-technologies.jpg)
+<img src="/artifacts/posts/2003-04-29-mobil-java/java-technologies.jpg" alt="Java technológiák" width="420" height="319" />
