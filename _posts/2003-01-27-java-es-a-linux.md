@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Linuxos és windowsos Java virtuális gépek sebességének összehasonlítása egy Linuxvilág cikk alapján.
 ---
 
 Tudom, hogy kicsit le vagyok maradva, de most találtam egy cikket

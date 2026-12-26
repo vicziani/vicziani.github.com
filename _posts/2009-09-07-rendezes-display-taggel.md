@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Egyéb nyelvek
+description: Magyar ábécé szerinti rendezés a Display tag táblázataiban, saját Comparator használatával.
 
 ---
 

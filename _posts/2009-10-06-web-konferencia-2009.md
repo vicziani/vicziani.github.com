@@ -10,6 +10,7 @@ tags:
 - Adatkezelés
 - Módszertan
 - Szakmai élet
+description: "Beszámoló a 2009-es Magyarországi Web Konferenciáról: Prezi, Moly, Ustream és HTML5."
 
 ---
 

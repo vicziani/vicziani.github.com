@@ -8,6 +8,7 @@ tags:
 - Java
 - Spring
 last_modified_at: '2020-08-04'
+description: SOAP webszolgáltatások automatizált integrációs tesztelése SoapUI, JUnit és Maven használatával.
 ---
 
 Használt technológiák: JAX-WS 2.3.2, JUnit 5.5.1, SoapUI 5.6.0, Maven 

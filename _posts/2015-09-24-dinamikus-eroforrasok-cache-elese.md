@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Spring
+description: Az ETag HTTP fejléc használata dinamikus erőforrásoknál, a felesleges letöltések elkerülésére.
 ---
 
 Az előző [poszt](/2015/09/08/statikus-eroforrasok-cache-elese.html) 

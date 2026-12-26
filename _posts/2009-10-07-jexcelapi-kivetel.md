@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: A JExcelAPI Linuxon jelentkező kivétele Excel állomány módosításakor, és a megoldása.
 
 ---
 

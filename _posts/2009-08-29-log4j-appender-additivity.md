@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Miért kerül ki többször ugyanaz a naplóbejegyzés? Az appender additivity működése Log4J-ben.
 
 ---
 

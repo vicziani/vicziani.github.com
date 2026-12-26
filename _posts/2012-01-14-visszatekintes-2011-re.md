@@ -8,6 +8,7 @@ tags:
 - Módszertan
 - Szakmai élet
 last_modified_at: '2018-01-13'
+description: A blog 2011-es évének összefoglalója, tervek, valamint kérdőív könyvsorsolással.
 ---
 
 Így az év elején az ember kicsit visszatekint, és rendszerezi a

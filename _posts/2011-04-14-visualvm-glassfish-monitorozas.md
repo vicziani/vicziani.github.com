@@ -8,6 +8,7 @@ tags:
 - Spring
 - DevOps
 - Tesztelés
+description: Java virtuális gép és Glassfish alkalmazásszerver monitorozása a VisualVM eszközzel.
 
 ---
 

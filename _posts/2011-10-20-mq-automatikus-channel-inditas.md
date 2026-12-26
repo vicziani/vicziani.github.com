@@ -7,6 +7,7 @@ tags:
 - Java
 - DevOps
 - Egyéb nyelvek
+description: Hogyan induljanak el automatikusan az IBM WebSphere MQ csatornái üzenet érkezésekor?
 
 ---
 

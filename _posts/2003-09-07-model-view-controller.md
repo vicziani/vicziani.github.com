@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Architektúra
+description: Mit jelent az MVC tervezési minta, és miért érdemes szétválasztani a modellt, a nézetet és a vezérlőt?
 ---
 
 Többször is szó esett az MVC technikáról, így most kifejtem, mit is

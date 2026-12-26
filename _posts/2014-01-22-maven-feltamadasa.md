@@ -8,6 +8,7 @@ tags:
 - Spring
 - DevOps
 - Módszertan
+description: Mit tervez Jason van Zyl, a Maven alkotója? Összefoglaló a Maven jövőjéről szóló előadásából.
 
 ---
 

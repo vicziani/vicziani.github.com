@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Egyéb nyelvek
+description: EJB és JMS alkalmazás telepítése Solarison futó Glassfishre, és elérése távoli kliensből.
 
 ---
 

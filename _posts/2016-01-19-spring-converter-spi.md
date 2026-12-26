@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Spring
 - Java
+description: Saját típuskonverziók írása és használata Spring MVC-ben, a Spring Converter SPI segítségével.
 ---
 
 A Spring Framework talán egyik legnagyobb előnye, hogy bizonyos gyakran használt funkcionalitásra egy frappáns megoldást biztosít, és ezt az egész keretrendszeren belül konzekvensen alkalmazza. Az egyik ilyen funkcionalitás a Spring Converter SPI.

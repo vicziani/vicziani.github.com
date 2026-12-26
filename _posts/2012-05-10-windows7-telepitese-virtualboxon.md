@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Hardver és labor
 - Egyéb nyelvek
+description: Nem működik a hálózat a VirtualBoxban futó Windows 7-en? A hálózati kártya típusa a megoldás.
 
 ---
 

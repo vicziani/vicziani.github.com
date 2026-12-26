@@ -8,6 +8,7 @@ tags:
 - Egyéb nyelvek
 - Szakmai élet
 - Architektúra
+description: Mit takar az Oracle Fusion Middleware, és mi lett a BEA termékeivel a felvásárlás után?
 ---
 
 A felvásárlások miatt lassan a legtöbb Java termék mögött (akár ingyenes

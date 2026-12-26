@@ -5,6 +5,7 @@ date: 2002-11-21
 author: Viczián István
 tags:
 - Java
+description: "Nyomtatás és riportkészítés Javában: Java Printing API, FOP, Cocoon, Jasper Reports és JFreeReport."
 ---
 
 Előbb utóbb mindenki beleesik a csapdába, és Java nyelven nyomtatnia

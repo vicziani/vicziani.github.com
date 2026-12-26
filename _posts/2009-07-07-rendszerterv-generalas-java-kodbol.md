@@ -8,6 +8,7 @@ tags:
 - Módszertan
 - DevOps
 last_modified_at: '2018-01-12'
+description: Hogyan generáljunk fizikai rendszertervet és osztálydiagramot Java forráskódból egy doclet segítségével?
 ---
 
 Aktuális feladatunk fizikai rendszerterv írása. Értelmezésünkben a

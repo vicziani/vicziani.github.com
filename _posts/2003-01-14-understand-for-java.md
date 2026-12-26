@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Az Understand for Java kódelemző, dokumentáló és mérőszámokat készítő eszköz bemutatása.
 ---
 
 Éppen egy [Understand for Java](http://www.scitools.com/uj.html)

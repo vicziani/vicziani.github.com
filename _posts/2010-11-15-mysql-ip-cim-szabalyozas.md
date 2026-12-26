@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Egyéb nyelvek
+description: Felhasználók hozzáférésének korlátozása IP-cím alapján MySQL-ben, és egy gyakori hiba javítása.
 
 ---
 

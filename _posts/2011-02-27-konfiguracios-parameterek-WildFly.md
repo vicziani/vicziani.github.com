@@ -10,6 +10,7 @@ tags:
 - Adatkezelés
 - Módszertan
 last_modified_at: '2015-02-04'
+description: Konfigurációs paraméterek tárolása és beolvasása EJB és web rétegben, WildFly alatt, JNDI-vel.
 ---
 
 Technológiák: WildFly 8.2.0.Final (korábban JBoss), Maven 3.2.1, Java EE 7, EJB 3.1, JNDI

@@ -5,6 +5,7 @@ date: 2002-12-01
 author: Viczián István
 tags:
 - Java
+description: "Az out.println hívásoktól a sablonmotorokig és a JSP-ig: a megjelenítés és az üzleti logika szétválasztása."
 ---
 
 Mostanában kedvenceim a szervletek, és emlékszem, mikor kezdtem velük

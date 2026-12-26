@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Miért költöztettem át a rövid bejegyzéseimet Tumblrről Bloggerre?
 
 ---
 

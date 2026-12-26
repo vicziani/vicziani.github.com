@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Egyéb nyelvek
+description: Hogyan írjunk csillagot magyar billentyűzeten az Oracle SQL Developerben?
 
 ---
 

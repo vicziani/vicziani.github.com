@@ -7,6 +7,7 @@ tags:
 - Spring
 - Java
 - Módszertan
+description: Hogyan jelenítsünk meg sikeres műveletről szóló üzenetet átirányítás után Spring MVC-ben?
 
 ---
 

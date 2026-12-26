@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Adatkezelés
+description: "Szabványos JSON feldolgozás Javában: a Java EE 7 részeként érkező JSR 353 bemutatása."
 
 ---
 

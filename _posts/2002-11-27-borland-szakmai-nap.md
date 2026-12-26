@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Borland szakmai nap 2002. december 4-én, valamint a JBuilder 8 újdonságai.
 ---
 
 Nem tudom, miért vagyok mostanában úgy oda a Borlandért, de mindig

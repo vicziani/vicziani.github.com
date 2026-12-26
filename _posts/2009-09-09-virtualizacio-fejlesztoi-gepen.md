@@ -8,6 +8,7 @@ tags:
 - DevOps
 - Hardver és labor
 - Egyéb nyelvek
+description: Mire jó a virtualizáció egy fejlesztő gépén, és hogyan használható a VirtualBox?
 
 ---
 

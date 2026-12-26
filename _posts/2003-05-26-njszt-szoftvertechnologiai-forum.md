@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Előadások webszolgáltatásokról és Java perzisztenciáról az NJSZT Szoftvertechnológiai Fórumán.
 ---
 
 Az NJSZT Újklub (IEEE CS-NJSZT Fórum) [Szoftvertechnológiai

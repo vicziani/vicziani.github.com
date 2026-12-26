@@ -8,6 +8,7 @@ tags:
 - Architektúra
 - Módszertan
 last_modified_at: '2018-02-13'
+description: Üzenetek küldése a szerverről a böngészőnek Spring események, Guava Event Bus és DWR használatával.
 ---
 
 Technológiák: Spring 3.1.1, DWR 3.0, Guava 13.0.1

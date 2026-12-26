@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Spring
+description: JavaScript, CSS és képek gyorsítótárazása Cache-Control és ETag fejlécekkel, Spring MVC-ben.
 ---
 
 Webes alkalmazások esetén statikus erőforrásnak nevezzük a JavaScript, valamint a megjelenést biztosító CSS és képi tartalmakat. Ezek ritkán, tipikusan új alkalmazás verzió kiadásakor változnak, így remekül cache-elhetőek, tehermentesítve ezzel a hálózatot és a szervert.

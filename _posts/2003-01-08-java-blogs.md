@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: A Roller blogmotor, a java.blogs közösség, valamint egy ajánlott Java könyv.
 ---
 
 Most vettem észre, hogy a Velocity honlapján kitettek egy

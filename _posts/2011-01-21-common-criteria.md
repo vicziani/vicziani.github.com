@@ -7,6 +7,7 @@ tags:
 - Biztonság
 - Architektúra
 - Módszertan
+description: Mi a Common Criteria, mit jelentenek az EAL szintek, és mely Java termékek rendelkeznek minősítéssel?
 
 ---
 

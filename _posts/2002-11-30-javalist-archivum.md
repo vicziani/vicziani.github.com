@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Elkészült a Java levelezőlista kereshető archívuma J2EE, JBoss és MySQL alapokon.
 ---
 
 Érdekes, nemrég írtam, hogy legyen már kereső a Java levelező listához,

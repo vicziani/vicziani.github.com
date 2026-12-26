@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Módszertan
 last_modified_at: '2018-06-03'
+description: "Tartalom és forma szétválasztása: miért írok Word helyett inkább Markdownban dokumentumokat?"
 ---
 
 Mindenkinek van egy vagy több olyan terület, melyen a tökéleteset

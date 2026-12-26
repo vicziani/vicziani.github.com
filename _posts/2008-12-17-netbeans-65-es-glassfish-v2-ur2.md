@@ -7,6 +7,7 @@ tags:
 - Java
 - DevOps
 - Adatkezelés
+description: Java EE fejlesztőeszközök és alkalmazásszerverek összehasonlítása oktatási szempontból.
 ---
 
 A Számalk Továbbképzés keretein belül JP-05 - Alkalmazásfejlesztés Java

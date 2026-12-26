@@ -5,6 +5,7 @@ date: '2009-03-14'
 author: Viczián István
 tags:
 - Módszertan
+description: Gyakorlati tanácsok ahhoz, hogyan írjunk követelményspecifikációt és más dokumentumot csapatban.
 ---
 
 A Java fanatikusokat el kell most keserítsem, ugyanis nem technikai

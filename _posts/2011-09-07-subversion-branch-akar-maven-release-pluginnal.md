@@ -7,6 +7,7 @@ tags:
 - Módszertan
 - Java
 - Spring
+description: Branch-ek létrehozása és összefésülése Subversionben, a Maven Release Plugin támogatásával.
 
 ---
 

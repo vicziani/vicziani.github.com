@@ -7,6 +7,7 @@ tags:
 - Java
 - Egyéb nyelvek
 - Szakmai élet
+description: Az idei Borland Fejlesztői Napok programja és ára, 2003. október 1-2-án a Margitszigeten.
 ---
 
 2003 október 1-2-én lesz az idei [Borland Fejlesztői

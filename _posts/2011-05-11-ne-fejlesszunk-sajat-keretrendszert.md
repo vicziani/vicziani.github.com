@@ -8,6 +8,7 @@ tags:
 - Java
 - Spring
 - Architektúra
+description: Miért nem jó ötlet a saját keretrendszer? Érvek, tapasztalatok és tipikus fejlesztői viselkedésformák.
 
 ---
 

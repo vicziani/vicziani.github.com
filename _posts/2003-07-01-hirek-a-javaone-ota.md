@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Megjelent a Java 2 SDK 1.4.2 új szemétgyűjtő algoritmusokkal. Szó esik az OMG specifikációiról is.
 ---
 
 Azon neves alkalomból, hogy

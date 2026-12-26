@@ -8,6 +8,7 @@ tags:
 - Biztonság
 - Architektúra
 - DevOps
+description: Könyvismertető a JBoss in Action könyvről, mely a JBoss AS 5 alkalmazásszervert mutatja be.
 
 ---
 

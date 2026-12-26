@@ -5,6 +5,7 @@ date: 2003-02-16
 author: Viczián István
 tags:
 - Szakmai élet
+description: Harmadszor rendezik meg a 24 órás programozói versenyt a BME-n. Felidézem a korábbi évek élményeit is.
 ---
 
 Idén is megrendezik a [24-órás programozói

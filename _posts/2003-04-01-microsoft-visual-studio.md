@@ -7,6 +7,7 @@ tags:
 - Java
 - Egyéb nyelvek
 - Szakmai élet
+description: J2EE támogatás a Visual Studióban? Egy bejegyzés 2003. április 1-jéről.
 ---
 
 A Microsoft bejelentette, hogy a Microsoft Visual Studio következő

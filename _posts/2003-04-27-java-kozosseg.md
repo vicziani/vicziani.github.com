@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: A Sun védjegyhasználati szabályai, a Java User Group nagyköveti program és a magyar Java közösség.
 ---
 
 Némi kiesés után folytatnám.

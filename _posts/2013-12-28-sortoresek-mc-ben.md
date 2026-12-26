@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Elcsúszó sorok beillesztéskor a Midnight Commander szerkesztőjében, és a megoldás.
 
 ---
 

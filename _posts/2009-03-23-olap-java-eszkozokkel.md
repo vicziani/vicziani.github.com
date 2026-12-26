@@ -7,6 +7,7 @@ tags:
 - Java
 - Adatkezelés
 - Szakmai élet
+description: Beszámoló a 9. JUM rendezvényről, ahol a Mavenről és az OLAP Java eszközeiről esett szó.
 ---
 
 2009\. március 18-án tartottuk a 9. JUM

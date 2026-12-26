@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Architektúra
+description: Hogyan képződnek az EJB-k JNDI nevei a különböző alkalmazásszervereken, és mit hoz az EJB 3.1?
 ---
 
 Nagyvállalati környezetben gyakran lehet hallani a név- és

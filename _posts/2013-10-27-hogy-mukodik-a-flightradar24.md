@@ -8,6 +8,7 @@ tags:
 - Hardver és labor
 - Módszertan
 last_modified_at: '2018-02-17'
+description: Honnan tudja a Flightradar24 a repülőgépek helyzetét, és hogyan vehetjük mi is az ADS-B jeleket?
 ---
 
 A [Flightradar24](https://www.flightradar24.com/) egy érdekes

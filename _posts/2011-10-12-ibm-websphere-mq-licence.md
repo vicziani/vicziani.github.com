@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Hardver és labor
+description: Hogyan alakítsuk az IBM WebSphere MQ próbaverzióját teljes értékűvé a licencfájl telepítésével?
 
 ---
 

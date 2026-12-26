@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - DevOps
+description: Könnyen üzemeltethető Java alkalmazások készítése, saját mérőszámok közzététele JMX-szel.
 ---
 
 Technológiák: Servlet 3.0, JMX

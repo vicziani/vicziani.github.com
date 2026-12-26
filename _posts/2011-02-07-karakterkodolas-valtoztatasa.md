@@ -7,6 +7,7 @@ tags:
 - Java
 - Módszertan
 - Egyéb nyelvek
+description: Forrásfájlok tömeges átalakítása CP1250 kódolásról UTF-8-ra iconv és recode parancsokkal.
 
 ---
 

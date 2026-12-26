@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Módszertan
+description: Könyvismertető Charlie Hunt és Binu John Java Performance című könyvéről.
 
 ---
 

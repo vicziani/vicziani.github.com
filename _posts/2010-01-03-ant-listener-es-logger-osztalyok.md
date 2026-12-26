@@ -8,6 +8,7 @@ tags:
 - Módszertan
 - Egyéb nyelvek
 last_modified_at: '2018-02-08'
+description: Hogyan figyeljük az Ant futását saját BuildListener és BuildLogger osztályokkal?
 ---
 
 Az Ant (, a poszt írásakor a legfrissebb verzió a 1.7.1) lehetőséget

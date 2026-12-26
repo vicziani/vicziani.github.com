@@ -5,6 +5,7 @@ date: 2002-11-26
 author: Viczián István
 tags:
 - Java
+description: "Könyvajánló: Jason Hunter Java szervletek programozása, valamint session átvitele contextek között."
 ---
 
 Lassan végzek az O'Reilly-Kossuth kiadású [Java szervletek

@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Módszertan
+description: Felviteli és szerkesztő űrlapok felépítése Struts 1-ben, a kérések és válaszok végigkövetésével.
 
 ---
 

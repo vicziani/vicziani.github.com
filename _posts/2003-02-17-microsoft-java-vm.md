@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: A Java nyelvet bíráló Sun tanulmány háttere, valamint fejlemények a Microsoft és a Sun perében.
 ---
 
 Persze a kiszivárgott Sun-os Java pocskondiázásnak :) is

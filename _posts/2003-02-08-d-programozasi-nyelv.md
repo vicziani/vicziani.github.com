@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Szakmai élet
 - Egyéb nyelvek
+description: A D programozási nyelv a C és C++ továbbfejlesztése, beépített szemétgyűjtéssel, virtuális gép nélkül.
 ---
 
 No, egy hosszabb szünet után ismét itt vagyok, ugyanis sítáborban voltam

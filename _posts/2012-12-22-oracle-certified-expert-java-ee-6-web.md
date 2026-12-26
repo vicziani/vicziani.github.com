@@ -9,6 +9,7 @@ tags:
 - Tesztelés
 - Egyéb nyelvek
 last_modified_at: '2012-12-23'
+description: Tapasztalatok a Java EE 6 Web Services Developer vizsgáról (1Z0-897), letölthető segédlettel.
 ---
 
 ​2012. december 12-én tettem le az 

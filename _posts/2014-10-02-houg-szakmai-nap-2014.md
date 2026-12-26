@@ -8,6 +8,7 @@ tags:
 - Spring
 - Szakmai élet
 last_modified_at: '2018-06-01'
+description: A Spring Framework 4.0 és 4.1 újdonságairól szóló előadásom a 2014-es HOUG Szakmai napon.
 ---
 
 A HOUG 2014. október 2-án, csütörtökön egy szakmai

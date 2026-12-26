@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: "Űrlapok címkéinek és mezőinek igazítása: CSS vagy mégis inkább táblázat?"
 
 ---
 

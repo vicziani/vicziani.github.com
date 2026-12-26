@@ -10,6 +10,7 @@ tags:
 last_modified_at: '2014-01-02'
 blogger_id: tag:blogger.com,1999:blog-7370998606556338092.post-3812297852319041819
 blogger_orig_url: http://www.jtechlog.hu/2013/12/pdf-elektronikus-alairasa-es.html
+description: PDF dokumentumok aláírása és időbélyegzése Javában, iText, PDFBox és Bouncy Castle használatával.
 ---
 
 Felhasznált technológiák: JDK 7, Maven 3, JUnit 4.11, iText 5.4.5,

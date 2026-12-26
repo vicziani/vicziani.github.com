@@ -5,6 +5,7 @@ date: 2003-04-02
 author: Viczián István
 tags:
 - Szakmai élet
+description: Magyarországon rendezik a 12. World Wide Web Konferenciát, 2003. május 20. és 24. között.
 ---
 
 Most olvastam a [hírt](http://www.hwsw.hu/hir.php3?id=20271), hogy az

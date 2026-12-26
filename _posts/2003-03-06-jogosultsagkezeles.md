@@ -7,6 +7,7 @@ tags:
 - Java
 - Biztonság
 - Szakmai élet
+description: Jogosultságok szabványos, XML alapú leírása az XACML nyelvvel, és a Sun Java implementációja.
 ---
 
 Hivatalosan is kihirdették, hogy meg lesz tartva a BME 3. Nemzetközi

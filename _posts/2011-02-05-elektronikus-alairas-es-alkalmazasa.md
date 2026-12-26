@@ -8,6 +8,7 @@ tags:
 - Biztonság
 - Adatkezelés
 last_modified_at: '2026-01-02'
+description: Elektronikus aláírás, titkosítás, tanúsítványok és kulcskezelés Javában, a keytool használatával.
 ---
 
 Technológiák: Java 21, JCA, JCE, keytool

@@ -5,6 +5,7 @@ date: '2009-08-27'
 author: Viczián István
 tags:
 - Egyéb nyelvek
+description: Milyen hosszú lehet egy e-mail tárgya a szabvány és a gyakorlat szerint?
 
 ---
 

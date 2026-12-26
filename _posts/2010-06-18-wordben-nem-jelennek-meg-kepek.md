@@ -5,6 +5,7 @@ date: '2010-06-18'
 author: Viczián István
 tags:
 - Egyéb nyelvek
+description: Gyorsabb munka nagy Word dokumentumokkal a képek megjelenítésének kikapcsolásával.
 
 ---
 

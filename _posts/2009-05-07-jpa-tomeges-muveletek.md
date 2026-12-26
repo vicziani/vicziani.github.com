@@ -8,6 +8,7 @@ tags:
 - Tesztelés
 - Adatkezelés
 last_modified_at: '2026-06-11'
+description: Mire figyeljünk a JPA bulk update és delete műveleteinél, különösen a perzisztencia kontextus miatt?
 ---
 
 Utolsó módosítás dátuma: 2026. június 11.

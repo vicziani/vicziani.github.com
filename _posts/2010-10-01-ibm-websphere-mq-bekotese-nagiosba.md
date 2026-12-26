@@ -7,6 +7,7 @@ tags:
 - Java
 - DevOps
 - Egyéb nyelvek
+description: IBM WebSphere MQ sorok figyelése Nagiosból egy Java alapú pluginnal.
 
 ---
 

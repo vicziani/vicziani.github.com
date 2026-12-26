@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Spring
 - Módszertan
+description: Könyvismertető a Spring Recipes könyvről, kérdés-felelet formában, a Spring-tudás ellenőrzéséhez.
 
 ---
 

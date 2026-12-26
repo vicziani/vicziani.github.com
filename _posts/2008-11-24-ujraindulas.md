@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Öt év szünet után újraindul a JTechLog blog, immár a Blogger szolgáltatáson.
 ---
 
 Ezennel újra elindítom a kb. öt éve szunnyadó blogomat, JTechLog névvel,

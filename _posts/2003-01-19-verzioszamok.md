@@ -5,6 +5,7 @@ date: 2003-01-19
 author: Viczián István
 tags:
 - Java
+description: "Játék a verziószámokkal: melyik Java eszköz hányas verziónál tart 2003 januárjában?"
 ---
 
 Imádom a verziószámokat, mindig lesem az új megjelenéseket, és

@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Hogyan írhatunk speciális karaktereket magyar billentyűzeten a JDeveloperben?
 
 ---
 

@@ -5,6 +5,7 @@ date: '2008-11-24'
 author: Viczián István
 tags:
 - Java
+description: Hogyan generáljunk pontosan formázott szöveges állományt JSP-vel, a whitespace-ek kézben tartásával?
 ---
 
 A közelmúltban azt a feladatot kaptam, hogy szöveges állományt

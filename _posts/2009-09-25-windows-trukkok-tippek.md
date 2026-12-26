@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Hardver és labor
+description: Hasznos Windows, parancssor és Word trükkök a hatékonyabb munkához.
 
 ---
 

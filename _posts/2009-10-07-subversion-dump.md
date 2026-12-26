@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Könyvtárak átvitele Subversion repository-k között az svnadmin dump és svndumpfilter parancsokkal.
 
 ---
 

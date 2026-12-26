@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Adatkezelés
+description: Hogyan kérdezhetjük le az Oracle adatbázis verziószámát?
 
 ---
 

@@ -7,6 +7,7 @@ tags:
 - Java
 - Egyéb nyelvek
 - Architektúra
+description: Leállás az Oracle-nél, mely a netbeans.org, a java.net és több más oldalt is érintett.
 
 ---
 

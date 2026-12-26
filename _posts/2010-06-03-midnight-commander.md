@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Hardver és labor
+description: Szöveg kijelölése egérrel Midnight Commanderben a Shift gomb lenyomásával.
 
 ---
 

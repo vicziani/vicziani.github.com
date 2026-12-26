@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Milyen jogosultságokat állít be Linuxon a Java 1.6-ban megjelent File.setWritable metódus?
 
 ---
 

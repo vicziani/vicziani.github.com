@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Egyéb nyelvek
+description: Mikor jó választás a vastag kliens, és mit nyújt hozzá a NetBeans Platform?
 
 ---
 

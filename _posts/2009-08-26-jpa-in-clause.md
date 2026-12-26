@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Adatkezelés
+description: Listát tartalmazó paraméter átadása az IN kifejezésnek JPA 1.0, JPA 2.0 és Hibernate esetén.
 
 ---
 

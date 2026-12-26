@@ -7,6 +7,7 @@ tags:
 - Spring
 - Java
 - Biztonság
+description: Hogyan érhető el a bejelentkezett felhasználó a hibaoldalakon Spring Security használatakor?
 
 ---
 

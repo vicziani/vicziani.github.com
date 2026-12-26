@@ -7,10 +7,13 @@ tags:
 - Egyéb nyelvek
 - Módszertan
 - Szakmai élet
-
+description: Mikor érdemes sorkizárt szöveget használni? Érvek az olvashatóság szempontjából.
 ---
-könyvek, cikkek és tanárok is mást mondanak. Amikben viszont meg lehet
-egyezni:
+
+A sorkizárás használatáról sokan vitatkoznak, tipográfusok is, könyvek,
+cikkek és tanárok is mást mondanak.
+
+Amikben viszont meg lehet egyezni:
 
 -   A nem sorkizárt szöveg könnyebben olvasható, könnyebben pozicionálsz
     a következő sorra a szemeddel.

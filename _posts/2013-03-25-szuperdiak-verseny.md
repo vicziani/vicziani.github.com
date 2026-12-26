@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Java programozási verseny egyetemistáknak a Miskolci Egyetemen, 2013. április 17-én.
 
 ---
 A [Mark My Professzor](http://markmyprofessor.com) oldal Szuperdiák Versenyt

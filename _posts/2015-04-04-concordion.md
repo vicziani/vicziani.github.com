@@ -8,6 +8,7 @@ tags:
 - Módszertan
 - Java
 - Spring
+description: Üzleti elemzők számára is olvasható integrációs tesztek írása a Concordion eszközzel.
 ---
 
 Használt technológiák: Concordion 1.4.7

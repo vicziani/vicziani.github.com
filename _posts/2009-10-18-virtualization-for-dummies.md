@@ -7,6 +7,7 @@ tags:
 - Hardver és labor
 - DevOps
 - Architektúra
+description: Mikor éri meg a virtualizáció, milyen technikái vannak? Egy ingyenes könyv összefoglalója.
 
 ---
 

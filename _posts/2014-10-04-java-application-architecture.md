@@ -8,6 +8,7 @@ tags:
 - Architektúra
 - Módszertan
 last_modified_at: '2018-02-13'
+description: Könyvismertető Kirk Knoernschild könyvéről, mely a modularizáció mintáit mutatja be.
 ---
 
 Már régóta hajtottam a [Kirk Knoernschild: Java Application

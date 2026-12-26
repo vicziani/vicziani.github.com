@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Mikor és hogyan zároljuk az állományokat Subversionben, különösen bináris fájlok esetén?
 
 ---
 

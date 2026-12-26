@@ -7,6 +7,7 @@ tags:
 - Java
 - Tesztelés
 - Biztonság
+description: A kódminőség folyamatos nyomon követése SonarQube segítségével, a telepítéstől a szabályokig.
 ---
 
 Bár a SonarQube (korábban egyszerűen csak Sonar) a Java fejlesztés alap eszköztárába tartozik, mégsem írtam még róla, így ezzel a poszttal ezt

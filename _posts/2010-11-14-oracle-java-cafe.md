@@ -10,6 +10,7 @@ tags:
 - Tesztelés
 - Adatkezelés
 - Módszertan
+description: Beszámoló az Oracle által újraszervezett Java Cafe első alkalmáról, 2010 novemberéből.
 
 ---
 

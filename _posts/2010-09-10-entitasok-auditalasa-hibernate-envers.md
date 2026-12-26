@@ -9,6 +9,7 @@ tags:
 - Adatkezelés
 - Tesztelés
 last_modified_at: '2018-02-08'
+description: Entitások módosításainak naplózása és visszakeresése Hibernate Envers használatával.
 ---
 
 Felhasznált technológiák: Hibernate 4.3.0, HSQLDB 2.3.1, SLF4J 1.7.5,

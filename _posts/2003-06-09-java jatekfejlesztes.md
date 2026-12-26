@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: "A Sun belép a játékiparba: eszközökkel és szabványokkal segítené a Java alapú játékfejlesztést."
 ---
 
 Úgy tűnik a Sun meg akarja lovagolni a J2ME sikerét a játékgyártásban,

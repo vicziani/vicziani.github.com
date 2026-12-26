@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Miben jobb a Subversion, mint a CVS? Előnyök és gyakorlati tudnivalók egy listában.
 
 ---
 

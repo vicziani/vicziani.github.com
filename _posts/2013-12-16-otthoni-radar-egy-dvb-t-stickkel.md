@@ -7,6 +7,7 @@ tags:
 - Hardver és labor
 - Egyéb nyelvek
 last_modified_at: '2018-02-17'
+description: Repülőgépek követése otthon, egy olcsó USB-s DVB-T vevővel és ingyenes programokkal.
 ---
 
 Ahogy [előző

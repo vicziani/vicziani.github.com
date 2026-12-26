@@ -7,6 +7,7 @@ tags:
 - Egyéb nyelvek
 - DevOps
 - Architektúra
+description: SSH bejelentkezés kulccsal, tunnel létrehozása és szolgáltatások kezelése Linuxon, fejlesztőknek.
 
 ---
 

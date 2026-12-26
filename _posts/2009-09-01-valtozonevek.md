@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Módszertan
+description: Egybe vagy külön? Magyar összetett szavak a camel case szerint írt Java nevekben.
 
 ---
 

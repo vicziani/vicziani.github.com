@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Módszertan
+description: Mi a method chaining, mikor hasznos, és mikor válik átláthatatlanná?
 
 ---
 

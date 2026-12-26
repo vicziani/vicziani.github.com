@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: A JBuilder 5 CreateProcess hibája rossz JDK elérési út miatt, valamint Java kvízek és minősítés.
 ---
 
 Eseménytelenül telik a hétvége, csak a Borland JBuilder 5 szívat egy

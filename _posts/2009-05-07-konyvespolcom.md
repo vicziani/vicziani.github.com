@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: "Kedvenc könyveim a Java világából: UML, agilis fejlesztés, Spring, Hibernate és JPA."
 
 ---
 

@@ -5,6 +5,7 @@ date: 2003-06-03
 author: Viczián István
 tags:
 - Java
+description: Száznál több nyílt forráskódú projekt egy telepítőben, valamint diagramok készítése a jCharts könyvtárral.
 ---
 
 Találtam egy érdekes terméket az [EJB Solutions

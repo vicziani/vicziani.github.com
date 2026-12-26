@@ -7,6 +7,7 @@ tags:
 - Java
 - Architektúra
 - Adatkezelés
+description: "Oracle RAC és tárolt eljárásból indított HTTP hívás: miért nem látszanak a már commitált sorok?"
 
 ---
 

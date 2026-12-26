@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Paraméterezett átirányítás Struts 1-ben az ActionRedirect osztály használatával.
 
 ---
 

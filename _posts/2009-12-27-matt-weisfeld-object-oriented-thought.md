@@ -7,6 +7,7 @@ tags:
 - Java
 - Módszertan
 - Egyéb nyelvek
+description: Könyvismertető Matt Weisfeld objektumorientált gondolkodásról szóló könyvéről.
 
 ---
 

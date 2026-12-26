@@ -8,6 +8,7 @@ tags:
 - DevOps
 - Módszertan
 - Egyéb nyelvek
+description: Miért és hogyan költöztettem át a blogot Bloggerről GitHub Pagesre, Markdown alapokra?
 ---
 
 Már régóta dédelgetem az ötletet, hogy az egész blogot átállítom a GitHub 

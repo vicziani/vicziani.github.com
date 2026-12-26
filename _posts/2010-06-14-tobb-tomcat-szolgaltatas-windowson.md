@@ -8,6 +8,7 @@ tags:
 - Spring
 - DevOps
 - Módszertan
+description: Több, egymástól független Tomcat példány futtatása egy gépen, Windows szolgáltatásként.
 
 ---
 

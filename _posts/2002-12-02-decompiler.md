@@ -5,6 +5,7 @@ date: 2002-12-02
 author: Viczián István
 tags:
 - Java
+description: A JAD decompiler hibás kódot adott vissza, a nyílt forráskódú JODE viszont megbirkózott a feladattal.
 ---
 
 Csalódtam kedvenc decompiler-emben, méghozzá a

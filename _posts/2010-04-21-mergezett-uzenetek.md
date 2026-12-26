@@ -10,6 +10,7 @@ tags:
 - Tesztelés
 - Adatkezelés
 last_modified_at: '2019-10-01'
+description: Mit tegyünk a feldolgozhatatlan JMS üzenetekkel? Mérgezett üzenetek kezelése Springgel.
 ---
 
 Amennyiben aszinkron üzenetkezelést használunk, Javaban tipikusan JMS

@@ -7,6 +7,7 @@ tags:
 - Java
 - Módszertan
 last_modified_at: '2021-12-20'
+description: Mire figyeljünk Maven használatakor? Projektek felosztása, függőségek, pluginek és repository-k.
 ---
 
 Technológiák: Maven 3.0.3

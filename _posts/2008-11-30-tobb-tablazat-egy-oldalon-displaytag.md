@@ -5,6 +5,7 @@ date: '2008-11-30'
 author: Viczián István
 tags:
 - Java
+description: Több rendezhető, lapozható táblázat megjelenítése egy oldalon a Display tag library használatával.
 ---
 
 A [Display tag library](http://displaytag.sourceforge.net)

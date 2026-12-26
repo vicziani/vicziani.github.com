@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Egyéb nyelvek
+description: "Java osztályok módosítása betöltéskor: Java agent készítése a Javassist könyvtárral."
 
 ---
 

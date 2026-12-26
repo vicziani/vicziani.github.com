@@ -7,6 +7,7 @@ tags:
 - Java
 - Biztonság
 last_modified_at: '2013-12-23'
+description: Mi kell a minősített elektronikus aláíráshoz Magyarországon, és milyen termékek és szabványok léteznek?
 ---
 
 Több projekt kapcsán is előjött az elektronikus aláírás témakör, hogyan

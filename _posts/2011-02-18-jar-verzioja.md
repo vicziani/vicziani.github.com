@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Módszertan
+description: Hogyan derítsük ki egy ismeretlen JAR verzióját és Maven koordinátáit a lenyomata alapján?
 
 ---
 

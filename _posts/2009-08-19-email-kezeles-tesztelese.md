@@ -7,6 +7,7 @@ tags:
 - Tesztelés
 - Java
 - Spring
+description: Levélküldés és levélfogadás tesztelése mail szerver nélkül, a Mock JavaMail használatával.
 
 ---
 

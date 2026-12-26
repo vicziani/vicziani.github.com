@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Adatkezelés
+description: Adatbázisfüggetlen JPA alkalmazás XML mapping állományokkal, Oracle és MySQL példával.
 
 ---
 

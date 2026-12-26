@@ -5,6 +5,7 @@ date: '2010-09-21'
 author: Viczián István
 tags:
 - Egyéb nyelvek
+description: Az XHTML 1.0 ajánlás második kiadásának magyar fordítása, még az egyetemi éveimből.
 
 ---
 

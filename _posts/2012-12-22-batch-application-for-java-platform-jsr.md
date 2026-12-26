@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Módszertan
+description: "Szabvány a kötegelt feldolgozásra: a Java EE 7-be tervezett JSR 352 és kapcsolata a Spring Batchcsel."
 
 ---
 

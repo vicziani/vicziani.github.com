@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Hardver és labor
 - Egyéb nyelvek
+description: Windows XP telepítése USB-ről, ha elromlott a CD-meghajtó, a WinToFlash programmal.
 
 ---
 

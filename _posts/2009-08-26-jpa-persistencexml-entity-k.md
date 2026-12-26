@@ -7,6 +7,7 @@ tags:
 - Java
 - Architektúra
 - Egyéb nyelvek
+description: Mikor kell az entitásokat a persistence.xml állományban a class tagek között felsorolni?
 
 ---
 

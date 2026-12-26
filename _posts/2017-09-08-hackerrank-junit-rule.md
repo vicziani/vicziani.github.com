@@ -7,6 +7,7 @@ tags:
 - Java
 - Tesztelés
 - Szakmai élet
+description: Hackerrank feladatok megoldásának tesztelése saját JUnit Rule segítségével.
 ---
 
 A [JUnit Rule-ok](https://github.com/junit-team/junit4/wiki/rules) gyakran méltánytalanul

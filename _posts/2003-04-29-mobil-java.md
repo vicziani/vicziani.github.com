@@ -5,6 +5,7 @@ date: 2003-04-29
 author: Viczián István
 tags:
 - Java
+description: A J2ME felépítése, a KVM, a CLDC és a MIDP, valamint a játékfejlesztést segítő Game API.
 ---
 
 Egyre több MIDP 1.0-t támogató

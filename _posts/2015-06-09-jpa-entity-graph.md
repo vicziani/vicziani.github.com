@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Adatkezelés
+description: Kapcsolódó entitások hatékony betöltése JPA Entity Graph segítségével, Hibernate-tel és EclipseLinkkel.
 ---
 
 Használt technológiák: EclipseLink 2.6.0, Hibernate 4.3.9.Final

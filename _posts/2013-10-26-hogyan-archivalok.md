@@ -7,6 +7,7 @@ tags:
 - Adatkezelés
 - Biztonság
 - Módszertan
+description: Hogyan mentem a webes szolgáltatásokban és a saját gépemen tárolt adataimat?
 
 ---
 

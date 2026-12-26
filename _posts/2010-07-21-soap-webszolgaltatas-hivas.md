@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: SOAP webszolgáltatás hívása parancssorból curllel, a válasz formázása XMLStarlettel.
 
 ---
 

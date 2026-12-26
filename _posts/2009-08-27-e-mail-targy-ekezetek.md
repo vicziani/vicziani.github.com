@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Hogyan kódolhatók az ékezetes karakterek az e-mail tárgyában az RFC 2047 szerint?
 
 ---
 

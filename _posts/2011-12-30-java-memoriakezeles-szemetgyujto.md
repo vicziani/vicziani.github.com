@@ -8,6 +8,7 @@ tags:
 - Architektúra
 - Módszertan
 last_modified_at: '2014-02-02'
+description: Hogyan kezeli a memóriát a HotSpot virtuális gép, és milyen szemétgyűjtő algoritmusai vannak?
 ---
 
 Technológiák: Java Development Kit 1.6

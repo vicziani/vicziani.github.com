@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Architektúra
+description: Csomagok verziószámának megadása a MANIFEST.MF állományban, és lekérdezése Java kódból.
 
 ---
 

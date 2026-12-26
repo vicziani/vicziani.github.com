@@ -8,6 +8,7 @@ tags:
 - Módszertan
 - Architektúra
 last_modified_at: '2018-02-11'
+description: Üzleti folyamatok megvalósítása beágyazható, Springgel integrálható workflow engine-nel, az Activitivel.
 ---
 
 Használt technológiák: Activiti 5.15.1

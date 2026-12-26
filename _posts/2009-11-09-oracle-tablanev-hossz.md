@@ -7,6 +7,7 @@ tags:
 - Java
 - Adatkezelés
 - Módszertan
+description: Hogyan kerüljük el az Oracle 30 karakteres névhosszkorlátját JPA használatakor?
 
 ---
 

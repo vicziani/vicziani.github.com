@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Architektúra
+description: Mi az IBM WebSphere MQ, és mi a rejtély az 5.3.1-es verzió körül?
 ---
 
 Nemrég láttam a [WebSphere

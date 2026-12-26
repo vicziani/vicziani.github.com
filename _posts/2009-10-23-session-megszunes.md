@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Architektúra
+description: Miért tűnik el a session, ha Apache mögött Tomcat fut, és hogyan segít a mod_proxy beállítása?
 
 ---
 

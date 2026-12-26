@@ -8,6 +8,7 @@ tags:
 - Spring
 - DevOps
 - Egyéb nyelvek
+description: Több projekt párhuzamos fejlesztése egy gépen NetBeans projektcsoportokkal és Tomcattel.
 
 ---
 

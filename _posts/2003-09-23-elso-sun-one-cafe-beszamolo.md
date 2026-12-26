@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Beszámoló az első Sun ONE Cafe rendezvényről, mely a Sun Java System termékcsaládról szólt.
 ---
 
 Reggel lezajlott az első Sun ONE Cafe, melynek első témája a Project

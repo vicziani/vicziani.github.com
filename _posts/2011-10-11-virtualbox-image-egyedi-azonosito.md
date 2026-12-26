@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Hardver és labor
+description: Hogyan adjunk új azonosítót egy lemásolt VirtualBox lemezképnek?
 
 ---
 

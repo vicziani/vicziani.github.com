@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Egyéb nyelvek
+description: Hány karakteres a leghosszabb magyar településnév? Hasznos adat adatbázis tervezéséhez.
 
 ---
 

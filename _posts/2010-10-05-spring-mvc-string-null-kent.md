@@ -7,6 +7,7 @@ tags:
 - Spring
 - Java
 - Módszertan
+description: Üres űrlapmezők null értékként kezelése Spring MVC-ben a StringTrimmerEditor segítségével.
 
 ---
 

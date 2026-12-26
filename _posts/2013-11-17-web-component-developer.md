@@ -12,6 +12,7 @@ tags:
 last_modified_at: '2013-12-25'
 blogger_id: tag:blogger.com,1999:blog-7370998606556338092.post-8235707600371192448
 blogger_orig_url: http://www.jtechlog.hu/2013/11/web-component-developer.html
+description: Tapasztalatok a Java EE 6 Web Component Developer vizsgáról (1Z0-899), letölthető segédlettel.
 ---
 
 Ebben a hónapban tettem le a 

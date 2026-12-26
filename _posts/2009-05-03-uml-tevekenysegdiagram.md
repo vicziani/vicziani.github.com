@@ -5,6 +5,7 @@ date: '2009-05-03'
 author: Viczián István
 tags:
 - Módszertan
+description: Hogyan és milyen részletességgel modellezzünk folyamatokat UML tevékenységdiagrammal?
 ---
 
 Ahogy már említettem, az elmúlt hetekben inkább tervezéssel, mint Java

@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Ékezetes karakterek helyes beolvasása Excel állományból Linuxon a JExcelApi használatával.
 
 ---
 

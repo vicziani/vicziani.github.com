@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Módszertan
+description: "MySQL tippek: megszakadó kapcsolatok kezelése, UTF-8 adatbázis és jogosultságok beállítása."
 
 ---
 

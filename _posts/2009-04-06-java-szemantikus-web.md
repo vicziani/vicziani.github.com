@@ -5,6 +5,7 @@ date: '2009-04-06'
 author: Viczián István
 tags:
 - Java
+description: Mi a szemantikus web, az RDF és az OWL? Java technológiák ontológiája példaként.
 ---
 
 A Web 2.0 után manapság egyre divatosabb fogalom a szemantikus web,

@@ -7,6 +7,7 @@ tags:
 - Java
 - Adatkezelés
 - Egyéb nyelvek
+description: Opcionális szűrési feltételek egy lekérdezésben, és egy Hibernate hiba null paraméter és Oracle esetén.
 
 ---
 

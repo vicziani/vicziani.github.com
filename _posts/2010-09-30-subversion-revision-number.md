@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Hogyan jelenítsük meg egy fájlban a Subversion revision számát az svn:keywords segítségével?
 
 ---
 

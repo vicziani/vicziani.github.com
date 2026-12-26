@@ -8,6 +8,7 @@ tags:
 - Tesztelés
 - Java
 - Architektúra
+description: Könyvismertető a Spring In Action második kiadásáról, kitekintéssel néhány technológiára.
 
 ---
 

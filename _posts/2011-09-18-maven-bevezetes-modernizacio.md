@@ -9,6 +9,7 @@ tags:
 - Tesztelés
 - DevOps
 - Architektúra
+description: "Tapasztalatok három projektből: Maven bevezetése, átállás Antról és egy meglévő build modernizálása."
 
 ---
 

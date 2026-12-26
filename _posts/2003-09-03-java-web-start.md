@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - DevOps
+description: Hogyan telepíthetünk Java alkalmazásokat egyetlen kattintással a Java Web Start segítségével?
 ---
 
 Nos, egy hosszabb nyári szünet, és munkahely váltás után folytatódik,

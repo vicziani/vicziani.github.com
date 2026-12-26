@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Biztonság
 - Egyéb nyelvek
+description: Hogyan kapcsoljuk ki az egyszerű fájlmegosztást Windowson, hogy megjelenjen a Biztonság fül?
 
 ---
 

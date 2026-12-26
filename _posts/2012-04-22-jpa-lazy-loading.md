@@ -10,6 +10,7 @@ tags:
 - Tesztelés
 - Adatkezelés
 last_modified_at: '2018-02-08'
+description: Hogyan működik a JPA lazy loading, miben tér el a Hibernate és az EclipseLink megvalósítása?
 ---
 
 Technológiák: JPA 2.1, EclipseLink 2.6.0, Hibernate 4.3.9, Spring 4.1.6.RELEASE

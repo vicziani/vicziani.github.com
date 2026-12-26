@@ -7,6 +7,7 @@ tags:
 - Java
 - Tesztelés
 - Módszertan
+description: Felhívás a Legjobb fejlesztő 2010 Java programozó versenyre pályakezdőknek és hallgatóknak.
 
 ---
 

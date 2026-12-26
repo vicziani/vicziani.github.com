@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Spring
+description: Hogyan férhetünk hozzá a felhasználó által választott nyelvhez Spring alkalmazásban?
 
 ---
 

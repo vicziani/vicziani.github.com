@@ -10,6 +10,7 @@ tags:
 - Tesztelés
 - Adatkezelés
 last_modified_at: '2021-01-04'
+description: A tranzakciókezelés alapfogalmai, valamint az EJB 3 és a Spring megoldásának összehasonlítása.
 ---
 
 Technológiák: Spring, Java EE, EJB

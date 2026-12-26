@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: A Borland J2EE csomagja a követelményelemzéstől az üzembe helyezésig lefedi a fejlesztést.
 ---
 
 A Borland kiadta a J2EE szoftver platform elnevezésű komplett megoldását

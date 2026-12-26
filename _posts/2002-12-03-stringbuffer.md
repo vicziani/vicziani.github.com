@@ -5,6 +5,7 @@ date: 2002-12-03
 author: Viczián István
 tags:
 - Java
+description: Miért lassú a String objektumok összefűzése ciklusban a + művelettel, és miért jobb a StringBuffer?
 ---
 
 Annyira közhely számba megy, hogy most már muszáj itt is szerepeltetnem,

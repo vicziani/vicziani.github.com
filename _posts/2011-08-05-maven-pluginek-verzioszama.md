@@ -7,6 +7,7 @@ tags:
 - Java
 - Módszertan
 - DevOps
+description: Miért kell megadni a Maven pluginek verziószámát a pom.xml-ben? A reprodukálható build feltétele.
 
 ---
 

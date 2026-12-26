@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Harmadik hely a 24 órás programozói csapatversenyen, valamint tapasztalatok a JBuilderrel.
 ---
 
 Megint egy kissé lemaradtam. Útközben volt egy [3. nemzetközi 24 órás

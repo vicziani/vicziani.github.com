@@ -8,6 +8,7 @@ tags:
 - Spring
 - Módszertan
 - Szakmai élet
+description: Könyvek, oldalak és oktatóanyagok Java tanuláshoz, a kezdő szinttől a haladóig.
 
 ---
 Sokan kérdezik tőlem, hogy milyen internetes dokumentáció vagy könyv alapján,

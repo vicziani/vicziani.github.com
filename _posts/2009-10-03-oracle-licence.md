@@ -7,6 +7,7 @@ tags:
 - Adatkezelés
 - Hardver és labor
 - Egyéb nyelvek
+description: Hogyan működik az Oracle adatbázis felhasználó és processzor alapú licencelése?
 
 ---
 

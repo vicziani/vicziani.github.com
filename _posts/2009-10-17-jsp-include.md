@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Egyéb nyelvek
+description: Mi a különbség a statikus és a dinamikus JSP include között, és mikor melyiket használjuk?
 
 ---
 

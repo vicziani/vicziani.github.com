@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Hogyan segíthet az oktatás eligazodni a Java technológiák útvesztőjében? Előadás a SZÁMALK-nál.
 ---
 
 A SZÁMALK Továbbképzés 2008. április 24-én tartott egy Aktuális 2008

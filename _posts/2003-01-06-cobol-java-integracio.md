@@ -7,6 +7,7 @@ tags:
 - Java
 - Egyéb nyelvek
 - Szakmai élet
+description: Hogyan működhet együtt a Cobol és a Java a Micro Focus Net Express segítségével?
 ---
 
 Mostanában kénytelen vagyok Cobollal foglalkozni, és érdekességképpen

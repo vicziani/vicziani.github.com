@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Szakmai élet
+description: Egy tehetséges fejlesztő otthagyta a szakmát, hogy szőlész-borász legyen a Balatonnál. Olvassátok a blogját!
 
 ---
 Biztosan sokan voltatok már úgy egy-egy éjszakába nyúló debugolás

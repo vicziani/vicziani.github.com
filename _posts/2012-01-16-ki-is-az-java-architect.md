@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Módszertan
+description: Milyen feladatai vannak egy Java architectnek, és milyen tudás kell a szerephez?
 
 ---
 

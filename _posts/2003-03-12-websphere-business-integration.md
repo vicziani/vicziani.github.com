@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Az IBM WebSphere Business Integration új termékei, a Tapestry keretrendszer és Java a Game Boyon.
 ---
 
 Ha már ennyire rákattantam az alkalmazás integrációra, nem szabad

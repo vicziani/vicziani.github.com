@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Szakmai élet
+description: Oracle rendezvény az XML DB-ről, valamint a DataDirect Technologies gyors JDBC driverei.
 ---
 
 2003\. május 13-án, 9 órától lesz a Hotel Mercure Buda szállóban az

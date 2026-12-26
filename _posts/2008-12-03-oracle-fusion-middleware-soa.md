@@ -5,6 +5,7 @@ date: '2008-12-03'
 author: Viczián István
 tags:
 - Architektúra
+description: Az Oracle SOA Suite, BPM és SOA Governance termékeinek áttekintése a BEA felvásárlása után.
 ---
 
 Az előző posztban áttekintettem a BEA felvásárlással kapcsolatos Oracle

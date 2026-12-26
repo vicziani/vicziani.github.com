@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Miért ad eltérő dátumformátumot a JExcelAPI Linuxon és Windowson, és hogyan javítható?
 
 ---
 

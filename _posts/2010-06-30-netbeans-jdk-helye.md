@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Mit tegyünk, ha a NetBeans nem találja a JDK-t egy frissítés után?
 
 ---
 

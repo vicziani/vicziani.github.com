@@ -5,6 +5,7 @@ date: '2012-05-04'
 author: Viczián István
 tags:
 - Egyéb nyelvek
+description: A telnet kliens bekapcsolása Windows 7-en, egy képpel.
 
 ---
 

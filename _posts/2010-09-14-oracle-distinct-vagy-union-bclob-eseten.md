@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Egyéb nyelvek
+description: Mit tegyünk, ha az Oracle hibát jelez, mert distinct vagy union mellett clob mezőt is lekérdezünk?
 
 ---
 

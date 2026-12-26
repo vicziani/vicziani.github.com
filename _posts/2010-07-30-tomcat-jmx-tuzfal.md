@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - DevOps
+description: Tűzfal mögött futó Tomcat monitorozása JMX-szel, rögzített portok és SSH tunnel használatával.
 
 ---
 

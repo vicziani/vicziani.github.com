@@ -8,6 +8,7 @@ tags:
 - Java
 - Adatkezelés
 - Módszertan
+description: Miért érdemes Java mellé egy második nyelvet tanulni, és miért esett a választásom a Pythonra?
 
 ---
 

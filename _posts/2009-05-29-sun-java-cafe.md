@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: "Beszámoló az újrainduló Java Caféról: tapasztalatok a GlassFish ESB-vel és mobil Java alkalmazás."
 ---
 
 Ma reggel voltam a kis szünet után első Java Cafén, melyet már az előző

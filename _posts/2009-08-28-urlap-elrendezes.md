@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Módszertan
 - Egyéb nyelvek
+description: Hová kerüljenek az űrlapok címkéi? Egy szemmozgást vizsgáló kutatás tanulságai.
 
 ---
 

@@ -5,6 +5,7 @@ date: '2011-09-11'
 author: Viczián István
 tags:
 - Módszertan
+description: Hogyan illesszük be a branch-elést a csapat munkafolyamatába, és mit kell előre szabályozni?
 
 ---
 

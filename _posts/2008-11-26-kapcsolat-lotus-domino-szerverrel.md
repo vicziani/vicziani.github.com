@@ -8,6 +8,7 @@ tags:
 - Adatkezelés
 - Architektúra
 - Egyéb nyelvek
+description: Mi a Lotus Domino, és milyen lehetőségek vannak Java alkalmazással kapcsolódni hozzá?
 ---
 
 Egy integrációs projekt során kell egy Lotus Domino 7.0.1 

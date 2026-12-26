@@ -9,6 +9,7 @@ tags:
 - Architektúra
 - Adatkezelés
 - Módszertan
+description: Bevezetés a JMS és az IBM WebSphere MQ használatába, Tomcat integrációval.
 
 ---
 

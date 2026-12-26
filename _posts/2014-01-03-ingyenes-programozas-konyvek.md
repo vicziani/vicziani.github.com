@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Szakmai élet
+description: Ingyenesen elérhető, magyar nyelvű programozási könyvek listája a GitHubon.
 
 ---
 

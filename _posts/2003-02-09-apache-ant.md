@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - DevOps
+description: Mi az Apache Ant, és miért elegánsabb build eszköz, mint a Make?
 ---
 
 Furcsa, hogy többször említettem már az Ant-ot, de még

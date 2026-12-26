@@ -10,6 +10,7 @@ tags:
 - Tesztelés
 - Adatkezelés
 last_modified_at: '2017-11-18'
+description: RESTful webszolgáltatás készítése, hívása és tesztelése Javában, JAX-RS és Jersey használatával.
 ---
 
 Felhasznált technológiák: Java 7, Jersey 2.5.1, JQuery 1.8.3, Jackson

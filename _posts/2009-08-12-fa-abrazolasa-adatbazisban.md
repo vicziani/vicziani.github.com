@@ -8,6 +8,7 @@ tags:
 - Adatkezelés
 - Módszertan
 last_modified_at: '2026-03-26'
+description: "Hierarchikus adatok tárolása relációs adatbázisban: szomszédsági lista és annak alternatívája."
 ---
 
 Gyakran megesik, hogy adott egy probléma, melyet már megoldottam az

@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Módszertan
+description: Mely Java könyvtárakat és keretrendszereket használom legszívesebben webes alkalmazásokhoz?
 
 ---
 

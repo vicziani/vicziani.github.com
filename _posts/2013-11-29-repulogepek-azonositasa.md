@@ -7,6 +7,7 @@ tags:
 - Egyéb nyelvek
 - Biztonság
 - Architektúra
+description: Hogyan azonosítják a repülőgépeket? SSR kód, Mode S cím, lajstromjel és hívójel.
 
 ---
 

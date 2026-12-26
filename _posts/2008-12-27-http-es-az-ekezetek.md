@@ -5,6 +5,7 @@ date: '2008-12-27'
 author: Viczián István
 tags:
 - Java
+description: URL részeinek lekérdezése Servlet API-val, valamint az ékezetes karakterek helyes kezelése a weben.
 ---
 
 A cikk alapvetően a Servlet API-val kapcsolatos, de hasznos

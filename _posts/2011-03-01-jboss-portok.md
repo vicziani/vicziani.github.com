@@ -7,6 +7,7 @@ tags:
 - Java
 - Architektúra
 - DevOps
+description: Hogyan toljuk el egyszerre a JBoss összes portját, ha ütközés van, vagy több példányt futtatnánk?
 
 ---
 

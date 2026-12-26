@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Módszertan
+description: Milyen egy jó GUI keretrendszer üzleti alkalmazásokhoz, és miért nem felelnek meg a mostaniak?
 
 ---
 

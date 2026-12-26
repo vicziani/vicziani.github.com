@@ -9,6 +9,7 @@ tags:
 - Tesztelés
 - Architektúra
 last_modified_at: '2023-07-15'
+description: Üzleti objektumok szintű jogosultságkezelés Spring Security ACL és Spring Boot használatával.
 ---
 
 Felhasznált technológiák: Spring Boot 3, Spring Security 6

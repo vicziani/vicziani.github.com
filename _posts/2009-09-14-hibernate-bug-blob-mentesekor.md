@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Egyéb nyelvek
+description: "Blob mező mentése merge művelettel: egy Hibernate hiba és annak megkerülése."
 
 ---
 

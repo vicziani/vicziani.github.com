@@ -9,6 +9,7 @@ tags:
 - Egyéb nyelvek
 - Módszertan
 last_modified_at: '2018-01-12'
+description: "Vissza gomb, frissítés és dupla kattintás: a szabad navigáció okozta gondok webes alkalmazásokban."
 ---
 
 Technológiák: Servlet 3.0/JSP 2.2, DocBook 4.5, Docbkx Tools (Docbkx

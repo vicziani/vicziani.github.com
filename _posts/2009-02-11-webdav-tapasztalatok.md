@@ -7,6 +7,7 @@ tags:
 - Java
 - Hardver és labor
 - Módszertan
+description: Dokumentumok közös, biztonságos megosztása WebDAV protokollal, verziókezeléssel és zárolással.
 ---
 
 Nem kifejezetten Java téma, de szerintem minden fejlesztőnek hasznos

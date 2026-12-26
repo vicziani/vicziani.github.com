@@ -3,7 +3,7 @@ layout: post
 title: Repülőgépek jeleinek vétele Raspberry Pivel
 date: "2026-06-01"
 author: Viczián István
-description: Előadok a Magyarországi Web Konferencián Java és Spring témakörben.
+description: Repülőgépek ADS-B jeleinek vétele és térképes megjelenítése Raspberry Pivel, readsb és tar1090 használatával.
 tags:
 - Hardver és labor
 image: /artifacts/posts/2026-06-01-repulogepek-raspberry/og.png

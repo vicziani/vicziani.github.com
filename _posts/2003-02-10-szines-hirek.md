@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Kiszivárgott Sun jelentés a Java hibáiról, ingyenes J2EE könyvek és egy teljesítményfigyelő eszköz.
 ---
 
 Pörögnek itt a dolgok rendesen a Java világban. Egyrészt kiszivárgott a

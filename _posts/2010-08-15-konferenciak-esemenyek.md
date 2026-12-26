@@ -7,6 +7,7 @@ tags:
 - Java
 - Szakmai élet
 - Módszertan
+description: "Ajánlott szakmai események 2010 őszére: Java Developers' Day, Devoxx, WebExpo és JUM."
 
 ---
 

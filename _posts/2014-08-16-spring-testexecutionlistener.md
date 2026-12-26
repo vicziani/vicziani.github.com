@@ -7,6 +7,7 @@ tags:
 - Spring
 - Tesztelés
 last_modified_at: '2018-06-01'
+description: Aktuális idő beállítása tesztesetekben Spring TestExecutionListener és Joda-Time használatával.
 ---
 
 Használt technológiák: Spring Framework 4.0.4, Joda-Time 2.3, Hamcrest

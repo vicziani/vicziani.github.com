@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Beszámoló a 3. Sun Fejlesztői Konferenciáról, melyet a Budapesti Kongresszusi Központban rendeztek.
 ---
 
 Szóval megvolt a nagy esemény, és lezajlott a 3. Sun Fejlesztői

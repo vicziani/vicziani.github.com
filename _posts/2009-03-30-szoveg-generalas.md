@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 last_modified_at: '2018-02-19'
+description: Statikus HTML oldalak generálása sablonokból Apache Velocity, Texen és Ant használatával.
 ---
 
 Lehet olyan eset, mikor egy weboldalnak nem kell dinamikusnak lennie,

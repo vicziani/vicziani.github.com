@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Egyéb nyelvek
+description: Könyvismertető Mark D. Hansen webszolgáltatásokról szóló könyvéről, JAX-WS és JAXB tippekkel.
 
 ---
 

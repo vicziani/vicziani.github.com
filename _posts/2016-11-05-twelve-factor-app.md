@@ -9,6 +9,7 @@ tags:
 - Architektúra
 - DevOps
 - Szakmai élet
+description: Hogyan készítsünk könnyen üzemeltethető, felhőbe szánt Java alkalmazást a Twelve-factor app elvei szerint?
 ---
 
 Az idén rendezett HOUG 2016 szakmai napon is előadhattam, előadásomat

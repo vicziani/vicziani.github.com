@@ -5,6 +5,7 @@ date: 2002-12-16
 author: Viczián István
 tags:
 - Java
+description: Mire jók a Java 1.5-ben érkező generikusok, és hogyan lehet már most kipróbálni őket?
 ---
 
 A Sun-nál megjelent egy cikk a Java generikusokról, más néven

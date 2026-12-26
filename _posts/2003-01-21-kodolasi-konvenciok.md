@@ -7,6 +7,7 @@ tags:
 - Java
 - Módszertan
 - Egyéb nyelvek
+description: Miért fontos a szép, egységes Java kód, és milyen konvenciók és formázó eszközök segítenek ebben?
 ---
 
 Nagyon szeretem a szép, elegáns Java kódot, amit például bizonyos

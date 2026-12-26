@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: Hogyan mozgassunk át üzenetet egy másik mappába a JavaMail API-val?
 
 ---
 

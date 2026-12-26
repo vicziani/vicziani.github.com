@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Tesztelés
+description: "Rejtélyes hibák többszálú környezetben: miért ne osszunk meg nem szálbiztos JAXB objektumokat?"
 
 ---
 

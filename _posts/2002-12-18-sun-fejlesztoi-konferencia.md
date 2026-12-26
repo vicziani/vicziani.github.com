@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Meghívó a 3. Sun Fejlesztői Konferenciára, 2003. január 28-án a Budapesti Kongresszusi Központban.
 ---
 
 Most kaptam a meghívót A Sun-tól a 3. Sun Fejlesztői Konferenciára,

@@ -10,6 +10,7 @@ tags:
 last_modified_at: '2015-01-03'
 blogger_id: tag:blogger.com,1999:blog-7370998606556338092.post-3454714244361191903
 blogger_orig_url: http://www.jtechlog.hu/2015/01/pre-authentication-spring-security-vel.html
+description: Hogyan bízzuk a bejelentkeztetést az alkalmazásszerverre Spring Security használata mellett?
 ---
 
 Felhasznált technológiák: Spring Security 3.2.5, Jetty 9.1.0.v20131115

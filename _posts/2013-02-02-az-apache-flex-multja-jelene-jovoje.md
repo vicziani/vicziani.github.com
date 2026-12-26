@@ -8,6 +8,7 @@ tags:
 - Spring
 - Architektúra
 - Egyéb nyelvek
+description: Honnan indult, hol tart, és van-e jövője az Apache Flexnek a felhasználói felületek között?
 
 ---
 

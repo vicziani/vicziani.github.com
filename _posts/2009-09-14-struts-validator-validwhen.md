@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Tesztelés
+description: Mezők közötti összefüggések ellenőrzése Struts Validatorral, és a validwhen korlátai.
 
 ---
 

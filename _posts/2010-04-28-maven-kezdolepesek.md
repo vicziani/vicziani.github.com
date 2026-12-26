@@ -8,6 +8,7 @@ tags:
 - Módszertan
 - DevOps
 last_modified_at: '2021-12-20'
+description: "Bevezetés a Maven használatába: források, alapfogalmak és egy projekt átállításának tapasztalatai."
 ---
 
 ### Bevezetés

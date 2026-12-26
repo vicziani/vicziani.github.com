@@ -9,6 +9,7 @@ tags:
 - Architektúra
 - DevOps
 - Biztonság
+description: "Skálázhatóság és magas rendelkezésre állás: Tomcat cluster kialakítása és a session replikáció."
 
 ---
 

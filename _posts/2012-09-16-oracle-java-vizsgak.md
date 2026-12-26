@@ -7,6 +7,7 @@ tags:
 - Java
 - Tesztelés
 - Szakmai élet
+description: Hogyan változtak a Java vizsgák az Oracle felvásárlás után, és érdemes-e letenni őket?
 
 ---
 

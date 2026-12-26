@@ -7,6 +7,7 @@ tags:
 - Java
 - Architektúra
 - Szakmai élet
+description: Az üzleti integráció szintjei és az IBM Crossworlds, egy IBM-es partnerrendezvény alapján.
 ---
 
 Ma volt az IBM-nél egy Szoftver Partner Klub

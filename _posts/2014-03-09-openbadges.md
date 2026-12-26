@@ -8,6 +8,7 @@ tags:
 - Adatkezelés
 - Módszertan
 last_modified_at: '2018-06-09'
+description: "Digitális jelvények az oktatásban: mi a Mozilla OpenBadges, és hogyan működik?"
 ---
 
 ### Bevezetés

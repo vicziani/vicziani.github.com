@@ -5,6 +5,7 @@ date: '2008-12-09'
 author: Viczián István
 tags:
 - Java
+description: Hogyan töltsünk be képeket, szövegeket és más erőforrásokat helyfüggetlenül Java alkalmazásban?
 ---
 
 Az alkalmazás által használt erőforrások olyan adatok, melyek a kódban

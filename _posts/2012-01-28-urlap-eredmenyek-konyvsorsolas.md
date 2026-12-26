@@ -7,6 +7,7 @@ tags:
 - Java
 - Tesztelés
 - Módszertan
+description: "A blog olvasói kérdőívének eredményei: kik olvassák, mely témák érdeklik őket, és ki nyert könyvet."
 
 ---
 [Visszatekintés 2011-re](/2012/01/14/visszatekintes-2011-re.html)

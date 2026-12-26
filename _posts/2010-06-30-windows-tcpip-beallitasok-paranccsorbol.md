@@ -7,6 +7,7 @@ tags:
 - Egyéb nyelvek
 - Hardver és labor
 - Módszertan
+description: Váltás statikus és dinamikus IP-cím között Windows parancssorból, a netsh paranccsal.
 
 ---
 

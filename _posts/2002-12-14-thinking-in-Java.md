@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Módszertan
+description: Bruce Eckel ingyenesen hozzáférhető könyve, a Thinking in Java, és a szerző további készülő könyvei.
 ---
 
 Valószínűleg sokaknak ismerős a Bruce Eckel név, esetleg a

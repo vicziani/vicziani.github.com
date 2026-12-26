@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Tesztelés
+description: Mire jó a kódlefedettség mérése, milyen eszközök vannak hozzá, és mit kezdjünk az eredménnyel?
 ---
 
 A code coverage (lefedettség mérés) egy olyan technika, mellyel az

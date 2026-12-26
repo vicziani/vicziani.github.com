@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Hardver és labor
+description: Geocaching és Speedcams pontok feltöltése Garmin Nüvi készülékre lépésről lépésre.
 
 ---
 

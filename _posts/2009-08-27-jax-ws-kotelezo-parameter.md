@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Egyéb nyelvek
+description: Hogyan jelöljünk kötelezőnek egy paramétert a WSDL-ben JAX-WS használatakor?
 
 ---
 

@@ -7,6 +7,7 @@ tags:
 - Java
 - Tesztelés
 last_modified_at: '2019-07-27'
+description: "XML feldolgozás Javában: SAX, DOM és StAX parserek, valamint a JAXP API áttekintése."
 ---
 
 Felhasznált technológiák: Java 12, JUnit 5, XmlUnit 2, Maven 3

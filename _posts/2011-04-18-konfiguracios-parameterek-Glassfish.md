@@ -9,6 +9,7 @@ tags:
 - Architektúra
 - Egyéb nyelvek
 last_modified_at: '2015-02-03'
+description: Konfigurációs paraméterek felvétele JNDI-vel, és elérésük EJB és web rétegben, Glassfish alatt.
 ---
 
 Technológiák: Glassfish 4.1, Maven 3.2.1, Java EE 7, EJB 3.1, JNDI

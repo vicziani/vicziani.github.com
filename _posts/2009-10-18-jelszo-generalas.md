@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Módszertan
+description: Nyolc karakter hosszú, véletlenszerű jelszó generálása Linux parancssorban.
 
 ---
 

@@ -7,6 +7,7 @@ tags:
 - Architektúra
 - Adatkezelés
 - Egyéb nyelvek
+description: "Beszámoló a 2009-es Szabad Szoftver Konferenciáról: felhők, elosztott rendszerek és NoSQL."
 
 ---
 

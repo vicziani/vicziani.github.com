@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Ingyenesen elérhetővé váló O'Reilly könyvek, a Manning Early Access programja és az Eclipse újdonságai.
 ---
 
 Az O'Reilly könyvek sokunknak okoztak már kellemes perceket, és a kiadó

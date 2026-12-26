@@ -7,6 +7,7 @@ tags:
 - Biztonság
 - Java
 - DevOps
+description: Milyen biztonsági beállítások kellenek egy frissen telepített JBoss alkalmazásszerveren?
 
 ---
 

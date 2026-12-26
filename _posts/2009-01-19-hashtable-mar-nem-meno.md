@@ -5,6 +5,7 @@ date: '2009-01-19'
 author: Viczián István
 tags:
 - Java
+description: Mi a különbség a Hashtable és a HashMap között, és miért az utóbbit használjuk?
 ---
 
 Kedves kollégáim ihletésére született ez a poszt, nem az első, akiket

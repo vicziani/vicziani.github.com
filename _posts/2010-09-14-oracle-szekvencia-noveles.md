@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Adatkezelés
 - Egyéb nyelvek
+description: Hogyan állítsuk át trükkel egy Oracle szekvencia aktuális értékét?
 
 ---
 

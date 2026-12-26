@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Módszertan
+description: Hogyan generáljunk helyes ékezetekkel JavaDoc dokumentációt UTF-8 forrásfájlokból Anttal?
 
 ---
 

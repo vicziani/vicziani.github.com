@@ -5,6 +5,7 @@ date: '2011-06-24'
 author: Viczián István
 tags:
 - Egyéb nyelvek
+description: Születésnapi ikon a Maven és a Python szerelmeseinek.
 
 ---
 

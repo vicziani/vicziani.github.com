@@ -8,6 +8,7 @@ tags:
 - Egyéb nyelvek
 - Módszertan
 last_modified_at: '2018-02-17'
+description: Mi a Raspberry Pi, mire jó, és hogyan vegyük használatba távoli terminálról?
 ---
 
 ### Mi is ez?

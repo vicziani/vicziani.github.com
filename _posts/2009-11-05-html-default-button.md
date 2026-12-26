@@ -5,6 +5,7 @@ date: '2009-11-05'
 author: Viczián István
 tags:
 - Egyéb nyelvek
+description: Melyik gomb aktiválódik az Enter lenyomására egy HTML űrlapon, és hogyan szabályozhatjuk?
 
 ---
 

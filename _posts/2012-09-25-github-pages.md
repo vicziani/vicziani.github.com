@@ -7,6 +7,7 @@ tags:
 - Java
 - DevOps
 - Egyéb nyelvek
+description: Statikus honlap készítése és verziókezelése ingyen, GitHub Pages használatával.
 
 ---
 

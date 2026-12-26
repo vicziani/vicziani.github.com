@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Egyéb nyelvek
 - Hardver és labor
+description: Hogyan állítsuk át az IBM WebSphere MQ Explorer felületének nyelvét angolra?
 
 ---
 

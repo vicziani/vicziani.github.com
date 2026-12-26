@@ -8,6 +8,7 @@ tags:
 - Java
 - Egyéb nyelvek
 - Szakmai élet
+description: David Axmark és Zak Greant MySQL előadásai Budapesten, valamint a Borland JBuilder 9 bejelentése.
 ---
 
 Kicsit offtopic leszek, arról szeretnék beszámolni, hogy David Axmark

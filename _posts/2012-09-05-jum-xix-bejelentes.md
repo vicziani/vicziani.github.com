@@ -7,6 +7,7 @@ tags:
 - Java
 - Módszertan
 - Szakmai élet
+description: Meghívó a 19. JUM rendezvényre, ahol Java 8 lambdákról, Grailsről és Activitiről lesz szó.
 
 ---
 

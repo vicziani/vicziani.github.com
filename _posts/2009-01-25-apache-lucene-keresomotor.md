@@ -7,6 +7,7 @@ tags:
 - Java
 - Szakmai élet
 last_modified_at: '2022-08-31'
+description: A Java platform részeinek áttekintése, valamint szöveges keresés megvalósítása Apache Lucene-nel.
 ---
 
 Oktatás során szoktam hangsúlyozni, hogy a Java nem csak egy

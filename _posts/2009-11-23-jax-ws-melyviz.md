@@ -10,6 +10,7 @@ tags:
 - Adatkezelés
 - Architektúra
 last_modified_at: '2017-11-18'
+description: Éles projektben szerzett JAX-WS és JAXB tapasztalatok, tippek SOAP webszolgáltatásokhoz.
 ---
 
 JAX-WS mélyvíz címmel tartottam előadást a JUM XII.

@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Az IBM programozási versenye, valamint cikkek a servlet és JSP fejlesztés legjobb gyakorlatairól.
 ---
 
 Megtudtam, hogy a Java platformfüggetlenségére milyen jó kis betűszót

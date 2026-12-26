@@ -7,6 +7,7 @@ tags:
 - Java
 - DevOps
 - Módszertan
+description: A szoftverkiadás folyamata és automatizálása a Maven Release Plugin és a Hudson használatával.
 
 ---
 

@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Szakmai élet
+description: Meghívó az első Sun ONE Cafe rendezvényre, 2003. szeptember 23-ára.
 ---
 
 Kaptam egy meghívót az első Sun ONE Cafe-ra, mely 2003 szeptember 23-án

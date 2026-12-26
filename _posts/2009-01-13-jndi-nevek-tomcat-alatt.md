@@ -7,6 +7,7 @@ tags:
 - Java
 - DevOps
 - Adatkezelés
+description: Adatbázis kapcsolat és más erőforrások konfigurálása JNDI-vel Tomcat alatt, fejlesztőeszköztől függetlenül.
 ---
 
 Egy új projekt létrehozásakor a következő irányelveket próbálom

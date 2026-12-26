@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Adatkezelés
+description: Hogyan álltam át egy Springes alkalmazásban Hibernate-ről EclipseLinkre, és mi az a weaving?
 ---
 
 Egy JPA-t használó Spring-es alkalmazásban tesztképpen ideiglenesen

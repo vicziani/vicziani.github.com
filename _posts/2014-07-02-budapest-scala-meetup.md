@@ -7,6 +7,7 @@ tags:
 - Módszertan
 - DevOps
 - Egyéb nyelvek
+description: Előadás a Maven alapjairól, előnyeiről és árnyoldalairól a budapest.scala meetupon.
 ---
 
 A nyár közepén, 2014. július 1-én, kedden, 19:00-tól [budapest.scala

@@ -8,6 +8,7 @@ tags:
 - Architektúra
 - Egyéb nyelvek
 last_modified_at: '2017-11-18'
+description: "SOAP, WSDL, UDDI és társaik: a webszolgáltatásokhoz kapcsolódó szabványok áttekintése."
 ---
 
 Az előző posztban is említett integrációs projekt során definiálni kell

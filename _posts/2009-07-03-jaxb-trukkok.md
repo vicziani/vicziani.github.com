@@ -10,6 +10,7 @@ tags:
 - Adatkezelés
 - Módszertan
 last_modified_at: '2017-11-18'
+description: Körkörös hivatkozások kezelése és saját típusok használata JAXB-vel, példakóddal.
 ---
 Felhasznált technológiák: JAXB
 

@@ -8,6 +8,7 @@ tags:
 - Tesztelés
 - DevOps
 - Módszertan
+description: Kedvenc eszközeim Java fejlesztéshez, a NetBeanstől a verziókezelésig.
 
 ---
 

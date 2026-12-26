@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Tesztelés
+description: Mennyire megbízható a Struts és a Spring Modules e-mail cím ellenőrzése?
 
 ---
 

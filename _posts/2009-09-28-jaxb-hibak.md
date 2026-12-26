@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: "Az XJC kódgenerálás két gyakori hibája: többszörös névtér-definíció és mixed attribútum."
 
 ---
 

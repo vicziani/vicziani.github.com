@@ -9,6 +9,7 @@ tags:
 - Tesztelés
 - DevOps
 - Architektúra
+description: A Legjobb fejlesztő 2010 verseny értékelése zsűritagként, tipikus hibák és tanulságok.
 
 ---
 

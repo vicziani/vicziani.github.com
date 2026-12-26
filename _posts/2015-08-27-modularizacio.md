@@ -7,6 +7,7 @@ tags:
 - Java
 - Spring
 - Architektúra
+description: Hogyan bontsuk modulokra a Java alkalmazásunkat Servlet 3, Spring és Maven használatával?
 ---
 
 Lezajlott a HWSW free! meetup, melyen a modularizációról tartottam egy tizenöt perces előadást. Ezen idő alatt csak a fogalmakat sikerült áttekinteni, álljon itt az előadás anyaga egy kicsit kifejtve, gyakorlati példákkal megfűszerezve. A slide-ok külön [megnézhetőek](/artifacts/2015-08-modularization/modularization.html).

@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Biztonság
 - Egyéb nyelvek
+description: Jelszó nélküli SSH bejelentkezés kulcspárral, és a hozzá szükséges fájljogosultságok.
 
 ---
 

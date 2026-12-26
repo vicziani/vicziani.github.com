@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - DevOps
+description: A Tomcat 6 osztálybetöltői, és hogyan konfigurálható alkalmazásonként a JULI naplózás.
 ---
 Az [Apache Tomcat](http://tomcat.apache.org/) 6.0 implementálja a
 Servlet 2.5 and JavaServer Pages 2.1 specifikációkat. További újítások:

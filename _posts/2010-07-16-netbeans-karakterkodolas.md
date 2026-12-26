@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Java
 - Egyéb nyelvek
+description: "Helytelen ékezetek JavaScript fájlokban: a NetBeans alapértelmezett kódolásának beállítása."
 
 ---
 

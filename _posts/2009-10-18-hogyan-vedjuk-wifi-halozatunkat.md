@@ -5,6 +5,7 @@ date: '2009-10-18'
 author: Viczián István
 tags:
 - Biztonság
+description: Rövid tippek a vezeték nélküli hálózat biztonságosabbá tételéhez.
 
 ---
 

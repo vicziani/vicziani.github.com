@@ -9,6 +9,7 @@ tags:
 - Architektúra
 - Egyéb nyelvek
 last_modified_at: '2017-03-24'
+description: Hogyan készítsünk saját grafikus komponenst az UMLet diagramrajzolóhoz Java kóddal?
 ---
 
 Felhasznált technológiák: UMLet 14.2

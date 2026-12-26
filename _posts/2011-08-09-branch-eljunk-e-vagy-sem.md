@@ -6,6 +6,7 @@ author: Viczián István
 tags:
 - Módszertan
 - DevOps
+description: Mikor van szükség branch-elésre, és mikor okoz több gondot, mint hasznot?
 
 ---
 

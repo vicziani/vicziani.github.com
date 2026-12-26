@@ -8,6 +8,7 @@ tags:
 - Spring
 - Szakmai élet
 last_modified_at: '2018-06-02'
+description: Kiket érdemes követni Java programozóként? Meghatározó emberek James Goslingtól napjainkig.
 ---
 
 Ezzel a poszttal azokat az embereket szeretném bemutatni, akiket érdemes

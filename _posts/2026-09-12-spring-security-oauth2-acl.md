@@ -1,9 +1,9 @@
 ---
 layout: post
 title: OAuth 2.0 szerepkörök és Domain Object Security
-date: "2026-07-12"
+date: "2026-09-12"
 author: Viczián István
-description: Megjelent egy dokumentumfilm a Java történetéről.
+description: Szerepkörök Keycloakban vagy az alkalmazásban? Cikkenkénti jogosultságkezelés Spring Securityvel.
 tags:
 - Java
 - Spring
