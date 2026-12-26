@@ -358,7 +358,7 @@ fájlban kell felvenni a következőt:
 logging.pattern.console=%d{HH:mm:ss} [%X{traceId}/%X{spanId}] %clr(%-5.5p{5}) %-40.40logger{40} %m%n
 ```
 
-# Natív futtatható fájl
+## Natív futtatható fájl
 
 Úgy látszik, hogy a fejlesztők legtöbb erőforrását ennek a támogatása viszi el. Itt a GraalVM integrációról van szó.
 Az elmúlt 20 év munkáját kell most átgondolni, hiszen eddig a Java alkalmazásokkal kapcsolatban az volt az elvárás,
@@ -412,7 +412,7 @@ esetén ez működhet az SDKMAN! eszközzel.
 Windows esetén még a Visual Studio Build Tools és a Windows SDK
 eszközöket is telepíteni kell.
 
-# Natív image-ek Spring Boot 2-es verzión (deprecated)
+## Natív image-ek Spring Boot 2-es verzión (deprecated)
 
 A Spring Native aktuális stabil verziója (0.12.1) a 
 Spring Boot 2.7.1 verzióját támogatja.

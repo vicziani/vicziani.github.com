@@ -1,7 +1,9 @@
 <header>
-<div class="container logo">
-	<a href="/">
-	<img class="logo" src="/assets/img/logo.svg" alt="{{ site.title }} - {{ site.lead }}"/>
+{% if page.url == "/" or page.url == "/index.html" %}{% assign logo_tag = "h1" %}{% else %}{% assign logo_tag = "p" %}{% endif %}
+<div class="container">
+	<a class="logo" href="/">
+		<{{ logo_tag }} class="logo-title">{{ site.title }}</{{ logo_tag }}>
+		<p class="logo-subtitle">{{ site.author }} blogja</p>
 	</a>
 </div>
 
