@@ -39,7 +39,7 @@ class: inverse, center, middle
 
 ## Issues fixed
 
-<img src="images/issues-fixed.png" width="600px" />
+<img src="images/issues-fixed.png" alt="A JDK 26-ban javított hibajegyek szervezetenként: az Oracle részesedése a legnagyobb, utána az Amazon, a független fejlesztők és az SAP következik" width="600px" />
 
 Forrás: JavaOne 2026
 
@@ -274,7 +274,7 @@ System.out.println(p1 == p2); // true
 
 ## Value Classes and Objects benchmark
 
-<img src="images/value-class.png" width="600px" />
+<img src="images/value-class.png" alt="Mandelbrot benchmark: identity classszal 474 ms, value classszal 259 ms műveletenként, ami megegyezik a primitív típusos változattal" width="600px" />
 
 Forrás: JavaOne 2025
 
@@ -321,7 +321,7 @@ class Person {
 
 ## Leyden benchmark
 
-<img src="images/leyden.png" width="600px" />
+<img src="images/leyden.png" alt="Oszlopdiagram a JDK 24, a JDK 24 AOT és a Leyden EA relatív teljesítményéről: a JDK 24-hez képest az AOT 0,35–0,59, a Leyden EA 0,26–0,38 (a kisebb a jobb)" width="600px" />
 
 Forrás: Spring I/O 2025
 
@@ -379,7 +379,7 @@ for (int i = 0; i < a.length; i++) {
 
 ## cuVS
 
-<img src="images/cuvs.png" width="600px" />
+<img src="images/cuvs.png" alt="A cuVS rétegei: a cuVS-re a cuVS Java, arra a cuVS Lucene épül, ezeket használják az adatbázisok és keresők, például Lucene, Solr, Elasticsearch, OpenSearch" width="600px" />
 
 Forrás: JavaOne 2026
 
@@ -387,7 +387,7 @@ Forrás: JavaOne 2026
 
 ## cuVS benchmark
 
-<img src="images/cuvs-performance.png" width="600px" />
+<img src="images/cuvs-performance.png" alt="Az NVIDIA cuVS teljesítménye: GPU-n a vektorindexelés 6-szor, a vektorkeresés 12-szer gyorsabb, mint CPU-n" width="600px" />
 
 Forrás: JavaOne 2026
 
