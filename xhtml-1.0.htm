@@ -138,7 +138,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
 				megfelelések</a>
                                         <ul class="toc">
                                             <li class="tocline">3.1.1 <a class="tocxref" href="#strict">Szigorúan megfelelő dokumentumok</a></li>
-                                            <li class="tocline">3.1.3 <a class="tocxref" href="#well-formed">XHTML használata más névterekkel</a></li>
+                                            <li class="tocline">3.1.2 <a class="tocxref" href="#well-formed">XHTML használata más névterekkel</a></li>
                                         </ul>
                                     </li>
                                     <li class="tocline">3.2 <a class="tocxref" href="#uaconf">Felhasználói
@@ -180,7 +180,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
                                         </ul>
 
                                     </li>
-                                    <li class="tocline">A.2. <a class="tocxref" href="#h-A1">Egyedhalmazok </a>
+                                    <li class="tocline">A.2. <a class="tocxref" href="#h-A2">Egyedhalmazok </a>
                                         <ul class="toc">
                                             <li class="tocline">A.2.1. <a class="tocxref" href="#a_dtd_Latin-1_characters">Latin-1 karakterek</a></li>
                                             <li class="tocline">A.2.2. <a class="tocxref" href="#a_dtd_Special_characters">Speciális karakterek</a></li>
@@ -344,7 +344,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
 	 a specifikációban. Ezek a kifejezések
 	 kiegészítik az [<a href="#ref-rfc2119">RFC2119</a>]-beli
 	 definíciókat bizonyos értelemben az ISO/IEC 994501:1990
-	 [<a href="#ref-posix">POSIX. 1</a>] definícióira
+	 [<a href="#ref-posix.1">POSIX. 1</a>] definícióira
 	 támaszkodva:</p>
                     <dl>
                         <dt>Lehet (may)</dt>
@@ -427,7 +427,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
 		tartalmi modellje a <span class="term">DTD</span>-ben van
 		definiálva, és járulékos szemantika definiálható az elem szöveges
 		leírásában.</dd>
-                        <dt>Lehetőségek (facilities)</dt>
+                        <dt><a name="facilities" id="facilities">Lehetőségek (facilities)</a></dt>
                         <dd>A lehetőségek tartalmazzák az <span
                                 class="term">elemeket</span>, <span
                                 class="term">tulajdonságokat</span>, és az ezekkel kapcsolatos szemantikát.</dd>
@@ -459,7 +459,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
 		a <span class="term">tulajdonságokat</span> tartalmazó struktúra
 		konzisztens a <span class="term">DTD</span>-ben
 		definiáltakkal.</dd>
-                        <dt>Jól formázott (well-formed)</dt>
+                        <dt><a name="wellformed" id="wellformed">Jól formázott (well-formed)</a></dt>
                         <dd>Egy <span class="term">dokumentum</span> jól
 		formázott, ha struktúrája megfelel az XML 1.0
 		ajánlás [<a href="#ref-xml">XML</a>]
@@ -477,7 +477,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
 	 információkhoz, hogy hogy használható az XHTML
 	 más névterekkel, például az <abbr title="Resource Description Format">RDF</abbr>-ben meghatározott metaadatkat hogyan lehet beilleszteni XHTML
 	 dokumentumokba.</p>
-                    <h3>3.1.1 Szigorúan Megfelelő Dokumentumok </h3>
+                    <h3><a name="strict" id="strict">3.1.1</a> Szigorúan Megfelelő Dokumentumok </h3>
                     <p>Egy Szigorúan Megfelelő XHTML Dokumentum egy olyan XML dokumentum,
 	 mely csak azokat a lehetőségeket követeli meg, melyek
 	 kötelezőnek vannak leírva ebben a specifikációban. Egy ilyen dokumentumnak a következő kritériumoknak kell megfelelnie:</p>
@@ -533,7 +533,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
     &lt;p&gt;Moved to &lt;a href=&quot;http://example.org/&quot;&gt;example.org&lt;/a&gt;.&lt;/p&gt;
   &lt;/body&gt;
 &lt;/html&gt;</pre> </div>
-                    <h3>3.1.2 XHTML használata egyéb névterekkel</h3>
+                    <h3><a name="well-formed" id="well-formed">3.1.2</a> XHTML használata egyéb névterekkel</h3>
                     <p>Az XHTML névtér együtt használható
                         más XML névterekkel az [<a href="#ref-xmlns">XMLNS</a>]
                         szerint, habár ezek a dokumentumok nem lesznek fentebb definiált Szigorúan
@@ -819,7 +819,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
                         SGML Open Catalog-gal megtalálható az ehhez a
                         specifikációhoz csatolt <a href="http://www.w3.org/TR/xhtml1/xhtml1.zip">zip</a>,
 						vagy <a href="http://www.w3.org/TR/xhtml1/xhtml1.tgz">gzip-elt tar</a> állományban. Azon felhasználók, akik ezen DTD-k lokális másolatait igénylik, le kell tölteniük és használniuk ezeket a csomagolt állományokat, ahelyett, hogy közvetlenül a lentebb hivatkozott állományokat használnák.</p>
-                    <h2> A.1 Dokumentum Típus Definíciók </h2>
+                    <h2> <a name="h-A1" id="h-A1">A.1.</a> Dokumentum Típus Definíciók </h2>
                     <p>Ezek a DTD-k hasonlítanak a HTML
                         4 DTD-khez. A W3C javasolja ezen DTD-k hiteles verzióinak használatát az érvényesítés során, azok SYSTEM azonosítóivel definiálva. Amennyiben lokálisan van rájuk szükség, ezen verziójuk letölthetőek tömörített formában. A teljesség kedvéért álljanak itt a DTD-k normatív verziói:</p>
                     <h3><a id="a_dtd_XHTML-1.0-Strict" name="a_dtd_XHTML-1.0-Strict">A.1.1.</a> XHTML-1.0-Strict</h3>
@@ -1013,7 +1013,7 @@ description: "XHTML 1.0: The Extensible HyperText Markup Language (Második Kiad
                         helyett.</p>
 
 
-                    <h2> C.13 Kaszkádolt Stíluslapok (CSS) és az XHTML </h2>
+                    <h2> <a name="C_13" id="C_13">C.13.</a> Kaszkádolt Stíluslapok (CSS) és az XHTML </h2>
                     <p>A Kaszkádolt Stíluslapok level 2
                         ajánlása [<a href="#ref-css2">CSS2</a>]
                         stílusjellemzőket definiál, melyeket alkalmazni kell a
