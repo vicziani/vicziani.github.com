@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Sun Java Café
+title: Sun Java Café 2003 decemberében
 date: 2003-11-21
 author: Viczián István
 tags:

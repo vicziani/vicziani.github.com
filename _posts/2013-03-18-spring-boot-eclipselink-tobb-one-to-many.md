@@ -1,6 +1,6 @@
 ---
 layout: post
-title: JPA több one-to-many kapcsolat Spring Boot és a EclipseLink esetén
+title: JPA több one-to-many kapcsolat EclipseLink esetén
 date: '2013-03-18'
 author: Viczián István
 tags:

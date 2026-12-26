@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Hogy működik a Flightradar24? Akár én is vehetem a repülőgépekről érkező jeleket?
+title: Hogy működik a Flightradar24? ADS-B jelek vétele
 date: '2013-10-27'
 author: Viczián István
 tags:

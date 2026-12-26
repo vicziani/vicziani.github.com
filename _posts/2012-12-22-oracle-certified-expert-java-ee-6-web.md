@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Oracle Certified Expert, Java EE 6 Web Services Developer
+title: Oracle Java EE 6 Web Services Developer vizsga
 date: '2012-12-22'
 author: Viczián István
 tags:

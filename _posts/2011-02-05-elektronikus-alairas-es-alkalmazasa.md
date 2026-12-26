@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Elektronikus aláírás és alkalmazása Javaban, kulcskezelés
+title: Elektronikus aláírás és kulcskezelés Javában
 date: '2011-02-05'
 author: Viczián István
 tags:

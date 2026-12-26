@@ -23,7 +23,7 @@ Lesz szó modularizált alkalmazásról, eseménykezelésről, Spring Modulithr�
 
 {% include github-callout.html url="https://github.com/vicziani/jtechlog-spring-modulith" %}
 
-A Spring Modulit modulkezeléséről írtam korábban egy posztot [Modularizált alkalmazás fejlesztése a Spring Modulith-tal](/2022/12/19/spring-modulith.html) címmel.
+A Spring Modulit modulkezeléséről írtam korábban egy posztot [Moduláris alkalmazás fejlesztése Spring Modulith-tal](/2022/12/19/spring-modulith.html) címmel.
 
 A poszt végén a videóhoz képest _extra tartalom_ is van.
 

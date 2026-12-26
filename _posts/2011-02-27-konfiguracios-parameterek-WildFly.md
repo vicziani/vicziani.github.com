@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Konfigurációs paraméterek EJB és web rétegben WildFly alkalmazásszerveren
+title: EJB és web konfigurációs paraméterek WildFly alatt
 date: '2011-02-27'
 author: Viczián István
 tags:

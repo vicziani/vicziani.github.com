@@ -1,6 +1,6 @@
 ---
 layout: post
-title: OAuth 2.0 támogatás a Spring Boot 3.3-ban és a Pécs IT Meetup
+title: OAuth 2.0 a Spring Boot 3.3-ban és a Pécs IT Meetup
 date: '2024-06-27'
 author: Viczián István
 description: A Spring Boot 3.3-ban még könnyebb az OAuth 2 integráció. Erről is beszéltem a XV. Pécs IT Meetupon.
@@ -51,7 +51,7 @@ Az Authorization Code Grant Grant Type-hoz egy ábrát is készítettem, melyen 
 </a>
 
 A Spring Boot 3.3-ban megjelent lehetőséget a Backend alkalmazásnál tudjuk kihasználni.
-Erről már írtam az [_OAuth 2.0 Spring Boot és Spring Security keretrendszerekkel_](/2020/02/19/spring-oauth2.html) posztomban.
+Erről már írtam az [_OAuth 2.0 Spring Boot és Spring Security használatával_](/2020/02/19/spring-oauth2.html) posztomban.
 A poszt végén szereplő `JwtDecoder` és `JwtAuthenticationConverter` beaneket tudjuk kiváltani.
 
 A Backend alkalmazáshoz a JWT token Bearer tokenként érkezik be a HTTP kérés fejlécében.

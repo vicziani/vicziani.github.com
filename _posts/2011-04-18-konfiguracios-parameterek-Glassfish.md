@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Konfigurációs paraméterek EJB és web rétegben Glassfish alkalmazásszerveren
+title: EJB és web konfigurációs paraméterek Glassfish alatt
 date: '2011-04-18'
 author: Viczián István
 tags:
@@ -14,8 +14,8 @@ description: Konfigurációs paraméterek felvétele JNDI-vel, és elérésük E
 
 Technológiák: Glassfish 4.1, Maven 3.2.1, Java EE 7, EJB 3.1, JNDI
 
-A [Konfigurációs paraméterek EJB és web rétegben WildFly
-alkalmazásszerveren](/2011/02/27/konfiguracios-parameterek-WildFly.html)
+Az [EJB és web konfigurációs paraméterek
+WildFly alatt](/2011/02/27/konfiguracios-parameterek-WildFly.html)
 posztban leírtam, hogyan lehet WildFly-ban konfigurációs paramétereket
 felvenni, JNDI segítségével. Ebben a posztban leírom, hogy történik
 mindez Glassfish alatt.

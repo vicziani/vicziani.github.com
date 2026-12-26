@@ -1,6 +1,6 @@
 ---
 layout: post
-title: IBM WebSphere MQ
+title: Az IBM WebSphere MQ 5.3.1 rejtélye
 date: 2003-01-05
 author: Viczián István
 tags:

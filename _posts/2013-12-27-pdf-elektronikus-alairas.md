@@ -1,6 +1,6 @@
 ---
 layout: post
-title: PDF elektronikus aláírása és időbélyegzése nyílt forráskódú eszközökkel
+title: PDF elektronikus aláírása és időbélyegzése Javában
 date: '2013-12-27'
 author: Viczián István
 tags:

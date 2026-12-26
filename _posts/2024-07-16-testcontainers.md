@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Bevezetés a Testcontainers használatába Spring Boot alkalmazásban
+title: Testcontainers használata Spring Boot alkalmazásban
 date: '2024-07-16'
 author: Viczián István
 description: Megjelent az első videóm, mely arról szól, hogyan lehet használni a Testcontainers-t Spring Boot alkalmazásban.

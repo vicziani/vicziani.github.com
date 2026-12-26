@@ -1,6 +1,6 @@
 ---
 layout: post
-title: OAuth 2.0 Spring Boot és Spring Security keretrendszerekkel
+title: OAuth 2.0 Spring Boot és Spring Security használatával
 date: '2020-02-19'
 last_modified_at: '2023-12-15'
 author: Viczián István

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: IBM WebSphere MQ
+title: JMS és az IBM WebSphere MQ használata
 date: '2009-09-27'
 author: Viczián István
 tags:

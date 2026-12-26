@@ -1,6 +1,6 @@
 ---
 layout: post
-title: JVM performancia a felhőben és az AI világában webinár a NETAcademián
+title: JVM performancia a felhőben és az AI világában webinár
 date: "2026-11-22"
 author: Viczián István
 description: 2026 november 26-án 18:00-kor webinárt tartok NETA.live keretében a JVM teljesítményéről.

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Webszolgáltatások integrációs tesztelése SoapUI és JUnit használatával
+title: Webszolgáltatások tesztelése SoapUI-jal és JUnittal
 date: '2012-08-14'
 author: Viczián István
 tags:

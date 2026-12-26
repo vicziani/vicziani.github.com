@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Kérés tárgyának meghatározása és kódolások/ékezetek használata webes alkalmazásoknál
+title: URL-ek és ékezetek kezelése webes alkalmazásokban
 date: '2008-12-27'
 author: Viczián István
 tags:

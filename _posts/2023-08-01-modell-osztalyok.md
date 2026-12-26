@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Gondolatok a modell osztályokról, entitásokról, DTO-król
+title: Gondolatok modell osztályokról, entitásokról, DTO-król
 date: '2023-08-01'
 author: Viczián István
 description: Hogyan osztjuk meg vagy mappeljük a különböző rétegek modell osztályait?
