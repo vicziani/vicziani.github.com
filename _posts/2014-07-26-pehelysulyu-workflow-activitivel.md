@@ -171,7 +171,7 @@ a `taskService` segítségével lehet lekérdezni az elvégzendő feladatokat.
 Van még egy pár, úgymint `managementService`, `identityService`,
 `historyService` és `FormService`.
 
-![Activity API](http://activiti.org/userguide/images/api.services.png)
+![Activity API](https://www.activiti.org/userguide/images/api.services.png)
 
 Definiáljuk tehát őket.
 
