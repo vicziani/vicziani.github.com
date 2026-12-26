@@ -1,4 +1,4 @@
-{{ date | date: "%Y" }}.
+<time datetime="{{ date | date: "%Y-%m-%d" }}">{{ date | date: "%Y" }}.
 {% assign month = date | date: "%-m" %}
 {% case month %}
   {% when '1' %}január
@@ -14,4 +14,4 @@
   {% when '11' %}november
   {% when '12' %}december
 {% endcase %}
-{{ date | date: "%-d" }}.
+{{ date | date: "%-d" }}.</time>
